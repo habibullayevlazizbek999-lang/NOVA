@@ -1,0 +1,90 @@
+{% extends "base.html" %}
+{% load static i18n %}
+{% block title %}{% trans "Projects" %} — NOVA{% endblock %}
+{% block meta_description %}{% trans "Explore projects built by the NOVA community. Search by name, technology or category." %}{% endblock %}
+{% block body_class %}page-projects{% endblock %}
+{% block nav_projects %}is-active{% endblock %}
+
+{% block content %}
+<section class="section section--top-nav">
+  <div class="container container--wide">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">{% trans "Project atlas" %}</span>
+      <h1>{% trans "Work worth" %} <span class="text-gradient">{% trans "looking at." %}</span></h1>
+      <p>{% trans "Explore what the community is building. Search by name, technology or category — and publish your own." %}</p>
+    </div>
+
+    <form class="catalog-toolbar" method="get" action="{% url 'projects:list' %}">
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        <input class="form-control" type="search" name="q" placeholder="{% trans 'Search projects or technologies' %}" value="{{ query }}" aria-label="{% trans 'Search projects' %}">
+      </div>
+      <div class="toolbar-selects">
+        <select class="form-control" name="sort" aria-label="{% trans 'Sort projects' %}">
+          <option value="newest" {% if sort == 'newest' %}selected{% endif %}>{% trans "Newest first" %}</option>
+          <option value="popular" {% if sort == 'popular' %}selected{% endif %}>{% trans "Most viewed" %}</option>
+          <option value="liked" {% if sort == 'liked' %}selected{% endif %}>{% trans "Most liked" %}</option>
+          <option value="title" {% if sort == 'title' %}selected{% endif %}>{% trans "Title A–Z" %}</option>
+        </select>
+        <button class="btn btn--primary" type="submit">{% trans "Apply" %}</button>
+      </div>
+    </form>
+
+    <div class="filter-chips">
+      <a href="{% url 'projects:list' %}{% if query %}?q={{ query|urlencode }}{% endif %}" class="filter-chip {% if not category_slug %}is-active{% endif %}">{% trans "All projects" %}</a>
+      {% for category in categories %}
+        <a href="{% url 'projects:list' %}?category={{ category.slug }}{% if query %}&q={{ query|urlencode }}{% endif %}{% if sort %}&sort={{ sort }}{% endif %}" class="filter-chip {% if category_slug == category.slug %}is-active{% endif %}">{{ category.name }} <small>{{ category.total }}</small></a>
+      {% endfor %}
+    </div>
+
+    <div class="catalog-count">{% blocktrans count count=total_count %}{{ count }} result found{% plural %}{{ count }} results found{% endblocktrans %}</div>
+
+    {% if projects %}
+      <div class="project-grid">
+        {% for project in projects %}
+          <article class="card project-card" data-reveal style="--reveal-delay: {{ forloop.counter0 }}0ms">
+            <a href="{{ project.get_absolute_url }}" class="project-cover {% if not project.cover %}project-cover--empty{% endif %}" style="--accent: {{ project.category.accent }}">
+              {% if project.cover %}<img src="{{ project.cover.url }}" alt="{% blocktrans with title=project.title %}{{ title }} cover{% endblocktrans %}" loading="lazy" width="1200" height="675">{% endif %}
+              <span class="pill">{{ project.category.name }}</span>
+            </a>
+            <div class="project-body">
+              <h3><a href="{{ project.get_absolute_url }}">{{ project.title }}</a></h3>
+              <p>{{ project.summary }}</p>
+              <div class="tag-row">{% for tag in project.tag_list|slice:':3' %}<span class="tag">{{ tag }}</span>{% endfor %}</div>
+              <div class="project-foot">
+                <a class="project-owner" href="{% url 'accounts:profile' username=project.owner.username %}"><span class="nav-avatar">{{ project.owner.profile.initials }}</span><span>{{ project.owner.username }}</span></a>
+                {% if request.user.is_authenticated %}
+                  <button type="button" class="like-button" data-like-url="{% url 'projects:like' slug=project.slug %}" data-liked="false" aria-pressed="false" aria-label="{% blocktrans with title=project.title %}Like {{ title }}{% endblocktrans %}">♥ <span>{{ project.like_count }}</span></button>
+                {% else %}
+                  <span>♥ {{ project.like_count }}</span>
+                {% endif %}
+              </div>
+            </div>
+          </article>
+        {% endfor %}
+      </div>
+
+      {% if page.has_other_pages %}
+        <nav class="pagination" aria-label="{% trans 'Project pages' %}">
+          {% if page.has_previous %}<a href="?{% if query %}q={{ query|urlencode }}&{% endif %}{% if category_slug %}category={{ category_slug }}&{% endif %}sort={{ sort }}&page={{ page.previous_page_number }}" aria-label="{% trans 'Previous page' %}">←</a>{% endif %}
+          {% for number in page.paginator.page_range %}
+            {% if number == page.number %}<span class="is-active">{{ number }}</span>
+            {% elif number <= page.number|add:2 and number >= page.number|add:-2 %}<a href="?{% if query %}q={{ query|urlencode }}&{% endif %}{% if category_slug %}category={{ category_slug }}&{% endif %}sort={{ sort }}&page={{ number }}" aria-label="{% blocktrans %}Page {{ number }}{% endblocktrans %}">{{ number }}</a>{% endif %}
+          {% endfor %}
+          {% if page.has_next %}<a href="?{% if query %}q={{ query|urlencode }}&{% endif %}{% if category_slug %}category={{ category_slug }}&{% endif %}sort={{ sort }}&page={{ page.next_page_number }}" aria-label="{% trans 'Next page' %}">→</a>{% endif %}
+        </nav>
+      {% endif %}
+    {% else %}
+      <div class="empty-state">
+        <h3>{% trans "No projects found" %}</h3>
+        <p>{% trans "Try a different search term or category — or be the first to publish something in this space." %}</p>
+        <a href="{% url 'projects:create' %}" class="btn btn--primary">{% trans "Publish a project" %}</a>
+      </div>
+    {% endif %}
+  </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="{% static 'js/projects.js' %}"></script>
+{% endblock %}

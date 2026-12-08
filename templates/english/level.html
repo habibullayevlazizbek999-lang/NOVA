@@ -1,0 +1,39 @@
+{% extends "english/base.html" %}
+{% load i18n %}
+
+{% block english_title %}{{ level.code }} — {% trans "English Level" %}{% endblock %}
+{% block english_heading %}{{ level.code }} · {{ level.name_display }}{% endblock %}
+{% block english_lede %}{{ level.description_display }}{% endblock %}
+
+{% block english_content %}
+  <nav class="english-breadcrumb" aria-label="{% trans 'Breadcrumb' %}">
+    <a href="{% url 'english:curriculum' %}">{% trans "Curriculum" %}</a><span>/</span><span>{{ level.code }}</span>
+  </nav>
+
+  <section class="english-card english-level-hero">
+    <div>
+      <span class="english-label">{% trans "Level progress" %}</span>
+      <strong class="english-big-number">{{ level.percent }}%</strong>
+      <p class="english-muted">{{ level.lessons_done }} / {{ level.lessons_total }} {% trans "lessons completed" %}</p>
+    </div>
+    <div class="english-level-hero__bar"><span style="width: {{ level.percent }}%"></span></div>
+  </section>
+
+  <div class="english-card-grid">
+    {% for course in courses %}
+      <article class="english-card english-course-card">
+        <div class="english-card__top">
+          <span class="english-pill">{{ course.level }}</span>
+          <span class="english-course-icon" aria-hidden="true">{{ course.icon|first|upper }}</span>
+        </div>
+        <h2>{{ course.title_display }}</h2>
+        <p class="english-muted">{{ course.description_display }}</p>
+        <div class="english-progress"><span style="width: {{ course.percent }}%"></span></div>
+        <p class="english-stat-caption">{{ course.done }} / {{ course.total }} {% trans "lessons" %}</p>
+        <a class="btn btn--ghost" href="{% url 'english:course_detail' course_id=course.id %}">
+          {% trans "Open course" %} →
+        </a>
+      </article>
+    {% endfor %}
+  </div>
+{% endblock %}

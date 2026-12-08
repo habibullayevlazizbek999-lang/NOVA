@@ -1,0 +1,28 @@
+{% extends "english/base.html" %}
+{% load i18n %}
+{% load content_i18n %}
+
+{% block english_title %}{{ unit.title_display }}{% endblock %}
+{% block english_heading %}{{ unit.title_display }}{% endblock %}
+{% block english_lede %}{{ course.title_display }} · {{ course.level }}{% endblock %}
+
+{% block english_content %}
+  <nav class="english-breadcrumb" aria-label="{% trans 'Breadcrumb' %}">
+    <a href="{% url 'english:curriculum' %}">{% trans "Curriculum" %}</a><span>/</span>
+    <a href="{% url 'english:course_detail' course_id=course.id %}">{{ course.title_display }}</a><span>/</span>
+    <span>{{ unit.title_display }}</span>
+  </nav>
+
+  <div class="english-lesson-grid english-lesson-grid--wide">
+    {% for lesson in lessons %}
+      <a class="english-lesson-tile {% if lesson.completed %}is-complete{% endif %}" href="{% url 'english:lesson_detail' lesson_id=lesson.id %}">
+        <span class="english-lesson-skill">{{ lesson.skill_display }}</span>
+        <strong>{{ lesson.title_display }}</strong>
+        <span class="english-muted">{{ lesson.intro|content_text|truncatechars:120  }}</span>
+        <span class="english-lesson-status">
+          {% if lesson.completed %}{% trans "Completed" %}{% else %}{{ lesson.xp }} XP{% endif %}
+        </span>
+      </a>
+    {% endfor %}
+  </div>
+{% endblock %}

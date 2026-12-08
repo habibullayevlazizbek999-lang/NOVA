@@ -1,0 +1,5343 @@
+{
+  "%(count)s day": {
+    "plural": [
+      "%(count)s день",
+      "%(count)s дня",
+      "%(count)s дней"
+    ],
+    "translation": "%(count)s день"
+  },
+  "%(count)s earned": {
+    "plural": [
+      "%(count)s заслуженная награда",
+      "%(count)s заслуженные награды",
+      "%(count)s заслуженных наград"
+    ],
+    "translation": "%(count)s заслуженная награда"
+  },
+  "%(count)s event": {
+    "plural": [
+      "%(count)s событие",
+      "%(count)s события",
+      "%(count)s событий"
+    ],
+    "translation": "%(count)s событие"
+  },
+  "%(count)s message": {
+    "plural": [
+      "%(count)s сообщение",
+      "%(count)s сообщения",
+      "%(count)s сообщений"
+    ],
+    "translation": "%(count)s сообщение"
+  },
+  "%(count)s result found": {
+    "plural": [
+      "Найден %(count)s результат",
+      "Найдено %(count)s результата",
+      "Найдено %(count)s результатов"
+    ],
+    "translation": "Найден %(count)s результат"
+  },
+  "%(count)s saved session": {
+    "plural": [
+      "%(count)s сохранённый сеанс",
+      "%(count)s сохранённых сеанса",
+      "%(count)s сохранённых сеансов"
+    ],
+    "translation": "%(count)s сохранённый сеанс"
+  },
+  "%(count)s thread": {
+    "plural": [
+      "%(count)s ветка",
+      "%(count)s ветки",
+      "%(count)s веток"
+    ],
+    "translation": "%(count)s ветка"
+  },
+  "%(count)s views": {
+    "translation": "%(count)s просмотров"
+  },
+  "%(label)s: %(count)s activities": {
+    "translation": "%(label)s: %(count)s действий"
+  },
+  "%(name)s (%(tier)s)": {
+    "translation": "%(name)s (%(tier)s)"
+  },
+  "%(name)s — NOVA": {
+    "translation": "%(name)s — NOVA"
+  },
+  "%(role)s: %(content)s": {
+    "translation": "%(role)s: %(content)s"
+  },
+  "%(time)s ago": {
+    "translation": "%(time)s назад"
+  },
+  "%(title)s cover": {
+    "translation": "Обложка %(title)s"
+  },
+  "%(title)s — %(username)s": {
+    "translation": "%(title)s — %(username)s"
+  },
+  "%(user)s completed %(tour)s": {
+    "translation": "%(user)s завершил маршрут %(tour)s"
+  },
+  "%(user)s saved %(title)s": {
+    "translation": "%(user)s сохранил %(title)s"
+  },
+  "%(user)s studied %(entry)s": {
+    "translation": "%(user)s изучил %(entry)s"
+  },
+  "%(user)s: %(challenge)s on %(date)s": {
+    "translation": "%(user)s: %(challenge)s от %(date)s"
+  },
+  "%(user)s: %(reason)s": {
+    "translation": "%(user)s: %(reason)s"
+  },
+  "%(username)s commented on %(title)s": "%(username)s оставил комментарий к «%(title)s»",
+  "%(username)s earned %(name)s": {
+    "translation": "%(username)s получил %(name)s"
+  },
+  "%(username)s likes %(title)s": {
+    "translation": "%(username)s нравится %(title)s"
+  },
+  "%(username)s scored %(score)s on %(difficulty)s": {
+    "translation": "%(username)s набрал %(score)s баллов на уровне %(difficulty)s"
+  },
+  "%(username)s: %(title)s": {
+    "translation": "%(username)s: %(title)s"
+  },
+  "%(xp)s XP until level %(level)s · Rank #%(rank)s": {
+    "translation": "%(xp)s XP до уровня %(level)s · Место №%(rank)s"
+  },
+  "+%(count)s XP": {
+    "translation": "+%(count)s XP"
+  },
+  "1,392,700 km": {
+    "translation": "1 392 700 км"
+  },
+  "1.989 × 10³⁰ kg": {
+    "translation": "1.989 × 10³⁰ кг"
+  },
+  "274 m/s²": {
+    "translation": "274 м/с²"
+  },
+  "3D Explorer": {
+    "translation": "3D-исследователь"
+  },
+  "3D Planet Explorer": {
+    "translation": "3D-исследователь планет"
+  },
+  "3D World": {
+    "translation": "3D-мир"
+  },
+  "3D controls": {
+    "translation": "Элементы управления 3D"
+  },
+  "3D is unavailable here": {
+    "translation": "3D здесь недоступно"
+  },
+  "3D rendering is unavailable on this device.": {
+    "translation": "3D-рендеринг на этом устройстве недоступен."
+  },
+  "3D rendering is unavailable; showing the accessible 2D distance map.": {
+    "translation": "3D-рендеринг недоступен; показана доступная 2D-карта расстояний."
+  },
+  "<strong>AI is not configured on this server.</strong> Add <code>AI_API_KEY</code> to your <code>.env</code> file and restart Django to enable responses. NOVA will never pretend an API call happened. See <code>.env.example</code> for details.": {
+    "translation": "<strong>AI не настроен на этом сервере.</strong> Добавьте <code>AI_API_KEY</code> в файл <code>.env</code> и перезапустите Django, чтобы включить ответы. NOVA никогда не будет имитировать вызов API. Подробности — в <code>.env.example</code>."
+  },
+  "<strong>External AI calls are disabled in this build.</strong> Demo mode uses scripted local replies and is labelled everywhere. Nothing in demo mode is saved as an AI response. A real provider can be connected later without changing your conversations.": "<strong>Внешние вызовы AI в этой сборке отключены.</strong> Демо-режим использует локальные сценарные ответы и везде помечает их как таковые. Ничто из демо-режима не сохраняется как ответ AI. Реальный провайдер можно подключить позже без изменения ваших диалогов.",
+  "A G-type main-sequence star whose fusion powers the Solar System and defines our unit of planetary distance.": {
+    "translation": "Звезда главной последовательности типа G, чей термоядерный синтез питает Солнечную систему и задаёт единицу планетных расстояний."
+  },
+  "A bright star-forming region about 1,300 light-years away, visible as a fuzzy patch in Orion's sword.": {
+    "translation": "Яркая область звездообразования примерно в 1 300 световых годах, видимая как туманное пятно в мече Ориона."
+  },
+  "A brilliant binary star system only 8.6 light-years from Earth.": {
+    "translation": "Яркая двойная звёздная система всего в 8,6 световых годах от Земли."
+  },
+  "A calm, personal command centre with activity history, progress indicators and shortcuts to what matters next.": {
+    "translation": "Спокойное личное пространство с историей активности, индикаторами прогресса и быстрым доступом к тому, что важно сейчас."
+  },
+  "A comet's tail always points roughly away from the Sun, not behind its path of travel.": {
+    "translation": "Хвост кометы всегда направлен примерно от Солнца, а не назад по пути её движения."
+  },
+  "A curated catalog of ambitious work. Search, filter, publish and collect recognition from the community.": {
+    "translation": "Подборка амбициозных проектов. Ищите, фильтруйте, публикуйте и получайте признание сообщества."
+  },
+  "A day on Mercury (sunrise to sunrise) lasts about 176 Earth days — twice its year.": {
+    "translation": "Сутки на Меркурии (от восхода до восхода) длятся около 176 земных суток — вдвое дольше его года."
+  },
+  "A documented REST API with session and token-friendly authentication, ready to power your own experiments.": {
+    "translation": "Документированный REST API с аутентификацией по сессии и токену — готовый фундамент для ваших экспериментов."
+  },
+  "A dodecahedral transmitter broadcasting quietly to everything else in the field.": {
+    "translation": "Додекаэдрический передатчик, тихо вещающий всему остальному в этом поле."
+  },
+  "A dwarf planet in the asteroid belt with a dusty icy surface and evidence of brines below it.": {
+    "translation": "Карликовая планета в поясе астероидов с пыльной ледяной поверхностью и следами рассолов под ней."
+  },
+  "A famous short-period comet that returns to the inner Solar System about every 76 years.": {
+    "translation": "Известная короткопериодическая комета, возвращающаяся во внутреннюю Солнечную систему примерно каждые 76 лет."
+  },
+  "A fast-rotating A-type star in Lyra that once served as the pole star.": {
+    "translation": "Быстро вращающаяся звезда типа A в созвездии Лиры, которая когда-то была Полярной звездой."
+  },
+  "A gas giant renowned for its bright ring system of ice and rock particles.": {
+    "translation": "Газовый гигант, известный своей яркой системой колец из льда и камня."
+  },
+  "A giant elliptical and spiral galaxy 31 million light-years away with a prominent dust lane.": {
+    "translation": "Гигантская эллиптическая и спиральная галактика в 31 миллионе световых лет с заметной пылевой полосой."
+  },
+  "A glimpse of what happens when intelligent tools meet people with something to say.": {
+    "translation": "Взгляд на то, что получается, когда интеллектуальные инструменты встречаются с людьми, которым есть что сказать."
+  },
+  "A large spiral galaxy on a collision course with the Milky Way in roughly four billion years.": {
+    "translation": "Большая спиральная галактика, которая примерно через четыре миллиарда лет столкнётся с Млечным Путём."
+  },
+  "A liquid iron–nickel layer about 2,200 km thick. Its moving metal generates Earth's magnetic field.": {
+    "translation": "Жидкий слой из железа и никеля толщиной около 2 200 км. Движущийся металл создаёт магнитное поле Земли."
+  },
+  "A living lattice at the centre of the world. Its geometry reorganises as you move around it.": {
+    "translation": "Живая решётка в центре мира. Её геометрия перестраивается, когда вы движетесь вокруг."
+  },
+  "A logarithmic distance map of our neighbourhood and the wider universe.": {
+    "translation": "Логарифмическая карта расстояний для нашей космической окрестности и всей Вселенной."
+  },
+  "A moon": {
+    "translation": "Луна"
+  },
+  "A nearby stellar nursery where new stars and protoplanetary discs are forming.": {
+    "translation": "Ближайшая звёздная колыбель, где формируются новые звёзды и протодиски."
+  },
+  "A planet": {
+    "translation": "Планета"
+  },
+  "A rapidly spinning neutron star at its centre powers the nebula's bright emission.": {
+    "translation": "Быстро вращающаяся нейтронная звезда в центре питает яркое излучение туманности."
+  },
+  "A real-time 3D environment with atmospheric lighting, particle fields and objects that respond to your cursor.": {
+    "translation": "3D-окружение в реальном времени с атмосферным освещением, полями частиц и объектами, реагирующими на курсор."
+  },
+  "A record of the meaningful actions you've taken on NOVA.": {
+    "translation": "История значимых действий, которые вы совершили в NOVA."
+  },
+  "A red supergiant in Orion whose changing brightness reveals unstable outer layers.": {
+    "translation": "Красный сверхгигант в Орионе, чья переменная яркость показывает нестабильные внешние слои."
+  },
+  "A rocky world wrapped in dense clouds, where extreme greenhouse warming makes it the hottest planet.": {
+    "translation": "Скалистый мир, окутанный плотными облаками, где сильный парниковый эффект делает его самой горячей планетой."
+  },
+  "A single environment for thinking, building and exploring with real AI, interactive worlds and ambitious builders.": {
+    "translation": "Единое пространство для размышлений, создания и исследований: настоящий AI, интерактивные миры и амбициозные авторы."
+  },
+  "A single environment for thinking, building and exploring. Converse with real AI, step inside interactive worlds, and ship work that feels like the future.": {
+    "translation": "Единое пространство для размышлений, создания и исследований. Общайтесь с настоящим AI, погружайтесь в интерактивные миры и выпускайте проекты, которые выглядят как будущее."
+  },
+  "A solid iron–nickel sphere about 1,220 km in radius. Extreme pressure keeps it solid despite temperatures near 5,400°C.": {
+    "translation": "Твёрдый шар из железа и никеля радиусом около 1 220 км. Колоссальное давление сохраняет его твёрдым даже при температуре около 5 400°C."
+  },
+  "A star": {
+    "translation": "Звезда"
+  },
+  "A star's mass determines its lifespan: massive stars burn quickly, while small red dwarfs can last trillions of years.": {
+    "translation": "Масса звезды определяет её срок жизни: массивные звёзды сгорают быстро, а маленькие красные карлики могут жить триллионы лет."
+  },
+  "A system hiccup.": {
+    "translation": "Небольшой сбой системы."
+  },
+  "A thick silicate layer about 2,900 km deep. Slow convection moves tectonic plates over millions of years.": {
+    "translation": "Мощный силикатный слой толщиной около 2 900 км. Медленная конвекция перемещает тектонические плиты на протяжении миллионов лет."
+  },
+  "A thin envelope of gases held by gravity. It regulates temperature, carries weather and, on some worlds, shields the surface from radiation.": {
+    "translation": "Тонкая газовая оболочка, удерживаемая гравитацией. Она регулирует температуру, переносит погоду и на некоторых планетах защищает поверхность от излучения."
+  },
+  "A torus knot with no beginning or end — a study in continuous systems and recursive thinking.": {
+    "translation": "Тороидальный узел без начала и конца — исследование непрерывных систем и рекурсивного мышления."
+  },
+  "A user with that username already exists.": {
+    "translation": "Пользователь с таким именем уже существует."
+  },
+  "AI Studio": {
+    "translation": "AI Studio"
+  },
+  "AI Studio exchange": {
+    "translation": "Переписка в AI Studio"
+  },
+  "AI conversations": {
+    "translation": "Диалоги с AI"
+  },
+  "AI is not configured on this server.": {
+    "translation": "AI не настроен на этом сервере."
+  },
+  "AI is not configured on this server. The assistant is unavailable until an API key is added.": {
+    "translation": "AI не настроен на этом сервере. Ассистент станет доступен после добавления ключа API."
+  },
+  "AI is not configured. Add AI_API_KEY to your .env file and restart the server.": {
+    "translation": "AI не настроен. Добавьте AI_API_KEY в файл .env и перезапустите сервер."
+  },
+  "AI messages": {
+    "translation": "Сообщения AI"
+  },
+  "ARROWS": {
+    "translation": "СТРЕЛКИ"
+  },
+  "AU": {
+    "translation": "а.е."
+  },
+  "AWAITING CONFIGURATION": {
+    "translation": "ОЖИДАНИЕ НАСТРОЙКИ"
+  },
+  "About 1 million°C": {
+    "translation": "Около 1 млн °C"
+  },
+  "About 100 million years": {
+    "translation": "Около 100 млн лет"
+  },
+  "About 100,000°C": {
+    "translation": "Около 100 000 °C"
+  },
+  "About 13.8 billion years": {
+    "translation": "Около 13,8 млрд лет"
+  },
+  "About 15 million°C": {
+    "translation": "Около 15 млн °C"
+  },
+  "About 4.6 billion years": {
+    "translation": "Около 4,6 млрд лет"
+  },
+  "About 5,500°C": {
+    "translation": "Около 5 500 °C"
+  },
+  "About 600 million years": {
+    "translation": "Около 600 млн лет"
+  },
+  "About this project": {
+    "translation": "Об этом проекте"
+  },
+  "About you": {
+    "translation": "О вас"
+  },
+  "Account": {
+    "translation": "Аккаунт"
+  },
+  "Account created — welcome aboard": {
+    "translation": "Аккаунт создан — добро пожаловать"
+  },
+  "Account recovery": "Восстановление аккаунта",
+  "Account security": "Безопасность аккаунта",
+  "Account settings": {
+    "translation": "Настройки аккаунта"
+  },
+  "Achievement": {
+    "translation": "Достижение"
+  },
+  "Achievement types": {
+    "translation": "Типы достижений"
+  },
+  "Achievements": {
+    "translation": "Достижения"
+  },
+  "Achievements & Badges": {
+    "translation": "Достижения и значки"
+  },
+  "Active": {
+    "translation": "Активна"
+  },
+  "Activity breakdown": "Разбивка активности",
+  "Activity log": {
+    "translation": "Журнал активности"
+  },
+  "Activity pages": {
+    "translation": "Страницы активности"
+  },
+  "Activity pulse": {
+    "translation": "Пульс активности"
+  },
+  "Add a note": {
+    "translation": "Добавить заметку"
+  },
+  "Administration": {
+    "translation": "Администрирование"
+  },
+  "Administrator": {
+    "translation": "Администратор"
+  },
+  "Advanced": {
+    "translation": "Продвинутый"
+  },
+  "Age": {
+    "translation": "Возраст"
+  },
+  "All badges": {
+    "translation": "Все значки"
+  },
+  "All categories": {
+    "translation": "Все категории"
+  },
+  "All items": {
+    "translation": "Все элементы"
+  },
+  "All objects": {
+    "translation": "Все объекты"
+  },
+  "All projects": {
+    "translation": "Все проекты"
+  },
+  "All targets": {
+    "translation": "Все объекты"
+  },
+  "All time": "За всё время",
+  "Already completed today": {
+    "translation": "Уже выполнено сегодня"
+  },
+  "Already have an account?": {
+    "translation": "Уже есть аккаунт?"
+  },
+  "An Earth-sized exoplanet orbiting a red dwarf about 580 light-years from Earth.": {
+    "translation": "Экзопланета размером с Землю, вращающаяся вокруг красного карлика примерно в 580 световых годах от Земли."
+  },
+  "An Earth-sized rocky planet receiving starlight similar in intensity to Mars.": {
+    "translation": "Каменистая планета размером с Землю, получающая свет примерно как Марс."
+  },
+  "An account with this email already exists.": {
+    "translation": "Аккаунт с этим адресом электронной почты уже существует."
+  },
+  "An asteroid": {
+    "translation": "Астероид"
+  },
+  "An environment where intelligence becomes tangible. Designed for builders, researchers and the quietly curious.": {
+    "translation": "Среда, в которой интеллект становится осязаемым. Создана для разработчиков, исследователей и тех, кто просто любопытен."
+  },
+  "An ice giant that rotates on its side, giving it extreme seasons and a pale cyan atmosphere.": {
+    "translation": "Ледяной гигант, вращающийся на боку, что даёт ему резкие сезоны и бледно-голубую атмосферу."
+  },
+  "An infrared space observatory studying the first galaxies, star birth and exoplanet atmospheres.": {
+    "translation": "Инфракрасная космическая обсерватория, изучающая первые галактики, рождение звёзд и атмосферы экзопланет."
+  },
+  "An octahedral lens that splits light into the platform's three signature frequencies.": {
+    "translation": "Октаэдрическая линза, разделяющая свет на три фирменные частоты платформы."
+  },
+  "An ultra-cool dwarf star about 40 light-years away with seven Earth-sized planets.": {
+    "translation": "Очень холодный карлик примерно в 40 световых годах с семью планетами размером с Землю."
+  },
+  "Analytics": {
+    "translation": "Аналитика"
+  },
+  "Andromeda Galaxy": {
+    "translation": "Галактика Андромеда"
+  },
+  "Andromeda is visible to the unaided eye from a dark sky and contains roughly one trillion stars.": {
+    "translation": "Андромеда видна невооружённым глазом в тёмном небе и содержит примерно триллион звёзд."
+  },
+  "Answer option": {
+    "translation": "Вариант ответа"
+  },
+  "Apollo 11": {
+    "translation": "Аполлон-11"
+  },
+  "Apollo 11 landed Neil Armstrong and Buzz Aldrin on the Moon in July 1969.": {
+    "translation": "«Аполлон-11» в июле 1969 года доставил Нила Армстронга и Базза Олдрина на Луну."
+  },
+  "Apollo 11 was the culmination of the race to land people on the Moon before the end of the 1960s.": {
+    "translation": "«Аполлон-11» стал кульминацией гонки за высадку людей на Луну до конца 1960-х годов."
+  },
+  "Apply": {
+    "translation": "Применить"
+  },
+  "Appreciate": {
+    "translation": "Оценить"
+  },
+  "Appreciation": {
+    "translation": "Оценки"
+  },
+  "Architect": {
+    "translation": "Архитектор"
+  },
+  "Archivist": {
+    "translation": "Архивариус"
+  },
+  "Ask a question, explore an idea or bring a problem. Your conversation is saved to your account.": {
+    "translation": "Задайте вопрос, исследуйте идею или опишите проблему. Диалог сохраняется в вашем аккаунте."
+  },
+  "Assistant": {
+    "translation": "Ассистент"
+  },
+  "Asteroids": {
+    "translation": "Астероиды"
+  },
+  "Atmosphere": {
+    "translation": "Атмосфера"
+  },
+  "Attempt": {
+    "translation": "Попытка"
+  },
+  "Auto": {
+    "translation": "Авто"
+  },
+  "Auto-advance in": {
+    "translation": "Автопереход через "
+  },
+  "Auto-rotate": {
+    "translation": "Автовращение"
+  },
+  "Available": {
+    "translation": "Доступно"
+  },
+  "Avatar": {
+    "translation": "Аватар"
+  },
+  "Avatar images must be 3 MB or smaller.": "Изображение аватара должно быть не больше 3 МБ.",
+  "Avatar images must be 4000 × 4000 pixels or smaller.": "Изображение аватара должно быть не больше 4000 × 4000 пикселей.",
+  "Axial tilt": {
+    "translation": "Наклон оси"
+  },
+  "BUILT ON": {
+    "translation": "ПОСТРОЕНО НА"
+  },
+  "Back to catalog": {
+    "translation": "Назад к каталогу"
+  },
+  "Back to sign in": "Вернуться к входу",
+  "Badge collection": {
+    "translation": "Коллекция значков"
+  },
+  "Badge unlocked: %(name)s": {
+    "translation": "Значок разблокирован: %(name)s"
+  },
+  "Badges": {
+    "translation": "Значки"
+  },
+  "Badges earned": {
+    "translation": "Полученные значки"
+  },
+  "Badges to": {
+    "translation": "Значки, которые"
+  },
+  "Balanced": {
+    "translation": "Сбалансированное"
+  },
+  "Bars use a logarithmic scale so very different magnitudes remain readable.": {
+    "translation": "Столбцы используют логарифмическую шкалу, чтобы сильно различающиеся величины оставались читаемыми."
+  },
+  "Beacon Twelve": {
+    "translation": "Маяк Двенадцать"
+  },
+  "Begin a thought.": {
+    "translation": "Начните с мысли."
+  },
+  "Beginner": {
+    "translation": "Начальный"
+  },
+  "Best quiz score": {
+    "translation": "Лучший результат викторины"
+  },
+  "Black Holes": {
+    "translation": "Чёрные дыры"
+  },
+  "Black holes": {
+    "translation": "Чёрные дыры"
+  },
+  "Black holes are not cosmic vacuum cleaners; from a distance their gravity behaves like any other mass.": {
+    "translation": "Чёрные дыры — не космические пылесосы: на расстоянии их гравитация ведёт себя как у любой другой массы."
+  },
+  "Bloom: off": {
+    "translation": "Блум: выкл."
+  },
+  "Bloom: on": {
+    "translation": "Блум: вкл."
+  },
+  "Bloom: unavailable": {
+    "translation": "Свечение: недоступно"
+  },
+  "Bodies studied": {
+    "translation": "Изучённые тела"
+  },
+  "Bookmark": {
+    "translation": "В закладки"
+  },
+  "Bookmarks and notes saved to your account and searchable in every language view.": {
+    "translation": "Закладки и заметки сохраняются в вашей учётной записи и ищутся в любом языковом интерфейсе."
+  },
+  "Bronze": {
+    "translation": "Бронза"
+  },
+  "Browse projects": {
+    "translation": "Смотреть проекты"
+  },
+  "Build & be seen": {
+    "translation": "Создавайте и будьте замечены"
+  },
+  "Built by the": {
+    "translation": "Создано"
+  },
+  "Built with Django, Three.js & intention": {
+    "translation": "Создано с помощью Django, Three.js и целеустремлённости"
+  },
+  "CELESTIAL BODY": {
+    "translation": "НЕБЕСНОЕ ТЕЛО"
+  },
+  "CLICK": {
+    "translation": "НАЖАТИЕ"
+  },
+  "COMPARE METRIC": {
+    "translation": "СРАВНИВАЕМЫЙ ПОКАЗАТЕЛЬ"
+  },
+  "CONTINUUM": {
+    "translation": "КОНТИНУУМ"
+  },
+  "CORE ARTIFACT": {
+    "translation": "КЛЮЧЕВОЙ АРТЕФАКТ"
+  },
+  "CURRENT STOP": {
+    "translation": "ТЕКУЩАЯ ОСТАНОВКА"
+  },
+  "Cached copy": {
+    "translation": "Кэшированная копия"
+  },
+  "Calculated from studied planets, missions, deep-space objects, tour completions and quiz mastery.": {
+    "translation": "Рассчитывается по изученным планетам, миссиям, далёким объектам, завершённым экскурсиям и результатам викторин."
+  },
+  "Callisto": {
+    "translation": "Каллисто"
+  },
+  "Cancel": {
+    "translation": "Отмена"
+  },
+  "Carbon dioxide": {
+    "translation": "Углекислый газ"
+  },
+  "Carbon dioxide atmosphere over basaltic crust, with sulphuric-acid clouds": {
+    "translation": "Атмосфера из углекислого газа над базальтовой корой, с облаками серной кислоты"
+  },
+  "Cassini": {
+    "translation": "Кассини"
+  },
+  "Cassini observed plumes erupting from cracks near Enceladus's south pole.": {
+    "translation": "«Кассини» наблюдал фонтаны пара, вырывающиеся из трещин у южного полюса Энцелада."
+  },
+  "Cassini reached Saturn in 2004 and spent 13 years in orbit before a deliberate plunge into the planet in 2017.": {
+    "translation": "«Кассини» достиг Сатурна в 2004 году и после 13 лет на орбите в 2017 году намеренно вошёл в атмосферу планеты."
+  },
+  "Catalog": {
+    "translation": "Каталог"
+  },
+  "Categories": {
+    "translation": "Категории"
+  },
+  "Category": {
+    "translation": "Категория"
+  },
+  "Ceres": {
+    "translation": "Церера"
+  },
+  "Challenge completions": {
+    "translation": "Выполненные задания"
+  },
+  "Challenge streak": {
+    "translation": "Серия заданий"
+  },
+  "Change difficulty": {
+    "translation": "Изменить сложность"
+  },
+  "Change password": "Сменить пароль",
+  "Changing distance from the Sun": {
+    "translation": "Изменение расстояния от Солнца"
+  },
+  "Charts are built only from your saved NOVA records.": {
+    "translation": "Графики строятся только по сохранённым записям NOVA."
+  },
+  "Check your email": "Проверьте электронную почту",
+  "Check your inbox": "Проверьте входящие сообщения",
+  "Chemical burning": {
+    "translation": "Химическое горение"
+  },
+  "Choose a difficulty to begin.": {
+    "translation": "Выберите уровень сложности, чтобы начать."
+  },
+  "Choose a new password": "Выберите новый пароль",
+  "Choose a strong password and confirm it below.": "Выберите надёжный пароль и подтвердите его ниже.",
+  "Choose two or three bodies and explore their measured properties side by side.": {
+    "translation": "Выберите два или три объекта и изучите их измеренные характеристики рядом."
+  },
+  "Click a planet to reveal its scientific profile. Drag to orbit the camera.": {
+    "translation": "Нажмите на планету, чтобы открыть её научный профиль. Перетаскивайте для вращения камеры."
+  },
+  "Closest badge": {
+    "translation": "Ближайший значок"
+  },
+  "Comets": {
+    "translation": "Кометы"
+  },
+  "Comma-separated technologies": {
+    "translation": "Технологии через запятую"
+  },
+  "Comments must be 2000 characters or fewer.": "Комментарий должен содержать не более 2000 символов.",
+  "Comments must be at least 2 characters.": "Комментарий должен содержать не менее 2 символов.",
+  "Community": {
+    "translation": "Сообщество"
+  },
+  "Community rankings": {
+    "translation": "Рейтинг сообщества"
+  },
+  "Compare worlds, follow real missions, inspect planetary layers, test your knowledge and take a guided tour.": {
+    "translation": "Сравнивайте миры, следите за реальными миссиями, изучайте слои планет, проверяйте знания и отправляйтесь в экскурсию."
+  },
+  "Comparison": {
+    "translation": "Сравнение"
+  },
+  "Complete a Space Tour": {
+    "translation": "Завершить космическую экскурсию"
+  },
+  "Complete challenge": {
+    "translation": "Выполнить задание"
+  },
+  "Complete three guided space tours.": {
+    "translation": "Завершите три экскурсии по космосу."
+  },
+  "Completed": {
+    "translation": "Завершена"
+  },
+  "Completed a daily space challenge": {
+    "translation": "Ежедневное космическое задание выполнено"
+  },
+  "Completed a guided space tour": {
+    "translation": "Экскурсия с гидом завершена"
+  },
+  "Completed a tour": {
+    "translation": "Экскурсия завершена"
+  },
+  "Completed challenges": {
+    "translation": "Выполненные задания"
+  },
+  "Completed tours": {
+    "translation": "Завершённые экскурсии"
+  },
+  "Composition": {
+    "translation": "Состав"
+  },
+  "Confirmed that Jezero held a long-lived lake and recorded organic molecules in Martian rocks.": {
+    "translation": "Подтвердило существование долгоживущего озера в кратере Езеро и зафиксировало органические молекулы в породах Марса."
+  },
+  "Confirmed water ice in permanently shadowed polar craters and measured Mercury's shrinking crust.": {
+    "translation": "Подтвердило наличие водяного льда в постоянно затенённых полярных кратерах и измерило сжатие коры Меркурия."
+  },
+  "Connected": {
+    "translation": "Подключено"
+  },
+  "Continue": {
+    "translation": "Продолжить"
+  },
+  "Continue a conversation": {
+    "translation": "Продолжить диалог"
+  },
+  "Continuous observation from orbit and the surface": {
+    "translation": "Непрерывные наблюдения с орбиты и с поверхности"
+  },
+  "Conversation not found.": {
+    "translation": "Диалог не найден."
+  },
+  "Conversation title": "Название диалога",
+  "Conversations": {
+    "translation": "Диалоги"
+  },
+  "Converse with a real AI provider in the NOVA AI Studio. Conversations are stored server-side.": {
+    "translation": "Общайтесь с реальным провайдером AI в NOVA AI Studio. Диалоги сохраняются на сервере."
+  },
+  "Core": {
+    "translation": "Ядро"
+  },
+  "Core temperature": {
+    "translation": "Температура ядра"
+  },
+  "Correct answer": {
+    "translation": "Правильный ответ"
+  },
+  "Correct!": {
+    "translation": "Правильно!"
+  },
+  "Cosmic Scholar": {
+    "translation": "Космический учёный"
+  },
+  "Could not create conversation.": {
+    "translation": "Не удалось создать диалог."
+  },
+  "Could not delete that conversation.": {
+    "translation": "Не удалось удалить этот диалог."
+  },
+  "Could not reach the AI provider.": {
+    "translation": "Не удалось связаться с провайдером AI."
+  },
+  "Could not rename that conversation.": "Не удалось переименовать этот диалог.",
+  "Could not update appreciation. Please try again.": {
+    "translation": "Не удалось обновить оценку. Попробуйте ещё раз."
+  },
+  "Cover image (optional)": {
+    "translation": "Обложка (необязательно)"
+  },
+  "Cover images must be 5 MB or smaller.": "Изображение обложки должно быть не больше 5 МБ.",
+  "Crab Nebula": {
+    "translation": "Крабовидная туманность"
+  },
+  "Crafted for the curious.": {
+    "translation": "Создано для любопытных."
+  },
+  "Create account": {
+    "translation": "Создать аккаунт"
+  },
+  "Create an account": {
+    "translation": "Создать аккаунт"
+  },
+  "Create your account": {
+    "translation": "Создайте аккаунт"
+  },
+  "Create your account to save conversations, publish projects and track your progress.": {
+    "translation": "Создайте аккаунт, чтобы сохранять диалоги, публиковать проекты и отслеживать прогресс."
+  },
+  "Create your space": {
+    "translation": "Создайте своё пространство"
+  },
+  "Creator": {
+    "translation": "Автор"
+  },
+  "Credits": {
+    "translation": "Авторы"
+  },
+  "Criteria value must be at least 1.": "Значение критерия должно быть не менее 1.",
+  "Critique my approach": {
+    "translation": "Оцените мой подход"
+  },
+  "Crust": {
+    "translation": "Кора"
+  },
+  "Curator": {
+    "translation": "Куратор"
+  },
+  "Curiosity used a sky-crane landing in Gale Crater in 2012 to begin a long survey of Martian habitability.": {
+    "translation": "«Кьюриосити» совершил посадку с помощью небесного крана в кратере Гейл в 2012 году и начал долгосрочное изучение пригодности Марса для жизни."
+  },
+  "Current password": "Текущий пароль",
+  "DAILY STREAK": {
+    "translation": "ЕЖЕДНЕВНАЯ СЕРИЯ"
+  },
+  "DEMO · NOT AI": "ДЕМО · НЕ AI",
+  "DEMO · NOT SAVED": "ДЕМО · НЕ СОХРАНЯЕТСЯ",
+  "DIFFICULTY": {
+    "translation": "СЛОЖНОСТЬ"
+  },
+  "DISTANCE FROM EARTH": {
+    "translation": "РАССТОЯНИЕ ОТ ЗЕМЛИ"
+  },
+  "DISTANCE RINGS": {
+    "translation": "КОЛЬЦА ДАЛЬНОСТИ"
+  },
+  "DRAG": {
+    "translation": "ПЕРЕТАСКИВАНИЕ"
+  },
+  "Daily Challenges": {
+    "translation": "Ежедневные задания"
+  },
+  "Daily Quiz": {
+    "translation": "Ежедневная викторина"
+  },
+  "Daily Space Challenges": {
+    "translation": "Ежедневные космические задания"
+  },
+  "Daily challenges completed": {
+    "translation": "Выполнено ежедневных заданий"
+  },
+  "Daily streak": {
+    "translation": "Ежедневная серия"
+  },
+  "Dashboard": {
+    "translation": "Панель управления"
+  },
+  "Dawn was the first spacecraft to orbit two different worlds beyond Earth: Vesta and Ceres.": {
+    "translation": "«Дон» стал первым космическим аппаратом, вышедшим на орбиту двух разных миров за пределами Земли: Весты и Цереры."
+  },
+  "Day streak": {
+    "translation": "Серия дней"
+  },
+  "Deep Thinker": {
+    "translation": "Глубокомыслящий"
+  },
+  "Deep space": {
+    "translation": "Глубокий космос"
+  },
+  "Deep-space objects studied": {
+    "translation": "Изучённые далёкие объекты"
+  },
+  "Delete %(title)s": {
+    "translation": "Удалить %(title)s"
+  },
+  "Delete %(title)s permanently?": "Удалить «%(title)s» навсегда?",
+  "Delete conversation": {
+    "translation": "Удалить диалог"
+  },
+  "Delete project": "Удалить проект",
+  "Delete this conversation permanently?": {
+    "translation": "Удалить этот диалог навсегда?"
+  },
+  "Delete this project permanently?": "Удалить этот проект навсегда?",
+  "Demo URL (optional)": {
+    "translation": "Ссылка на демо (необязательно)"
+  },
+  "Demo mode": "Демо-режим",
+  "Demo mode is on. Replies are scripted locally and are never saved as AI responses.": "Демо-режим включён. Ответы создаются локально и никогда не сохраняются как ответы AI.",
+  "Demo reply — Check the goal, the evidence and the weakest assumption. Then change one thing and measure the result. This is a scripted example, not an AI-generated answer.": "Демо-ответ — Проверьте цель, доказательства и самое слабое допущение. Затем измените одну вещь и измерьте результат. Это сценарный пример, а не ответ, созданный AI.",
+  "Demo reply — I would define the idea in one sentence, give a concrete example, then connect it to something you already know. This is a scripted example, not an AI-generated answer.": "Демо-ответ — Я бы сформулировал идею одним предложением, привёл конкретный пример, а затем связал её с тем, что вы уже знаете. Это сценарный пример, а не ответ, созданный AI.",
+  "Demo reply — NOVA would clarify the goal, outline two or three options and suggest a next step. This is a scripted example, not an AI-generated answer.": "Демо-ответ — NOVA уточнила бы цель, описала бы два-три варианта и предложила бы следующий шаг. Это сценарный пример, а не ответ, созданный AI.",
+  "Demo reply — Start with the outcome, list three milestones, then choose the smallest first step you can finish today. This is a scripted example, not an AI-generated answer.": "Демо-ответ — Начните с результата, перечислите три контрольные точки, затем выберите самый маленький первый шаг, который можно завершить сегодня. Это сценарный пример, а не ответ, созданный AI.",
+  "Demonstration activity": {
+    "translation": "Демонстрационная активность"
+  },
+  "Describe the problem, approach and outcome.": {
+    "translation": "Опишите задачу, подход и результат."
+  },
+  "Desktop": {
+    "translation": "Десктоп"
+  },
+  "Determine whether Mars ever had environments capable of supporting microbial life.": {
+    "translation": "Определить, существовали ли на Марсе условия, пригодные для микробной жизни."
+  },
+  "Developed by NASA, ESA and CSA, Webb unfolded its 6.5-metre mirror after launch and began science operations in 2022.": {
+    "translation": "Созданный NASA, ESA и CSA, «Уэбб» после запуска раскрыл 6,5-метровое зеркало и начал научную работу в 2022 году."
+  },
+  "Developer API": {
+    "translation": "API для разработчиков"
+  },
+  "Diameter": {
+    "translation": "Диаметр"
+  },
+  "Did you know?": {
+    "translation": "Знаете ли вы?"
+  },
+  "Difficulty": {
+    "translation": "Сложность"
+  },
+  "Discover a Planet": {
+    "translation": "Откройте планету"
+  },
+  "Discovered by William Herschel in 1781": {
+    "translation": "Открыт Уильямом Гершелем в 1781 году"
+  },
+  "Discovered water plumes on Enceladus and revealed Titan's lakes of liquid methane.": {
+    "translation": "Обнаружило водяные струи на Энцеладе и выявило озёра жидкого метана на Титане."
+  },
+  "Discovery": {
+    "translation": "Открытие"
+  },
+  "Discussion": "Обсуждение",
+  "Display scale: planet sizes, orbital distances and speeds are visualised independently for clarity. The scientific values above use real measurements.": {
+    "translation": "Масштаб отображения: размеры планет, орбитальные расстояния и скорости показаны отдельно для наглядности. Научные значения выше основаны на реальных измерениях."
+  },
+  "Distance from Sun": {
+    "translation": "Расстояние от Солнца"
+  },
+  "Draft": {
+    "translation": "Черновик"
+  },
+  "Draft saved. Only you can see it until you publish.": {
+    "translation": "Черновик сохранён. Пока вы его не опубликуете, его видите только вы."
+  },
+  "Draft updated.": {
+    "translation": "Черновик обновлён."
+  },
+  "Drafts are hidden from the public catalog.": {
+    "translation": "Черновики не видны в публичном каталоге."
+  },
+  "Drag to rotate · scroll or pinch to zoom": {
+    "translation": "Перетаскивайте для вращения · прокручивайте или щиплите для масштаба"
+  },
+  "Each tag must be 32 characters or fewer.": "Каждый тег должен содержать не более 32 символов.",
+  "Earn %(xp)s more XP to reach level %(level)s.": {
+    "translation": "Чтобы достичь уровня %(level)s, наберите ещё %(xp)s XP."
+  },
+  "Earn three achievement badges.": {
+    "translation": "Получите три значка достижений."
+  },
+  "Earn your first 100 XP on NOVA.": {
+    "translation": "Получите первые 100 XP в NOVA."
+  },
+  "Earned": {
+    "translation": "Заработано"
+  },
+  "Earned %(date)s": {
+    "translation": "Получено %(date)s"
+  },
+  "Earned Progress": {
+    "translation": "Заработанный прогресс"
+  },
+  "Earned a new badge": {
+    "translation": "Получил новую награду"
+  },
+  "Earth": {
+    "translation": "Земля"
+  },
+  "Earth's 23.4° axial tilt changes how sunlight is distributed through the year.": {
+    "translation": "Наклон оси Земли 23,4° меняет распределение солнечного света в течение года."
+  },
+  "Earth's Moon": {
+    "translation": "Луна"
+  },
+  "Earth's axial tilt": {
+    "translation": "Наклон оси Земли"
+  },
+  "Earth's interior has four distinct layers.": {
+    "translation": "Недра Земли состоит из четырёх различных слоёв."
+  },
+  "Earth's only natural satellite, shaped by impacts and stabilising our planet's axial tilt.": {
+    "translation": "Единственный естественный спутник Земли, сформированный ударами и стабилизирующий наклон земной оси."
+  },
+  "Earth's thin, solid outer shell, averaging only 15–20 km thick. It forms the continents and ocean floors.": {
+    "translation": "Тонкая твёрдая внешняя оболочка Земли толщиной в среднем всего 15–20 км. Она образует материки и океаническое дно."
+  },
+  "Eco": {
+    "translation": "Эко"
+  },
+  "Eco mode: off": {
+    "translation": "Экорежим: выключен"
+  },
+  "Eco mode: on": {
+    "translation": "Экорежим: включён"
+  },
+  "Edit profile": {
+    "translation": "Редактировать профиль"
+  },
+  "Edit project": {
+    "translation": "Редактировать проект"
+  },
+  "Edmund Halley predicted its return in 1758; it was the first comet recognised as periodic.": {
+    "translation": "Эдмунд Галлей предсказал её возвращение в 1758 году; это первая комета, признанная периодической."
+  },
+  "Eight": {
+    "translation": "Восемь"
+  },
+  "Email": {
+    "translation": "Электронная почта"
+  },
+  "Email address": {
+    "translation": "Адрес электронной почты"
+  },
+  "Enceladus": {
+    "translation": "Энцелад"
+  },
+  "Encrypted": {
+    "translation": "Зашифровано"
+  },
+  "Encyclopedia": {
+    "translation": "Энциклопедия"
+  },
+  "Endless Loop": {
+    "translation": "Бесконечная петля"
+  },
+  "Energy generation": {
+    "translation": "Выработка энергии"
+  },
+  "Engine": {
+    "translation": "Движок"
+  },
+  "Enter 3D World": {
+    "translation": "Войти в 3D-мир"
+  },
+  "Enter AI Studio": {
+    "translation": "Войти в AI Studio"
+  },
+  "Enter a title.": "Введите название.",
+  "Enter the email address on your NOVA account. If it exists, we will send a secure reset link.": "Введите адрес электронной почты вашего аккаунта NOVA. Если он существует, мы отправим безопасную ссылку для сброса пароля.",
+  "Enter to send · Shift + Enter for a new line · Demo replies are scripted locally and are never saved as AI responses": "Enter — отправить · Shift + Enter — новая строка · Демо-ответы создаются локально и никогда не сохраняются как ответы AI",
+  "Enter to send · Shift + Enter for a new line · Messages are sent to your configured provider": {
+    "translation": "Enter — отправить · Shift + Enter — новая строка · Сообщения отправляются настроенному провайдеру"
+  },
+  "Enter world": {
+    "translation": "Войти в мир"
+  },
+  "Enter your current password to change your email address.": "Введите текущий пароль, чтобы изменить адрес электронной почты.",
+  "Entered the 3D World": {
+    "translation": "Вход в 3D-мир"
+  },
+  "Entered the Space Hub": {
+    "translation": "Вошёл в Космический центр"
+  },
+  "Environment": {
+    "translation": "Окружение"
+  },
+  "Every answer is data. Try another run.": {
+    "translation": "Каждый ответ — данные. Попробуйте ещё раз."
+  },
+  "Every badge has been earned.": {
+    "translation": "Все значки получены."
+  },
+  "Every badge has been earned. Remarkable.": {
+    "translation": "Все значки получены. Превосходно."
+  },
+  "Every meaningful action moves you forward. XP, levels, streaks and badges reflect real activity — not vanity metrics.": {
+    "translation": "Каждое значимое действие двигает вас вперёд. XP, уровни, серии и значки отражают реальную активность, а не пустые цифры."
+  },
+  "Everything here comes from saved NOVA records — no demo numbers.": {
+    "translation": "Всё здесь взято из сохранённых записей NOVA — никаких демонстрационных чисел."
+  },
+  "Exchange 25 messages in AI Studio.": {
+    "translation": "Обменяйтесь 25 сообщениями в AI Studio."
+  },
+  "Exit demo": "Выйти из демо-режима",
+  "Exoplanets": {
+    "translation": "Экзопланеты"
+  },
+  "Explain a concept simply": {
+    "translation": "Объясните понятие простыми словами"
+  },
+  "Exploration": {
+    "translation": "Исследования"
+  },
+  "Exploration modules": {
+    "translation": "Исследовательские модули"
+  },
+  "Explore 3D World": {
+    "translation": "Исследовать 3D-мир"
+  },
+  "Explore API": {
+    "translation": "Изучить API"
+  },
+  "Explore Jezero Crater for signs of ancient microbial life and cache samples for future return.": {
+    "translation": "Исследовать кратер Езеро в поисках следов древней микробной жизни и собрать образцы для будущей доставки."
+  },
+  "Explore NOVA community rankings based on published work, streaks, badges and XP.": {
+    "translation": "Изучайте рейтинг сообщества NOVA на основе опубликованных проектов, серий, значков и XP."
+  },
+  "Explore a Mission": {
+    "translation": "Изучите миссию"
+  },
+  "Explore a scientific solar system of eight planets, orbital paths and detailed planetary profiles. Every object responds to your presence.": {
+    "translation": "Изучайте научную Солнечную систему из восьми планет, орбитальных путей и подробных профилей планет. Каждый объект реагирует на ваши действия."
+  },
+  "Explore a scientific universe of planets, orbital systems and interactive artifacts. Every object responds to your presence.": {
+    "translation": "Исследуйте научную вселенную планет, орбитальных систем и интерактивных артефактов. Каждый объект реагирует на ваше присутствие."
+  },
+  "Explore an interactive solar system with eight planets, orbital paths and scientific profiles in the NOVA 3D World.": {
+    "translation": "Изучайте интерактивную Солнечную систему с восемью планетами, орбитальными путями и научными профилями в 3D-мире NOVA."
+  },
+  "Explore five different space missions.": {
+    "translation": "Изучите пять разных космических миссий."
+  },
+  "Explore projects built by the NOVA community. Search by name, technology or category.": {
+    "translation": "Откройте проекты сообщества NOVA. Ищите по названию, технологии или категории."
+  },
+  "Explore the NOVA AI Studio workspace with saved conversations and clearly labelled demo interactions. External AI calls are disabled until integration is enabled later.": "Изучайте рабочее пространство NOVA AI Studio с сохранёнными диалогами и явно помеченными демо-взаимодействиями. Внешние вызовы AI отключены до тех пор, пока интеграция не будет включена позже.",
+  "Explore the full catalog": {
+    "translation": "Исследовать весь каталог"
+  },
+  "Explore the universe, layer by layer": {
+    "translation": "Изучайте Вселенную слой за слоем"
+  },
+  "Explore what the community is building. Search by name, technology or category — and publish your own.": {
+    "translation": "Узнайте, что создаёт сообщество. Ищите по названию, технологии или категории — и публикуйте свои проекты."
+  },
+  "Explored mission": {
+    "translation": "Изученная миссия"
+  },
+  "Explored the 3D World": {
+    "translation": "Изучил 3D-мир"
+  },
+  "Explored the interactive NOVA environment": {
+    "translation": "Исследование интерактивной среды NOVA"
+  },
+  "Explorer": {
+    "translation": "Исследователь"
+  },
+  "Explorer at NOVA": {
+    "translation": "Исследователь в NOVA"
+  },
+  "Explorer profile": {
+    "translation": "Профиль исследователя"
+  },
+  "Explorers": {
+    "translation": "Исследователи"
+  },
+  "Extended mission": {
+    "translation": "Расширенная миссия"
+  },
+  "External AI calls are disabled in this build. Demo replies are scripted locally and are never saved as AI responses.": "В этой сборке внешние вызовы AI отключены. Демо-ответы создаются локально и никогда не сохраняются как ответы AI.",
+  "External AI provider calls are disabled in this build. Use Demo mode to explore the interface.": "В этой сборке вызовы внешнего провайдера AI отключены. Для изучения интерфейса используйте демо-режим.",
+  "FILTER BY OBJECT": {
+    "translation": "ФИЛЬТР ПО ОБЪЕКТУ"
+  },
+  "FRAGMENT": {
+    "translation": "ФРАГМЕНТ"
+  },
+  "Famous stars": {
+    "translation": "Знаменитые звёзды"
+  },
+  "Favorite Missions": {
+    "translation": "Любимые миссии"
+  },
+  "Favorite Planets": {
+    "translation": "Любимые планеты"
+  },
+  "Favorite mission": {
+    "translation": "Любимая миссия"
+  },
+  "Favorite planet": {
+    "translation": "Любимая планета"
+  },
+  "Feature this project on the home page": {
+    "translation": "Показать этот проект на главной странице"
+  },
+  "Featured projects appear on the home page.": {
+    "translation": "Избранные проекты появляются на главной странице."
+  },
+  "Feed status": {
+    "translation": "Состояние ленты"
+  },
+  "Finish a guided tour route and record the completion.": {
+    "translation": "Завершите маршрут экскурсии и сохраните результат."
+  },
+  "Finish the requirement first": {
+    "translation": "Сначала выполните условие"
+  },
+  "First Contact": {
+    "translation": "Первый контакт"
+  },
+  "First Discovery": {
+    "translation": "Первое открытие"
+  },
+  "First Light": {
+    "translation": "Первый свет"
+  },
+  "First name": {
+    "translation": "Имя"
+  },
+  "Five dated tasks. Each one can be completed once per local day.": {
+    "translation": "Пять заданий с датой; каждое можно выполнить один раз в местный день."
+  },
+  "Five random questions from each difficulty. Explanations turn every answer into a learning moment.": {
+    "translation": "Пять случайных вопросов каждого уровня. Объяснения превращают каждый ответ в момент обучения."
+  },
+  "Focus in 3D World": {
+    "translation": "Показать в 3D World"
+  },
+  "Focus planet": {
+    "translation": "Навести на планету"
+  },
+  "Focus selected object": {
+    "translation": "Навести на выбранный объект"
+  },
+  "Focus selected planet": {
+    "translation": "Навести на выбранную планету"
+  },
+  "Forgot your password?": "Забыли пароль?",
+  "Found evidence of ancient lakes, organic molecules and seasonal methane variations in Gale Crater.": {
+    "translation": "Нашло свидетельства древних озёр, органических молекул и сезонных изменений метана в кратере Гейл."
+  },
+  "Found switchbacks in the solar wind and showed that the corona is hotter than the visible surface.": {
+    "translation": "Обнаружило повороты солнечного ветра и показало, что корона горячее видимой поверхности."
+  },
+  "Found that Jupiter's storms extend far below the cloud tops and that its core may be diluted.": {
+    "translation": "Выявило, что штормы Юпитера простираются глубоко под облаками и что его ядро может быть размытым."
+  },
+  "From curiosity to": {
+    "translation": "От любопытства к"
+  },
+  "From the centre outward: core, radiative zone, convective zone, photosphere, chromosphere and corona. The corona extends far into space and is much hotter than the visible surface.": {
+    "translation": "От центра наружу: ядро, радиационная зона, конвективная зона, фотосфера, хромосфера и корона. Корона простирается далеко в космос и намного горячее видимой поверхности."
+  },
+  "Full description": {
+    "translation": "Полное описание"
+  },
+  "Full log": {
+    "translation": "Полный журнал"
+  },
+  "Full rankings": {
+    "translation": "Полный рейтинг"
+  },
+  "GAS GIANT": {
+    "translation": "ГАЗОВЫЙ ГИГАНТ"
+  },
+  "GOAL": {
+    "translation": "ЦЕЛЬ"
+  },
+  "Galaxies": {
+    "translation": "Галактики"
+  },
+  "Galaxy Explorer": {
+    "translation": "Исследователь галактик"
+  },
+  "Ganymede": {
+    "translation": "Ганимед"
+  },
+  "Ganymede is the only moon known to generate its own magnetic field.": {
+    "translation": "Ганимед — единственный известный спутник, создающий собственное магнитное поле."
+  },
+  "Ganymede, a moon of Jupiter, is larger than the planet Mercury.": {
+    "translation": "Ганимед, спутник Юпитера, больше планеты Меркурий."
+  },
+  "Get started": {
+    "translation": "Начать"
+  },
+  "Go to dashboard": "Перейти к панели управления",
+  "Gold": {
+    "translation": "Золото"
+  },
+  "Gravity alone": {
+    "translation": "Только гравитация"
+  },
+  "Gravity: off": {
+    "translation": "Гравитация: выкл."
+  },
+  "Gravity: on": {
+    "translation": "Гравитация: вкл."
+  },
+  "Guided Space Tours": {
+    "translation": "Экскурсии по космосу"
+  },
+  "Guided Tours": {
+    "translation": "Экскурсии"
+  },
+  "Guided tours completed": {
+    "translation": "Завершённые экскурсии"
+  },
+  "HISTORY": {
+    "translation": "ИСТОРИЯ"
+  },
+  "HOVER": {
+    "translation": "НАВЕДЕНИЕ"
+  },
+  "Halley's Comet": {
+    "translation": "Комета Галлея"
+  },
+  "Has identified surprisingly early massive galaxies and detailed molecular signatures in exoplanet atmospheres.": {
+    "translation": "Обнаружило удивительно ранние массивные галактики и детальные молекулярные сигнатуры в атмосферах экзопланет."
+  },
+  "Has returned the first close-up images of the Sun's poles and revealed fine structures in the solar corona.": {
+    "translation": "Получены первые детальные снимки полюсов Солнца и выявлены тонкие структуры солнечной короны."
+  },
+  "Headline": {
+    "translation": "Заголовок"
+  },
+  "Hello": "Здравствуйте",
+  "Help me plan a project": {
+    "translation": "Помогите спланировать проект"
+  },
+  "Helped measure the expansion rate of the universe and documented star formation in unprecedented detail.": {
+    "translation": "Помогло измерить скорость расширения Вселенной и детально задокументировать звёздообразование."
+  },
+  "Here's what's happening across your NOVA workspace today.": {
+    "translation": "Вот что происходит сегодня в вашем пространстве NOVA."
+  },
+  "Hex accent colour for this category.": {
+    "translation": "Акцентный цвет категории в HEX-формате."
+  },
+  "High": {
+    "translation": "Высокое"
+  },
+  "Hover over an object to reveal its story. Click to focus your view on it.": {
+    "translation": "Наведите на объект, чтобы узнать его историю. Щёлкните, чтобы рассмотреть его ближе."
+  },
+  "How it works": {
+    "translation": "Как это работает"
+  },
+  "How many major planets orbit the Sun?": {
+    "translation": "Сколько основных планет вращается вокруг Солнца?"
+  },
+  "Hubble": {
+    "translation": "Хаббл"
+  },
+  "Hubble was deployed from Space Shuttle Discovery in 1990 and later serviced five times by astronauts.": {
+    "translation": "«Хаббл» был развёрнут с шаттла «Дискавери» в 1990 году и позже пять раз обслуживался астронавтами."
+  },
+  "Hydrogen": {
+    "translation": "Водород"
+  },
+  "Hydrogen and helium around a dense core; ammonia cloud bands": {
+    "translation": "Водород и гелий вокруг плотного ядра; полосы аммиачных облаков"
+  },
+  "Hydrogen and helium with ammonia clouds and water-ice rings": {
+    "translation": "Водород и гелий с аммиачными облаками и кольцами из водяного льда"
+  },
+  "Hydrogen fusion into helium": {
+    "translation": "Синтез водорода в гелий"
+  },
+  "Hydrogen makes up most of the Sun's mass; helium is the second most abundant element.": {
+    "translation": "Большую часть массы Солнца составляет водород; гелий — второй по распространённости элемент."
+  },
+  "Hydrogen nuclei fuse into helium in the core, releasing energy from the mass difference.": {
+    "translation": "В ядре ядра водорода сливаются в гелий, высвобождая энергию из разности масс."
+  },
+  "Hydrogen, helium and methane around a water-ammonia icy interior": {
+    "translation": "Водород, гелий и метан вокруг водно-аммиачного ледяного ядра"
+  },
+  "Hydrogen, helium and methane with a hot, dense icy interior": {
+    "translation": "Водород, гелий и метан при горячем плотном ледяном ядре"
+  },
+  "ICE GIANT": {
+    "translation": "ЛЕДЯНОЙ ГИГАНТ"
+  },
+  "INITIALIZING": {
+    "translation": "ИНИЦИАЛИЗАЦИЯ"
+  },
+  "INTERESTING FACT": {
+    "translation": "ИНТЕРЕСНЫЙ ФАКТ"
+  },
+  "INTERESTING FACTS": {
+    "translation": "ИНТЕРЕСНЫЕ ФАКТЫ"
+  },
+  "Icy small bodies that develop glowing comas and tails when warmed by the Sun.": {
+    "translation": "Ледяные малые тела, у которых при нагреве Солнцем образуются светящаяся кома и хвост."
+  },
+  "If an account matches that address, a password reset link is on its way. The link expires in one hour.": "Если аккаунт с таким адресом существует, ссылка для сброса пароля уже отправлена. Ссылка действительна один час.",
+  "If you did not request this, you can safely ignore this email.": "Если вы не запрашивали это, просто проигнорируйте это письмо.",
+  "Importance": {
+    "translation": "Значение"
+  },
+  "In the core, hydrogen nuclei fuse into helium under extreme pressure and temperature. The mass difference is released as energy, which takes thousands of years to reach the photosphere and about 8 minutes 20 seconds to reach Earth as sunlight.": {
+    "translation": "В ядре при экстремальных давлении и температуре ядра водорода сливаются в гелий. Разность масс выделяется как энергия: до фотосферы она идёт тысячи лет, а до Земли свет доходит примерно за 8 минут 20 секунд."
+  },
+  "Inner core": {
+    "translation": "Внутреннее ядро"
+  },
+  "Inspect an object": {
+    "translation": "Изучить объект"
+  },
+  "Inspect today's mission and record it as explored.": {
+    "translation": "Изучите миссию дня и отметьте её как исследованную."
+  },
+  "Intelligence,": {
+    "translation": "Интеллект,"
+  },
+  "Intelligence, rendered.": {
+    "translation": "Интеллект, воплощённый."
+  },
+  "Interactive 3D planet model": {
+    "translation": "Интерактивная 3D-модель планеты"
+  },
+  "Interactive 3D schematic — distances use a logarithmic scale; object sizes are symbolic.": {
+    "translation": "Интерактивная 3D-схема — расстояния указаны в логарифмическом масштабе, размеры объектов условные."
+  },
+  "Interactive deep-space distance map": {
+    "translation": "Интерактивная карта расстояний далёкого космоса"
+  },
+  "Interactive measurement chart": {
+    "translation": "Интерактивная диаграмма измерений"
+  },
+  "Interactive science deck": {
+    "translation": "Интерактивная научная панель"
+  },
+  "Interactive solar system with a selectable Sun and planets": {
+    "translation": "Интерактивная Солнечная система с выбираемыми Солнцем и планетами"
+  },
+  "Interactive solar system with selectable planets": {
+    "translation": "Интерактивная Солнечная система с выбираемыми планетами"
+  },
+  "Interactive three-dimensional NOVA environment": {
+    "translation": "Интерактивная трёхмерная среда NOVA"
+  },
+  "Interesting facts": {
+    "translation": "Интересные факты"
+  },
+  "Intermediate": {
+    "translation": "Средний"
+  },
+  "Invalid JSON body.": {
+    "translation": "Некорректное тело JSON."
+  },
+  "Invalid comment.": "Некорректный комментарий.",
+  "Invalid conversation.": {
+    "translation": "Некорректный диалог."
+  },
+  "Invalid leaderboard sort option.": "Недопустимый вариант сортировки таблицы лидеров.",
+  "Invalid response from the server.": {
+    "translation": "Некорректный ответ сервера."
+  },
+  "Io": {
+    "translation": "Ио"
+  },
+  "Io, Europa, Ganymede, Callisto (Galilean moons)": {
+    "translation": "Ио, Европа, Ганимед, Каллисто (галилеевы спутники)"
+  },
+  "Iron": {
+    "translation": "Железо"
+  },
+  "Iron oxide minerals give Mars its reddish colour.": {
+    "translation": "Минералы оксида железа придают Марсу красноватый цвет."
+  },
+  "Iron-rich core beneath a silicate mantle and cratered crust": {
+    "translation": "Железное ядро под силикатной мантией и кратерированной корой"
+  },
+  "It was the first Earth-sized planet confirmed in the habitable zone of another star.": {
+    "translation": "Это первая планета размером с Землю, подтверждённая в зоне обитаемости другой звезды."
+  },
+  "Its 98° tilt means each pole gets about 42 years of continuous sunlight and darkness.": {
+    "translation": "Его наклон 98° означает, что каждый полюс получает около 42 лет непрерывного солнечного света и 42 года темноты."
+  },
+  "Its white-dwarf companion was the first white dwarf ever discovered.": {
+    "translation": "Её спутник — белый карлик — был первым открытым белым карликом."
+  },
+  "James Webb Space Telescope": {
+    "translation": "Космический телескоп «Джеймс Уэбб»"
+  },
+  "Join NOVA": {
+    "translation": "Присоединиться к NOVA"
+  },
+  "Join a platform built for people who would rather make the next thing than talk about it.": {
+    "translation": "Присоединяйтесь к платформе для тех, кто предпочитает создавать следующее, а не обсуждать его."
+  },
+  "Join in seconds. Your profile, XP and activity history become the home base for everything you do.": {
+    "translation": "Регистрация займёт считаные секунды. Профиль, XP и история активности станут основной базой для всего, что вы делаете."
+  },
+  "Joined NOVA": {
+    "translation": "Присоединение к NOVA"
+  },
+  "Jump to any stop": {
+    "translation": "Перейдите к любой остановке"
+  },
+  "Juno entered orbit around Jupiter in 2016 on a highly elliptical path designed to limit radiation exposure.": {
+    "translation": "«Юнона» вышла на орбиту Юпитера в 2016 году по сильно вытянутой эллиптической траектории, снижающей радиационное воздействие."
+  },
+  "Jupiter": {
+    "translation": "Юпитер"
+  },
+  "Jupiter's diameter is about 139,820 km, more than eleven times Earth's.": {
+    "translation": "Диаметр Юпитера около 139 820 км — более чем в одиннадцать раз больше земного."
+  },
+  "Jupiter's largest moon and the largest moon in the Solar System, with a subsurface ocean.": {
+    "translation": "Самый большой спутник Юпитера и самый крупный спутник Солнечной системы с подповерхностным океаном."
+  },
+  "KEY DISCOVERY": {
+    "translation": "КЛЮЧЕВОЕ ОТКРЫТИЕ"
+  },
+  "KEY MEASUREMENTS": {
+    "translation": "КЛЮЧЕВЫЕ ПОКАЗАТЕЛИ"
+  },
+  "Keep a 3-day activity streak.": {
+    "translation": "Поддерживайте серию активности 3 дня."
+  },
+  "Kepler-186f": {
+    "translation": "Kepler-186f"
+  },
+  "Keyboard controls": {
+    "translation": "Управление с клавиатуры"
+  },
+  "Keys never reach the browser": {
+    "translation": "Ключи не попадают в браузер"
+  },
+  "Known moons": {
+    "translation": "Известные спутники"
+  },
+  "Known since antiquity": {
+    "translation": "Известна с древности"
+  },
+  "Known since antiquity · Galilean moons discovered in 1610": {
+    "translation": "Известна с древности · галилеевы спутники открыты в 1610 году"
+  },
+  "Known since antiquity · rings observed by Galileo in 1610": {
+    "translation": "Известна с древности · кольца наблюдал Галилей в 1610 году"
+  },
+  "LAUNCH": {
+    "translation": "ЗАПУСК"
+  },
+  "LAYER": {
+    "translation": "СЛОЙ"
+  },
+  "LAYER INFORMATION": {
+    "translation": "ИНФОРМАЦИЯ О СЛОЕ"
+  },
+  "LEADERBOARD RANK": {
+    "translation": "МЕСТО В ТАБЛИЦЕ"
+  },
+  "LEVEL": {
+    "translation": "УРОВЕНЬ"
+  },
+  "Labels: off": {
+    "translation": "Метки: выкл."
+  },
+  "Labels: on": {
+    "translation": "Метки: вкл."
+  },
+  "Land the first humans on the Moon and return them safely to Earth.": {
+    "translation": "Доставить первых людей на Луну и безопасно вернуть их на Землю."
+  },
+  "Language": {
+    "translation": "Язык"
+  },
+  "Last name": {
+    "translation": "Фамилия"
+  },
+  "Latest from NASA Science": {
+    "translation": "Последние новости NASA Science"
+  },
+  "Launched in 1977, Voyager 1 flew past Jupiter and Saturn before crossing into interstellar space in 2012.": {
+    "translation": "Запущенный в 1977 году «Вояджер-1» пролетел мимо Юпитера и Сатурна, а в 2012 году вышел в межзвёздное пространство."
+  },
+  "Launched in 2020 as an ESA–NASA partnership, it uses repeated gravity assists to tilt its orbit over the Sun's poles.": {
+    "translation": "Запущенный в 2020 году в рамках партнёрства ESA и NASA, аппарат использует повторные гравитационные манёвры, чтобы наклонить орбиту над полюсами Солнца."
+  },
+  "Launched weeks before Voyager 1, Voyager 2 remains the only spacecraft to visit all four giant planets.": {
+    "translation": "Запущенный за несколько недель до «Вояджера-1», «Вояджер-2» остаётся единственным аппаратом, посетившим все четыре планеты-гиганта."
+  },
+  "Leaderboard": {
+    "translation": "Таблица лидеров"
+  },
+  "Learn a Space Fact": {
+    "translation": "Узнайте космический факт"
+  },
+  "Learned a space fact": {
+    "translation": "Космический факт изучен"
+  },
+  "Learning Analytics": {
+    "translation": "Аналитика обучения"
+  },
+  "Learning events": {
+    "translation": "События обучения"
+  },
+  "Level": {
+    "translation": "Уровень"
+  },
+  "Level %(level)s · %(badges)s badges": {
+    "translation": "Уровень %(level)s · %(badges)s значков"
+  },
+  "Library items saved": {
+    "translation": "Сохранённые элементы библиотеки"
+  },
+  "Light leaving the Sun reaches Earth in about 8 minutes 20 seconds, while energy made in the core can take tens of thousands of years to work outward.": {
+    "translation": "Свет, покинувший Солнце, достигает Земли примерно за 8 минут 20 секунд, а энергии из ядра требуется десятки тысяч лет, чтобы подняться на поверхность."
+  },
+  "Light travel time to Earth": {
+    "translation": "Время прохождения света до Земли"
+  },
+  "Like %(title)s": {
+    "translation": "Оценить %(title)s"
+  },
+  "Liked": {
+    "translation": "Понравилось"
+  },
+  "Liquid water covers about 71% of Earth's surface and its magnetic field deflects the solar wind.": {
+    "translation": "Жидкая вода покрывает около 71% поверхности Земли, а магнитное поле отклоняет солнечный ветер."
+  },
+  "Live Dashboard": {
+    "translation": "Панель управления в реальном времени"
+  },
+  "Live demo": {
+    "translation": "Живая демонстрация"
+  },
+  "Live from NASA": {
+    "translation": "Свежее из NASA"
+  },
+  "Loading NASA headlines…": {
+    "translation": "Загрузка новостей NASA…"
+  },
+  "Loading missions…": {
+    "translation": "Загрузка миссий…"
+  },
+  "Loading planet surface…": {
+    "translation": "Загрузка поверхности планеты…"
+  },
+  "Loading saved results…": {
+    "translation": "Загрузка сохранённых результатов…"
+  },
+  "Loading your space data…": {
+    "translation": "Загрузка ваших космических данных…"
+  },
+  "Loading…": {
+    "translation": "Загрузка…"
+  },
+  "Location": {
+    "translation": "Местоположение"
+  },
+  "Locked": {
+    "translation": "Заблокировано"
+  },
+  "Log this fact": {
+    "translation": "Записать этот факт"
+  },
+  "Luminous": {
+    "translation": "Сияющий"
+  },
+  "MEMBER ACCESS": {
+    "translation": "ДОСТУП УЧАСТНИКА"
+  },
+  "MESSENGER launched in 2004, orbited Mercury from 2011 and ended in a controlled impact in 2015.": {
+    "translation": "«MESSENGER» был запущен в 2004 году, выходил на орбиту Меркурия в 2011-м и завершил миссию управляемым ударом в 2015 году."
+  },
+  "MODE": {
+    "translation": "РЕЖИМ"
+  },
+  "MODEL": {
+    "translation": "МОДЕЛЬ"
+  },
+  "Main navigation": {
+    "translation": "Основная навигация"
+  },
+  "Major moons": {
+    "translation": "Крупнейшие спутники"
+  },
+  "Manage": {
+    "translation": "Управлять"
+  },
+  "Mantle": {
+    "translation": "Мантия"
+  },
+  "Map Mercury's surface, composition and magnetic field from orbit.": {
+    "translation": "Снимите поверхность, состав и магнитное поле Меркурия с орбиты."
+  },
+  "Map Pluto and then investigate worlds in the distant Kuiper Belt.": {
+    "translation": "Собрать карту Плутона, затем исследовать миры далёкого пояса Койпера."
+  },
+  "Mariner 10 · MESSENGER · BepiColombo": {
+    "translation": "Mariner 10 · MESSENGER · BepiColombo"
+  },
+  "Mark as explored": {
+    "translation": "Отметить как изученное"
+  },
+  "Mark as studied": {
+    "translation": "Отметить как изученное"
+  },
+  "Mars": {
+    "translation": "Марс"
+  },
+  "Mass": {
+    "translation": "Масса"
+  },
+  "Mass (Earth = 1)": {
+    "translation": "Масса (Земля = 1)"
+  },
+  "Master planets, missions, tours and deep-space objects.": {
+    "translation": "Освойте планеты, миссии, экскурсии и далёкие космические объекты."
+  },
+  "Mean temperature": {
+    "translation": "Средняя температура"
+  },
+  "Measure Jupiter's gravity, magnetic field and deep atmosphere from a polar orbit.": {
+    "translation": "Измерить гравитацию, магнитное поле и глубокую атмосферу Юпитера с полярной орбиты."
+  },
+  "Member": {
+    "translation": "Участник"
+  },
+  "Member since %(date)s": {
+    "translation": "Участник с %(date)s"
+  },
+  "Mercury": {
+    "translation": "Меркурий"
+  },
+  "Mercury orbits at an average distance of about 58 million kilometres from the Sun.": {
+    "translation": "Меркурий вращается вокруг Солнца на среднем расстоянии около 58 млн км."
+  },
+  "Message NOVA": {
+    "translation": "Написать NOVA"
+  },
+  "Message NOVA…": {
+    "translation": "Написать NOVA…"
+  },
+  "Message cannot be empty.": {
+    "translation": "Сообщение не может быть пустым."
+  },
+  "Message must be between 1 and 4000 characters.": {
+    "translation": "Сообщение должно содержать от 1 до 4000 символов."
+  },
+  "Message must be text.": "Сообщение должно быть текстом.",
+  "Message rate limit reached.": {
+    "translation": "Достигнут лимит сообщений."
+  },
+  "Miranda, Ariel, Umbriel, Titania, Oberon": {
+    "translation": "Миранда, Ариэль, Умбриэль, Титания, Оберон"
+  },
+  "Mission Expert": {
+    "translation": "Эксперт по миссиям"
+  },
+  "Mission debrief": {
+    "translation": "Итоги миссии"
+  },
+  "Missions": {
+    "translation": "Миссии"
+  },
+  "Missions explored": {
+    "translation": "Изученные миссии"
+  },
+  "Momentum": {
+    "translation": "Импульс"
+  },
+  "Moon": {
+    "translation": "Луна"
+  },
+  "Moons": {
+    "translation": "Спутники"
+  },
+  "More in %(category)s": {
+    "translation": "Ещё в категории %(category)s"
+  },
+  "Most liked": {
+    "translation": "Больше всего оценок"
+  },
+  "Most viewed": {
+    "translation": "Больше всего просмотров"
+  },
+  "Move through a living field of light and geometry in the interactive NOVA 3D World.": {
+    "translation": "Двигайтесь сквозь живое поле света и геометрии в интерактивном 3D-мире NOVA."
+  },
+  "Move through a living field of light and geometry. Every object responds to your presence.": {
+    "translation": "Двигайтесь сквозь живое поле света и геометрии. Каждый объект реагирует на ваше присутствие."
+  },
+  "My Space Profile": {
+    "translation": "Мой космический профиль"
+  },
+  "My profile": {
+    "translation": "Мой профиль"
+  },
+  "M⊕": {
+    "translation": "M⊕"
+  },
+  "NASA Science headlines are provided by the agency and cached on this server; NOVA does not rewrite their publication times.": {
+    "translation": "Заголовки NASA Science предоставляются агентством и кэшируются на этом сервере; NOVA не изменяет время их публикации."
+  },
+  "NASA feed updated": {
+    "translation": "Лента NASA обновлена"
+  },
+  "NOVA PLATFORM": {
+    "translation": "ПЛАТФОРМА NOVA"
+  },
+  "NOVA activity": {
+    "translation": "Активность NOVA"
+  },
+  "NOVA community.": {
+    "translation": "сообществом NOVA."
+  },
+  "NOVA connects conversation, creation and exploration into a single coherent workflow — without the noise.": {
+    "translation": "NOVA объединяет общение, создание и исследование в единый согласованный процесс — без лишнего шума."
+  },
+  "NOVA home": {
+    "translation": "Главная NOVA"
+  },
+  "NOVA is an immersive platform for intelligent tools, spatial experiences and ambitious builders.": {
+    "translation": "NOVA — иммерсивная платформа для интеллектуальных инструментов, пространственных впечатлений и амбициозных авторов."
+  },
+  "Name of an icon in the local icon set.": {
+    "translation": "Название иконки из локального набора иконок."
+  },
+  "Named after physicist Eugene Parker, the probe launched in 2018 to make the first dive through the Sun's corona.": {
+    "translation": "Названный в честь физика Юджина Паркера, аппарат был запущен в 2018 году для первого погружения в солнечную корону."
+  },
+  "Nebula": {
+    "translation": "Туманность"
+  },
+  "Nebulae": {
+    "translation": "Туманности"
+  },
+  "Neptune": {
+    "translation": "Нептун"
+  },
+  "Network": {
+    "translation": "Сеть"
+  },
+  "Network error while creating a conversation.": {
+    "translation": "Ошибка сети при создании диалога."
+  },
+  "Network error while deleting.": {
+    "translation": "Ошибка сети при удалении."
+  },
+  "Network error — your message was not sent.": {
+    "translation": "Ошибка сети — сообщение не отправлено."
+  },
+  "New %(category)s project added to the catalog": {
+    "translation": "В каталог добавлен новый проект в категории %(category)s"
+  },
+  "New Horizons": {
+    "translation": "New Horizons"
+  },
+  "New Horizons launched in 2006, flew past Pluto in 2015 and later visited the Kuiper Belt object Arrokoth.": {
+    "translation": "«Новые горизонты» стартовали в 2006 году, пролетели мимо Плутона в 2015-м и позже посетили объект Пояса Койпера Аррокот."
+  },
+  "New conversation": {
+    "translation": "Новый диалог"
+  },
+  "New project": {
+    "translation": "Новый проект"
+  },
+  "New to NOVA?": {
+    "translation": "Впервые в NOVA?"
+  },
+  "Newest first": {
+    "translation": "Сначала новые"
+  },
+  "Next level": {
+    "translation": "Следующий уровень"
+  },
+  "Next milestones": {
+    "translation": "Следующие цели"
+  },
+  "Next page": {
+    "translation": "Следующая страница"
+  },
+  "Next question": {
+    "translation": "Следующий вопрос"
+  },
+  "Next stop": {
+    "translation": "Следующая остановка"
+  },
+  "Nexus": {
+    "translation": "Nexus"
+  },
+  "Nine": {
+    "translation": "Девять"
+  },
+  "Nitrogen-oxygen atmosphere, silicate mantle and liquid-water oceans": {
+    "translation": "Азотно-кислородная атмосфера, силикатная мантия и океаны жидкой воды"
+  },
+  "No AI credentials are configured on this server.": {
+    "translation": "На этом сервере не настроены учётные данные AI."
+  },
+  "No NASA headlines are available right now.": {
+    "translation": "Сейчас новости NASA недоступны."
+  },
+  "No active badges are configured.": {
+    "translation": "Активные значки не настроены."
+  },
+  "No activity recorded yet.": {
+    "translation": "Активность пока не зафиксирована."
+  },
+  "No articles match this search.": {
+    "translation": "По этому запросу статей не найдено."
+  },
+  "No badges earned yet.": {
+    "translation": "Значки пока не получены."
+  },
+  "No badges have been configured yet.": "Значки пока не настроены.",
+  "No badges yet. Publishing your first project is a great place to start.": {
+    "translation": "Значков пока нет. Начните с публикации первого проекта."
+  },
+  "No challenges are configured.": {
+    "translation": "Задания не настроены."
+  },
+  "No comments yet. Start the conversation.": "Комментариев пока нет. Начните обсуждение.",
+  "No conversations yet. Start one below.": {
+    "translation": "Диалогов пока нет. Начните новый ниже."
+  },
+  "No explorers yet.": {
+    "translation": "Исследователей пока нет."
+  },
+  "No guided tours completed yet.": {
+    "translation": "Экскурсии ещё не завершены."
+  },
+  "No matching body in this 3D scene": {
+    "translation": "В этой 3D-сцене нет подходящего объекта"
+  },
+  "No missions match this filter.": {
+    "translation": "По этому фильтру миссий не найдено."
+  },
+  "No missions match this filter. Try another object or search term.": {
+    "translation": "По этому фильтру миссий не найдено. Попробуйте другой объект или запрос."
+  },
+  "No objects in this category.": {
+    "translation": "В этой категории нет объектов."
+  },
+  "No projects found": {
+    "translation": "Проекты не найдены"
+  },
+  "No projects have been published yet. Be the first to put your work on the map.": {
+    "translation": "Проекты пока не опубликованы. Станьте первым, кто отметит свою работу на карте."
+  },
+  "No published projects yet.": {
+    "translation": "Опубликованных проектов пока нет."
+  },
+  "No quiz results saved yet.": {
+    "translation": "Результаты викторин пока не сохранены."
+  },
+  "No saved activity yet.": {
+    "translation": "Сохранённой активности пока нет."
+  },
+  "No saved learning data yet. Complete a quiz or study an object to see your chart.": {
+    "translation": "Сохранённых данных об обучении пока нет. Пройдите викторину или изучите объект, чтобы увидеть график."
+  },
+  "No saved quiz attempts yet. Complete a quiz to see it here.": {
+    "translation": "Сохранённых попыток пока нет. Завершите тест, чтобы увидеть результат здесь."
+  },
+  "No tour stops are available right now.": {
+    "translation": "Сейчас остановки экскурсии недоступны."
+  },
+  "None": {
+    "translation": "Нет"
+  },
+  "Not found": {
+    "translation": "Не найдено"
+  },
+  "Not quite.": {
+    "translation": "Не совсем."
+  },
+  "Not saved — your message was not sent.": "Не сохранено — ваше сообщение не отправлено.",
+  "Note title": {
+    "translation": "Заголовок заметки"
+  },
+  "Nothing published yet.": {
+    "translation": "Пока ничего не опубликовано."
+  },
+  "Nothing saved here yet. Use Save on an article, mission or deep-space object.": {
+    "translation": "Здесь пока ничего не сохранено. Используйте «Сохранить» в статье, миссии или описании далёкого объекта."
+  },
+  "OBJECT PROFILE": {
+    "translation": "ПРОФИЛЬ ОБЪЕКТА"
+  },
+  "OBJECT STUDIED": {
+    "translation": "ИЗУЧАЕМЫЙ ОБЪЕКТ"
+  },
+  "OBJECTS": {
+    "translation": "ОБЪЕКТЫ"
+  },
+  "ONLINE": {
+    "translation": "ОНЛАЙН"
+  },
+  "Observatory": {
+    "translation": "Обсерватория"
+  },
+  "Observe the Sun's magnetic field and polar regions in close detail, linking the surface to the solar wind.": {
+    "translation": "Подробно наблюдать магнитное поле и полярные области Солнца, связав поверхность с солнечным ветром."
+  },
+  "Observe the first galaxies, star-forming regions and exoplanet atmospheres in infrared light.": {
+    "translation": "Наблюдать первые галактики, области звёздообразования и атмосферы экзопланет в инфракрасном свете."
+  },
+  "Observe the universe from above Earth's atmosphere across visible and ultraviolet wavelengths.": {
+    "translation": "Наблюдать Вселенную над атмосферой Земли в видимом и ультрафиолетовом диапазонах."
+  },
+  "Olympus Mons rises about 22 km, nearly three times the height of Everest.": {
+    "translation": "Олимп-Монс поднимается примерно на 22 км — почти в три раза выше Эвереста."
+  },
+  "One of the first confirmed black-hole candidates, pulling matter from a companion star.": {
+    "translation": "Один из первых подтверждённых кандидатов в чёрные дыры, притягивающий вещество от звезды-компаньона."
+  },
+  "One space for every": {
+    "translation": "Одно пространство для"
+  },
+  "One-line summary": {
+    "translation": "Краткое описание в одну строку"
+  },
+  "Only %(remaining)s left for %(name)s.": {
+    "translation": "До «%(name)s» осталось %(remaining)s."
+  },
+  "Open AI Studio": {
+    "translation": "Открыть AI Studio"
+  },
+  "Open challenge": {
+    "translation": "Открыть задание"
+  },
+  "Open dashboard": {
+    "translation": "Открыть панель управления"
+  },
+  "Open in 3D Explorer": {
+    "translation": "Открыть в 3D-исследователе"
+  },
+  "Open quiz": {
+    "translation": "Открыть викторину"
+  },
+  "Open studio": {
+    "translation": "Открыть студию"
+  },
+  "Open the target planet and record it as studied.": {
+    "translation": "Откройте целевую планету и отметьте её как изученную."
+  },
+  "Open your Space Hub": {
+    "translation": "Открыть Космический центр"
+  },
+  "Open your dashboard": {
+    "translation": "Перейти к панели управления"
+  },
+  "Opened the personal space learning platform.": {
+    "translation": "Открыта персональная платформа изучения космоса."
+  },
+  "Orbit": {
+    "translation": "Orbit"
+  },
+  "Orbit View": {
+    "translation": "Вид орбиты"
+  },
+  "Orbit paths: off": {
+    "translation": "Орбиты: выкл."
+  },
+  "Orbit paths: on": {
+    "translation": "Орбиты: вкл."
+  },
+  "Orbital Analyst": {
+    "translation": "Орбитальный аналитик"
+  },
+  "Orbital period": {
+    "translation": "Период обращения"
+  },
+  "Origin Shard": {
+    "translation": "Осколок истока"
+  },
+  "Orion Nebula": {
+    "translation": "Туманность Ориона"
+  },
+  "Our barred spiral galaxy contains hundreds of billions of stars and a supermassive black hole at its centre.": {
+    "translation": "Наша галактика с перемычкой содержит сотни миллиардов звёзд и сверхмассивную чёрную дыру в центре."
+  },
+  "Our barred spiral galaxy: a disc of stars, gas and dust surrounding a central bar and black hole.": {
+    "translation": "Наша галактика с перемычкой: диск звёзд, газа и пыли вокруг центральной перемычки и чёрной дыры."
+  },
+  "Our ocean world: the only known planet with liquid surface water and life. A thin nitrogen-oxygen atmosphere and a magnetic field help sustain it.": {
+    "translation": "Наш океанический мир: единственная известная планета с жидкой водой на поверхности и жизнью. Тонкая азотно-кислородная атмосфера и магнитное поле помогают её поддерживать."
+  },
+  "Outer core": {
+    "translation": "Внешнее ядро"
+  },
+  "Overall learning progress": {
+    "translation": "Общий прогресс обучения"
+  },
+  "Overview": {
+    "translation": "Обзор"
+  },
+  "Oxygen": {
+    "translation": "Кислород"
+  },
+  "PNG, JPEG, WebP or GIF up to 3 MB and 4000 × 4000 pixels.": "PNG, JPEG, WebP или GIF до 3 МБ и размером до 4000 × 4000 пикселей.",
+  "POWERED BY %(model)s": {
+    "translation": "РАБОТАЕТ НА %(model)s"
+  },
+  "PROGRESS": {
+    "translation": "ПРОГРЕСС"
+  },
+  "PROVIDER DISABLED": "ПРОВАЙДЕР ОТКЛЮЧЁН",
+  "Page %(number)s": {
+    "translation": "Страница %(number)s"
+  },
+  "Page not found": {
+    "translation": "Страница не найдена"
+  },
+  "Parker Solar Probe · Solar Orbiter · SOHO · Yohkoh · Ulysses": {
+    "translation": "Parker Solar Probe · Solar Orbiter · SOHO · Yohkoh · Ulysses"
+  },
+  "Particle": {
+    "translation": "Частица"
+  },
+  "Particle Field": {
+    "translation": "Поле частиц"
+  },
+  "Password": {
+    "translation": "Пароль"
+  },
+  "Password changed": "Пароль изменён",
+  "Password confirmation": {
+    "translation": "Подтверждение пароля"
+  },
+  "Password updated": "Пароль обновлён",
+  "Pause": {
+    "translation": "Пауза"
+  },
+  "Pause or resume": {
+    "translation": "Пауза или продолжить"
+  },
+  "Perfect orbit — flawless navigation!": {
+    "translation": "Идеальная орбита — безупречная навигация!"
+  },
+  "Perseverance landed in Jezero Crater in 2021 carrying the Ingenuity helicopter and a system for caching rock samples.": {
+    "translation": "«Персеверанс» приземлился в кратере Езеро в 2021 году с вертолётом Ingenuity и системой хранения образцов горных пород."
+  },
+  "Personal Notes": {
+    "translation": "Личные заметки"
+  },
+  "Personal command centre": {
+    "translation": "Личный командный центр"
+  },
+  "Personal note": {
+    "translation": "Личная заметка"
+  },
+  "Personal space experience": {
+    "translation": "Персональный космический опыт"
+  },
+  "Phobos": {
+    "translation": "Фобос"
+  },
+  "Phobos, Deimos": {
+    "translation": "Фобос, Деймос"
+  },
+  "Photosphere temperature": {
+    "translation": "Температура фотосферы"
+  },
+  "Pick up where": {
+    "translation": "Продолжите с того места,"
+  },
+  "Planet": {
+    "translation": "Планета"
+  },
+  "Planet Comparison": {
+    "translation": "Сравнение планет"
+  },
+  "Planet Explorer": {
+    "translation": "Исследователь планет"
+  },
+  "Planet maps": {
+    "translation": "Карты планет"
+  },
+  "Planet profile": {
+    "translation": "Профиль планеты"
+  },
+  "Planet surface unavailable": {
+    "translation": "Поверхность планеты недоступна"
+  },
+  "Planet zoom level": {
+    "translation": "Масштаб планеты"
+  },
+  "Platform": {
+    "translation": "Платформа"
+  },
+  "Platform interactions": {
+    "translation": "Взаимодействия с платформой"
+  },
+  "Platform telemetry": {
+    "translation": "Телеметрия платформы"
+  },
+  "Platinum": {
+    "translation": "Платина"
+  },
+  "Play again": {
+    "translation": "Играть снова"
+  },
+  "Please check the information and try again.": {
+    "translation": "Проверьте данные и попробуйте снова."
+  },
+  "Please go to the following page and choose a new password:": "Перейдите на следующую страницу и выберите новый пароль:",
+  "Please use at most 8 tags.": {
+    "translation": "Используйте не более 8 тегов."
+  },
+  "Post comment": "Отправить комментарий",
+  "Post-processing is unavailable on this device": {
+    "translation": "Постобработка недоступна на этом устройстве"
+  },
+  "PostgreSQL ready": {
+    "translation": "PostgreSQL готов"
+  },
+  "Predicted mathematically, discovered in 1846": {
+    "translation": "Предсказан математически, открыт в 1846 году"
+  },
+  "Preparing the route…": {
+    "translation": "Подготовка маршрута…"
+  },
+  "Preparing the science deck…": {
+    "translation": "Подготовка научного раздела…"
+  },
+  "Previous": {
+    "translation": "Назад"
+  },
+  "Previous page": {
+    "translation": "Предыдущая страница"
+  },
+  "Prism Nine": {
+    "translation": "Призма Девять"
+  },
+  "Profile": {
+    "translation": "Профиль"
+  },
+  "Profile of %(username)s": {
+    "translation": "Профиль %(username)s"
+  },
+  "Profile updated": {
+    "translation": "Профиль обновлён"
+  },
+  "Progress you can": {
+    "translation": "Прогресс, который"
+  },
+  "Project": {
+    "translation": "Проект"
+  },
+  "Project Atlas": {
+    "translation": "Атлас проектов"
+  },
+  "Project atlas": {
+    "translation": "Атлас проектов"
+  },
+  "Project catalog": {
+    "translation": "Каталог проектов"
+  },
+  "Project details": {
+    "translation": "Подробности проекта"
+  },
+  "Project pages": {
+    "translation": "Страницы проекта"
+  },
+  "Project published to the NOVA catalog.": {
+    "translation": "Проект опубликован в каталоге NOVA."
+  },
+  "Project title": {
+    "translation": "Название проекта"
+  },
+  "Project updated.": {
+    "translation": "Проект обновлён."
+  },
+  "Projects": {
+    "translation": "Проекты"
+  },
+  "Projects indexed": {
+    "translation": "Проиндексировано проектов"
+  },
+  "Prompt suggestions": "Предложения запросов",
+  "Provided the only close-up observations of Uranus and Neptune and confirmed active Neptune winds.": {
+    "translation": "Предоставило единственные близкие снимки Урана и Нептуна и подтвердило активные ветры Нептуна."
+  },
+  "Public profile information changed": {
+    "translation": "Изменена информация в публичном профиле"
+  },
+  "Publication status": "Статус публикации",
+  "Publish a project": {
+    "translation": "Опубликовать проект"
+  },
+  "Publish five projects.": {
+    "translation": "Опубликуйте пять проектов."
+  },
+  "Publish immediately (uncheck to save as draft)": {
+    "translation": "Опубликовать сразу (снимите флажок, чтобы сохранить черновик)"
+  },
+  "Publish project": {
+    "translation": "Опубликовать проект"
+  },
+  "Publish projects, explore the 3D world, earn badges and climb a leaderboard that rewards real work.": {
+    "translation": "Публикуйте проекты, исследуйте 3D-мир, получайте значки и поднимайтесь в таблице лидеров, которая вознаграждает реальную работу."
+  },
+  "Publish your first project.": {
+    "translation": "Опубликуйте свой первый проект."
+  },
+  "Publish your work": {
+    "translation": "Опубликуйте свою работу"
+  },
+  "Published": {
+    "translation": "Опубликовано"
+  },
+  "Published %(date)s": {
+    "translation": "Опубликовано %(date)s"
+  },
+  "Published projects": {
+    "translation": "Опубликованные проекты"
+  },
+  "Published “%(title)s”": {
+    "translation": "Опубликовано «%(title)s»"
+  },
+  "QUALITY": {
+    "translation": "КАЧЕСТВО"
+  },
+  "QUESTION": {
+    "translation": "ВОПРОС"
+  },
+  "Quiz": {
+    "translation": "Викторина"
+  },
+  "Quiz Champion": {
+    "translation": "Чемпион викторины"
+  },
+  "Quiz attempts": {
+    "translation": "Попытки викторины"
+  },
+  "Quiz results": {
+    "translation": "Результаты викторин"
+  },
+  "REFRACTION": {
+    "translation": "ПРЕЛОМЛЕНИЕ"
+  },
+  "RELATED OBJECTS": {
+    "translation": "СВЯЗАННЫЕ ОБЪЕКТЫ"
+  },
+  "REQUIREMENT": {
+    "translation": "УСЛОВИЕ"
+  },
+  "ROCKY PLANET": {
+    "translation": "СКАЛИСТАЯ ПЛАНЕТА"
+  },
+  "Radioactive decay": {
+    "translation": "Радиоактивный распад"
+  },
+  "Radiometric dating of meteorites places the Solar System's age at about 4.6 billion years.": {
+    "translation": "Радиометрическое датирование метеоритов определяет возраст Солнечной системы примерно в 4,6 млрд лет."
+  },
+  "Rank": {
+    "translation": "Место"
+  },
+  "Ranks reflect real activity — published work, sustained streaks, earned badges and XP from meaningful actions.": {
+    "translation": "Места в рейтинге отражают реальную активность — опубликованные проекты, длительные серии, заслуженные значки и XP за значимые действия."
+  },
+  "Reach 1,000 XP.": {
+    "translation": "Достигните 1 000 XP."
+  },
+  "Read article": {
+    "translation": "Читать статью"
+  },
+  "Read at NASA": {
+    "translation": "Читать на NASA"
+  },
+  "Read encyclopedia article": {
+    "translation": "Читать статью энциклопедии"
+  },
+  "Read today's verified fact and log it.": {
+    "translation": "Прочитайте проверенный факт дня и запишите его."
+  },
+  "Real AI, not theatre": {
+    "translation": "Настоящий AI, а не игра"
+  },
+  "Real conversations, persisted locally and powered by your own provider key. No simulated intelligence, ever.": {
+    "translation": "Настоящие диалоги, сохраняемые локально и работающие с вашим собственным ключом провайдера. Никакой имитации интеллекта."
+  },
+  "Recent activity": {
+    "translation": "Недавняя активность"
+  },
+  "Record completion": {
+    "translation": "Записать завершение"
+  },
+  "Refine your profile": {
+    "translation": "Отредактируйте профиль"
+  },
+  "Refined a project brief": {
+    "translation": "Улучшил описание проекта"
+  },
+  "Regions where gravity is so strong that nothing can escape once it crosses the event horizon.": {
+    "translation": "Области, где гравитация настолько сильна, что ничего не может вырваться после пересечения горизонта событий."
+  },
+  "Relative scale and scientific values": {
+    "translation": "Относительный масштаб и научные значения"
+  },
+  "Remove": {
+    "translation": "Удалить"
+  },
+  "Removed": {
+    "translation": "Удалено"
+  },
+  "Removed from your library": {
+    "translation": "Удалено из вашей библиотеки"
+  },
+  "Rename %(title)s": "Переименовать «%(title)s»",
+  "Rename conversation": "Переименовать диалог",
+  "Render": {
+    "translation": "Визуализировать"
+  },
+  "Render quality": {
+    "translation": "Качество рендеринга"
+  },
+  "Repository URL (optional)": {
+    "translation": "Ссылка на репозиторий (необязательно)"
+  },
+  "Request a new link": "Запросить новую ссылку",
+  "Required only when changing your email address.": "Требуется только при изменении адреса электронной почты.",
+  "Reset links are single-use and expire after one hour. Request a new one to continue.": "Ссылки для сброса одноразовые и действительны один час. Запросите новую ссылку, чтобы продолжить.",
+  "Reset password": "Сбросить пароль",
+  "Reset view": {
+    "translation": "Сбросить вид"
+  },
+  "Reset your password": "Сбросьте пароль",
+  "Restart tour": {
+    "translation": "Начать экскурсию заново"
+  },
+  "Resume": {
+    "translation": "Продолжить"
+  },
+  "Retrieved": {
+    "translation": "Получено"
+  },
+  "Retry saving": {
+    "translation": "Повторить сохранение"
+  },
+  "Return to overview": {
+    "translation": "Вернуться к обзору"
+  },
+  "Returned lunar rocks and proved that humans could work on another world.": {
+    "translation": "Доставило лунные породы на Землю и доказало, что человек может работать на другом мире."
+  },
+  "Revealed Pluto's mountains, nitrogen glaciers and the surprisingly complex shape of Arrokoth.": {
+    "translation": "Показало горы Плутона, азотные ледники и неожиданно сложную форму Аррокота."
+  },
+  "Revealed detailed images of Jupiter and Saturn and became the first spacecraft to enter interstellar space.": {
+    "translation": "Передало детальные снимки Юпитера и Сатурна и стало первым аппаратом, вошедшим в межзвёздное пространство."
+  },
+  "Rocky remnants of early planet formation, mostly orbiting between Mars and Jupiter.": {
+    "translation": "Каменные остатки раннего формирования планет, вращающиеся главным образом между Марсом и Юпитером."
+  },
+  "Rotate a planet, zoom in and reveal the layers beneath its surface.": {
+    "translation": "Вращайте планету, приближайте её и открывайте слои под поверхностью."
+  },
+  "Rotate object": {
+    "translation": "Вращать объект"
+  },
+  "Rotate selected object": {
+    "translation": "Вращать выбранный объект"
+  },
+  "Rotate viewpoint": {
+    "translation": "Повернуть ракурс"
+  },
+  "Rotation period": {
+    "translation": "Период вращения"
+  },
+  "SCIENTIFIC CONTEXT": {
+    "translation": "НАУЧНЫЙ КОНТЕКСТ"
+  },
+  "SCIENTIFIC EXPLANATION": {
+    "translation": "НАУЧНОЕ ОБЪЯСНЕНИЕ"
+  },
+  "SCORE": {
+    "translation": "РЕЗУЛЬТАТ"
+  },
+  "SCROLL": {
+    "translation": "ПРОКРУТКА"
+  },
+  "SECURE SESSION": {
+    "translation": "БЕЗОПАСНАЯ СЕССИЯ"
+  },
+  "SELECTED BODIES": {
+    "translation": "ВЫБРАННЫЕ ОБЪЕКТЫ"
+  },
+  "SIGNAL": {
+    "translation": "СИГНАЛ"
+  },
+  "SPACE": {
+    "translation": "ПРОБЕЛ"
+  },
+  "STAR": {
+    "translation": "ЗВЕЗДА"
+  },
+  "STATUS": {
+    "translation": "СТАТУС"
+  },
+  "SUN INFORMATION": {
+    "translation": "ИНФОРМАЦИЯ О СОЛНЦЕ"
+  },
+  "SYSTEM TELEMETRY": {
+    "translation": "ТЕЛЕМЕТРИЯ СИСТЕМЫ"
+  },
+  "Sagittarius A*": {
+    "translation": "Стрелец A*"
+  },
+  "Saturn": {
+    "translation": "Сатурн"
+  },
+  "Saturn's average density is lower than water; its rings span hundreds of thousands of kilometres.": {
+    "translation": "Средняя плотность Сатурна ниже плотности воды, а его кольца простираются на сотни тысяч километров."
+  },
+  "Saturn's rings are made mostly of water ice particles ranging from dust to house-sized chunks.": {
+    "translation": "Кольца Сатурна состоят в основном из частиц водяного льда — от пыли до кусков размером с дом."
+  },
+  "Save changes": {
+    "translation": "Сохранить изменения"
+  },
+  "Save note": {
+    "translation": "Сохранить заметку"
+  },
+  "Saved": {
+    "translation": "Сохранено"
+  },
+  "Saved Articles": {
+    "translation": "Сохранённые статьи"
+  },
+  "Saved Discoveries": {
+    "translation": "Сохранённые открытия"
+  },
+  "Saved a real learning event in your NOVA space profile.": {
+    "translation": "В вашем космическом профиле NOVA сохранено реальное событие обучения."
+  },
+  "Saved article": {
+    "translation": "Сохранённая статья"
+  },
+  "Saved as studied": {
+    "translation": "Сохранено как изученное"
+  },
+  "Saved discovery": {
+    "translation": "Сохранённое открытие"
+  },
+  "Saved draft “%(title)s”": {
+    "translation": "Сохранён черновик «%(title)s»"
+  },
+  "Saved results could not be loaded.": {
+    "translation": "Не удалось загрузить сохранённые результаты."
+  },
+  "Saved to library": {
+    "translation": "Сохранено в библиотеке"
+  },
+  "Saved to your NOVA profile": {
+    "translation": "Сохранено в вашем профиле NOVA"
+  },
+  "Saved to your library": {
+    "translation": "Сохранено в вашей библиотеке"
+  },
+  "Saving result…": {
+    "translation": "Сохранение результата…"
+  },
+  "Science feed temporarily unavailable": {
+    "translation": "Научная лента временно недоступна"
+  },
+  "Scientific source": {
+    "translation": "Научный источник"
+  },
+  "Score": {
+    "translation": "Очки"
+  },
+  "Score at least 80% in the Solar System Quiz today.": {
+    "translation": "Наберите не менее 80% в викторине «Солнечная система» сегодня."
+  },
+  "Score at least 80% on all three quiz difficulties.": {
+    "translation": "Наберите не менее 80% на всех трёх уровнях сложности викторины."
+  },
+  "Score at least 80% on any difficulty.": {
+    "translation": "Наберите не менее 80% на любой сложности."
+  },
+  "Score at least 80% on two quiz difficulties.": {
+    "translation": "Наберите не менее 80% на двух уровнях сложности викторины."
+  },
+  "Scored %(score)s%% on %(difficulty)s": {
+    "translation": "Уровень %(difficulty)s: результат %(score)s%%"
+  },
+  "Search articles, facts and objects": {
+    "translation": "Поиск статей, фактов и объектов"
+  },
+  "Search conversations": "Поиск диалогов",
+  "Search missions, targets or discoveries": {
+    "translation": "Поиск миссий, объектов или открытий"
+  },
+  "Search projects": {
+    "translation": "Поиск проектов"
+  },
+  "Search projects or technologies": {
+    "translation": "Поиск проектов или технологий"
+  },
+  "Search your library": {
+    "translation": "Поиск по библиотеке"
+  },
+  "Secure by design": {
+    "translation": "Безопасность заложена в основу"
+  },
+  "See rankings": {
+    "translation": "Смотреть рейтинг"
+  },
+  "Select a planet": {
+    "translation": "Выберите планету"
+  },
+  "Select a planet or the Sun": {
+    "translation": "Выберите планету или Солнце"
+  },
+  "Select at least two bodies to build a comparison.": {
+    "translation": "Выберите минимум два объекта для сравнения."
+  },
+  "Selected work": {
+    "translation": "Избранные работы"
+  },
+  "Send": {
+    "translation": "Отправить"
+  },
+  "Send reset link": "Отправить ссылку для сброса",
+  "Sent a message in “%(title)s”": {
+    "translation": "Отправлено сообщение в «%(title)s»"
+  },
+  "Sent a message via the API in “%(title)s”": {
+    "translation": "Отправлено сообщение через API в «%(title)s»"
+  },
+  "Server-side & honest": {
+    "translation": "Серверная обработка, честный подход"
+  },
+  "Session expired. Please sign in again.": {
+    "translation": "Сессия истекла. Войдите снова."
+  },
+  "Session started successfully": {
+    "translation": "Сессия успешно начата"
+  },
+  "Settings": {
+    "translation": "Настройки"
+  },
+  "Seven": {
+    "translation": "Семь"
+  },
+  "Seven Earth-sized worlds orbiting a cool dwarf star, several of them in the habitable zone.": {
+    "translation": "Семь миров размером с Землю вокруг холодного карлика; несколько из них находятся в зоне обитаемости."
+  },
+  "Seven explorer milestones that unlock through real actions.": {
+    "translation": "Семь исследовательских рубежей, открываемых реальными действиями."
+  },
+  "Several TRAPPIST-1 planets lie in the star's habitable zone and are targets for atmosphere studies.": {
+    "translation": "Несколько планет TRAPPIST-1 находятся в зоне обитаемости звезды и являются целями для изучения атмосфер."
+  },
+  "Share constructive feedback, questions and ideas with the creator.": "Поделитесь с автором конструктивной обратной связью, вопросами и идеями.",
+  "Share something you built": {
+    "translation": "Поделитесь тем, что создали"
+  },
+  "Share what you built, how you approached it and what makes it interesting. Published projects appear in the public catalog.": {
+    "translation": "Расскажите, что вы создали, как вы это сделали и что делает проект интересным. Опубликованные проекты появляются в публичном каталоге."
+  },
+  "Show result": {
+    "translation": "Показать результат"
+  },
+  "Sign in": {
+    "translation": "Войти"
+  },
+  "Sign in to appreciate": {
+    "translation": "Войдите, чтобы оценить"
+  },
+  "Sign in to bookmark articles.": {
+    "translation": "Войдите, чтобы добавлять статьи в закладки."
+  },
+  "Sign in to complete daily challenges.": {
+    "translation": "Войдите, чтобы выполнять ежедневные задания."
+  },
+  "Sign in to continue.": {
+    "translation": "Войдите, чтобы продолжить."
+  },
+  "Sign in to join the discussion": "Войдите, чтобы присоединиться к обсуждению",
+  "Sign in to open your space profile": {
+    "translation": "Войдите, чтобы открыть космический профиль"
+  },
+  "Sign in to return to your dashboard, conversations and projects.": {
+    "translation": "Войдите, чтобы вернуться к панели управления, диалогам и проектам."
+  },
+  "Sign in to save deep-space discoveries.": {
+    "translation": "Войдите, чтобы сохранять далёкие космические открытия."
+  },
+  "Sign in to save items to your library.": {
+    "translation": "Войдите, чтобы сохранять элементы в библиотеке."
+  },
+  "Sign in to save results": {
+    "translation": "Войдите, чтобы сохранять результаты"
+  },
+  "Sign in to see your badge progress.": {
+    "translation": "Войдите, чтобы видеть прогресс значков."
+  },
+  "Sign in to see your learning analytics.": {
+    "translation": "Войдите, чтобы видеть аналитику обучения."
+  },
+  "Sign in to see your personal space data.": {
+    "translation": "Войдите, чтобы видеть свои космические данные."
+  },
+  "Sign out": {
+    "translation": "Выйти"
+  },
+  "Signed in": {
+    "translation": "Вы вошли в систему"
+  },
+  "Signed in to NOVA": {
+    "translation": "Вход в NOVA"
+  },
+  "Silver": {
+    "translation": "Серебро"
+  },
+  "Simulation speed": {
+    "translation": "Скорость симуляции"
+  },
+  "Sirius": {
+    "translation": "Сириус"
+  },
+  "Sitemap": {
+    "translation": "Карта сайта"
+  },
+  "Skip to content": {
+    "translation": "Перейти к содержимому"
+  },
+  "Slow down a moment — message limit reached.": {
+    "translation": "Немного помедленнее — достигнут лимит сообщений."
+  },
+  "Solar Quiz Rookie": {
+    "translation": "Новичок солнечной викторины"
+  },
+  "Solar System": {
+    "translation": "Солнечная система"
+  },
+  "Solar System Master": {
+    "translation": "Мастер Солнечной системы"
+  },
+  "Solar System Quiz": {
+    "translation": "Викторина по Солнечной системе"
+  },
+  "Solar System quiz completed": {
+    "translation": "Викторина по Солнечной системе завершена"
+  },
+  "Solar flares": {
+    "translation": "Солнечные вспышки"
+  },
+  "Something went wrong": {
+    "translation": "Что-то пошло не так"
+  },
+  "Something went wrong on our side. The incident has been logged — please try again in a moment.": {
+    "translation": "Что-то пошло не так на нашей стороне. Инцидент зафиксирован — попробуйте ещё раз через минуту."
+  },
+  "Sort by XP": {
+    "translation": "Сортировать по XP"
+  },
+  "Sort by badges": {
+    "translation": "Сортировать по значкам"
+  },
+  "Sort by name": {
+    "translation": "Сортировать по названию"
+  },
+  "Sort by projects": {
+    "translation": "Сортировать по проектам"
+  },
+  "Sort by streak": {
+    "translation": "Сортировать по серии"
+  },
+  "Sort leaderboard": {
+    "translation": "Сортировка рейтинга"
+  },
+  "Sort projects": {
+    "translation": "Сортировка проектов"
+  },
+  "Source code": {
+    "translation": "Исходный код"
+  },
+  "Source: %(source)s": {
+    "translation": "Источник: %(source)s"
+  },
+  "Space Encyclopedia": {
+    "translation": "Космическая энциклопедия"
+  },
+  "Space Exploration": {
+    "translation": "Освоение космоса"
+  },
+  "Space Hub": {
+    "translation": "Космический центр"
+  },
+  "Space Library": {
+    "translation": "Космическая библиотека"
+  },
+  "Space Missions": {
+    "translation": "Космические миссии"
+  },
+  "Space Traveler": {
+    "translation": "Космический путешественник"
+  },
+  "Space learning": {
+    "translation": "Изучение космоса"
+  },
+  "Space learning mastery": {
+    "translation": "Мастерство изучения космоса"
+  },
+  "Space missions": {
+    "translation": "Космические миссии"
+  },
+  "Space quiz mastery": {
+    "translation": "Мастерство космической викторины"
+  },
+  "Spatial Worlds": {
+    "translation": "Пространственные миры"
+  },
+  "Spatial experience": {
+    "translation": "Пространственный опыт"
+  },
+  "Speed": {
+    "translation": "Скорость"
+  },
+  "Standby": {
+    "translation": "Ожидание"
+  },
+  "Star": {
+    "translation": "Звезда"
+  },
+  "Star Field": {
+    "translation": "Звёздное поле"
+  },
+  "Stars": {
+    "translation": "Звёзды"
+  },
+  "Stars are born in gas clouds, burn hydrogen for most of their lives and end as dwarfs, neutron stars or black holes.": {
+    "translation": "Звёзды рождаются в газовых облаках, большую часть жизни сжигают водород и заканчивают путь карликами, нейтронными звёздами или чёрными дырами."
+  },
+  "Stars near Sagittarius A* orbit at extraordinary speeds, revealing the black hole's mass.": {
+    "translation": "Звёзды возле Стрельца A* движутся с огромной скоростью, раскрывая массу чёрной дыры."
+  },
+  "Start an AI Studio conversation.": {
+    "translation": "Начните диалог в AI Studio."
+  },
+  "Start building": {
+    "translation": "Начните создавать"
+  },
+  "Start quiz": {
+    "translation": "Начать викторину"
+  },
+  "Started an AI Studio session": {
+    "translation": "Начал сессию AI Studio"
+  },
+  "Stop rotation": {
+    "translation": "Остановить вращение"
+  },
+  "Stored securely server-side": {
+    "translation": "Надёжно хранится на сервере"
+  },
+  "Streak": {
+    "translation": "Серия"
+  },
+  "Strong performance, explorer.": {
+    "translation": "Хороший результат, исследователь."
+  },
+  "Structure": {
+    "translation": "Строение"
+  },
+  "Studied %(name)s": {
+    "translation": "Изучено: %(name)s"
+  },
+  "Studied bodies": {
+    "translation": "Изучённые тела"
+  },
+  "Studied celestial body": {
+    "translation": "Изучённое небесное тело"
+  },
+  "Studied deep-space object": {
+    "translation": "Изучённый далёкий космический объект"
+  },
+  "Studio": {
+    "translation": "Студия"
+  },
+  "Study Saturn, its rings and its moons, with a dedicated landing on Titan by Huygens.": {
+    "translation": "Изучить Сатурн, его кольца и спутники, включая посадку «Гюйгенса» на Титан."
+  },
+  "Study all eight major planets.": {
+    "translation": "Изучите все восемь больших планет."
+  },
+  "Study five deep-space objects in the Galaxy Explorer.": {
+    "translation": "Изучите пять далёких объектов в «Исследователе галактик»."
+  },
+  "Study the outer planets and then explore the boundary where the solar wind meets interstellar space.": {
+    "translation": "Изучить внешние планеты, затем границу, где солнечный ветер встречает межзвёздную среду."
+  },
+  "Study your first celestial body.": {
+    "translation": "Изучите своё первое небесное тело."
+  },
+  "Sun": {
+    "translation": "Солнце"
+  },
+  "Sun Information": {
+    "translation": "Информация о Солнце"
+  },
+  "Surface": {
+    "translation": "Поверхность"
+  },
+  "Surface gravity": {
+    "translation": "Поверхностная гравитация"
+  },
+  "Survey Jupiter, Saturn, Uranus and Neptune in one grand tour of the outer planets.": {
+    "translation": "Обследовать Юпитер, Сатурн, Уран и Нептун в рамках одного большого путешествия."
+  },
+  "Switch to dark theme": {
+    "translation": "Переключиться на тёмную тему"
+  },
+  "Switch to light theme": {
+    "translation": "Переключиться на светлую тему"
+  },
+  "System": {
+    "translation": "Система"
+  },
+  "Systems nominal": {
+    "translation": "Системы в норме"
+  },
+  "TIME": {
+    "translation": "ВРЕМЯ"
+  },
+  "TODAY": {
+    "translation": "СЕГОДНЯ"
+  },
+  "TOTAL XP": {
+    "translation": "ВСЕГО XP"
+  },
+  "TOUR STOPS": {
+    "translation": "ОСТАНОВКИ ЭКСКУРСИИ"
+  },
+  "TRAPPIST-1": {
+    "translation": "TRAPPIST-1"
+  },
+  "TRUSTED SOURCES": {
+    "translation": "НАДЁЖНЫЕ ИСТОЧНИКИ"
+  },
+  "TYPE": {
+    "translation": "ТИП"
+  },
+  "Take a break in another space": {
+    "translation": "Сделайте перерыв в другом пространстве"
+  },
+  "Take a look around": {
+    "translation": "Осмотритесь"
+  },
+  "Technologies (comma separated)": {
+    "translation": "Технологии (через запятую)"
+  },
+  "Ten": {
+    "translation": "Десять"
+  },
+  "Ten categories of verified knowledge with bookmarks and related objects.": {
+    "translation": "Десять категорий проверенных знаний с закладками и связанными объектами."
+  },
+  "Thanks for exploring with us,": "Спасибо, что исследуете вместе с нами,",
+  "That action could not be completed.": {
+    "translation": "Не удалось выполнить это действие."
+  },
+  "That explorer could not be found.": {
+    "translation": "Этот исследователь не найден."
+  },
+  "The 1969 mission that landed the first humans on the Moon and returned scientific samples.": {
+    "translation": "Миссия 1969 года впервые высадила людей на Луну и доставила научные образцы."
+  },
+  "The 3D World camera follows each stop automatically.": {
+    "translation": "Камера 3D World автоматически следует за каждой остановкой."
+  },
+  "The AI provider is temporarily unavailable.": {
+    "translation": "Провайдер AI временно недоступен."
+  },
+  "The AI provider rate limit was reached. Try again shortly.": {
+    "translation": "Достигнут лимит запросов к провайдеру AI. Попробуйте позже."
+  },
+  "The AI provider returned HTTP %(status)s.": {
+    "translation": "Провайдер AI вернул HTTP %(status)s."
+  },
+  "The AI provider returned an empty response.": {
+    "translation": "Провайдер AI вернул пустой ответ."
+  },
+  "The AI provider returned an unexpected response.": {
+    "translation": "Провайдер AI вернул неожиданный ответ."
+  },
+  "The AI provider timed out. Please try again.": {
+    "translation": "Провайдер AI не ответил вовремя. Попробуйте ещё раз."
+  },
+  "The Great Red Spot is a giant storm in Jupiter's atmosphere observed for centuries.": {
+    "translation": "Большое красное пятно — гигантский шторм в атмосфере Юпитера, наблюдаемый веками."
+  },
+  "The Great Red Spot is a storm that has been observed for centuries.": {
+    "translation": "Большое красное пятно — шторм, который наблюдают уже несколько столетий."
+  },
+  "The Life of a Star": {
+    "translation": "Жизнь звезды"
+  },
+  "The Milky Way": {
+    "translation": "Млечный Путь"
+  },
+  "The Moon": {
+    "translation": "Луна"
+  },
+  "The Moon is drifting away from Earth at roughly 3.8 centimetres per year.": {
+    "translation": "Луна удаляется от Земли примерно на 3,8 сантиметра в год."
+  },
+  "The NOVA World": {
+    "translation": "3D-мир NOVA"
+  },
+  "The NOVA team": "Команда NOVA",
+  "The Nexus": {
+    "translation": "The Nexus"
+  },
+  "The Solar System": {
+    "translation": "Солнечная система"
+  },
+  "The Solar System has eight major planets, from Mercury to Neptune.": {
+    "translation": "Солнечная система насчитывает восемь основных планет — от Меркурия до Нептуна."
+  },
+  "The Sun": {
+    "translation": "Солнце"
+  },
+  "The Sun completes one orbit around the galactic centre roughly every 230 million years.": {
+    "translation": "Солнце совершает один оборот вокруг центра галактики примерно раз в 230 миллионов лет."
+  },
+  "The Sun contains about 99.86% of the Solar System's mass. Its magnetic field produces sunspots, solar flares and coronal mass ejections on a roughly 11-year cycle.": {
+    "translation": "Солнце содержит около 99,86% массы Солнечной системы. Его магнитное поле создаёт пятна, вспышки и корональные выбросы массы примерно с 11-летним циклом."
+  },
+  "The Sun is a G-type main-sequence star that produces energy by nuclear fusion.": {
+    "translation": "Солнце — звезда главной последовательности спектрального класса G, производящая энергию ядерным синтезом."
+  },
+  "The Sun is the centre of this system, so it has no orbital period around it.": {
+    "translation": "Солнце является центром системы, поэтому оно не имеет орбитального периода вокруг неё."
+  },
+  "The Sun is the star at the centre of the Solar System. Its gravity holds the planets in orbit and its light powers Earth's climate and life.": {
+    "translation": "Солнце — звезда в центре Солнечной системы. Его гравитация удерживает планеты на орбитах, а свет питает климат и жизнь Земли."
+  },
+  "The Sun supplies almost all of Earth's energy. It drives weather, ocean currents, photosynthesis and the temperature range that makes liquid water possible.": {
+    "translation": "Солнце поставляет почти всю энергию Земли. Оно управляет погодой, океаническими течениями, фотосинтезом и температурой, которая позволяет существовать жидкой воде."
+  },
+  "The Sun, eight planets, their moons and smaller bodies bound together by gravity about 4.6 billion years ago.": {
+    "translation": "Солнце, восемь планет, их спутники и малые тела, связанные гравитацией около 4,6 миллиарда лет назад."
+  },
+  "The Trapezium cluster at its centre illuminates the surrounding gas and dust.": {
+    "translation": "Скопление Трапеции в центре освещает окружающие газ и пыль."
+  },
+  "The atlas is waiting": {
+    "translation": "Атлас ждёт вас"
+  },
+  "The brightest star in Earth's night sky is a binary system about 8.6 light-years away.": {
+    "translation": "Самая яркая звезда ночного неба Земли — двойная система примерно в 8,6 световых годах от нас."
+  },
+  "The configured AI API key was rejected.": {
+    "translation": "Настроенный ключ AI API был отвергнут."
+  },
+  "The core reaches about 15 million °C, hot enough for hydrogen fusion.": {
+    "translation": "Ядро достигает около 15 млн °C — достаточно горячее для синтеза водорода."
+  },
+  "The dense central region. It may be metallic or rocky and helps generate magnetic fields on some planets.": {
+    "translation": "Плотная центральная область. Она может быть металлической или каменистой и помогает создавать магнитные поля у некоторых планет."
+  },
+  "The expanding wreckage of a supernova recorded by astronomers in the year 1054.": {
+    "translation": "Расширяющиеся остатки сверхновой, зафиксированной астрономами в 1054 году."
+  },
+  "The exploration modules could not be loaded.": {
+    "translation": "Не удалось загрузить исследовательские модули."
+  },
+  "The first object rendered in NOVA. Kept here as a reminder of where the world began.": {
+    "translation": "Первый объект, визуализированный в NOVA. Оставлен здесь как напоминание о том, с чего начался мир."
+  },
+  "The four inner planets are rocky; the four outer planets are giants of gas and ice.": {
+    "translation": "Четыре внутренние планеты каменистые; четыре внешние — газовые и ледяные гиганты."
+  },
+  "The future rewards": {
+    "translation": "Будущее награждает"
+  },
+  "The largest asteroid, Ceres, is also classified as a dwarf planet.": {
+    "translation": "Крупнейший астероид Церера также классифицируется как карликовая планета."
+  },
+  "The largest planet, a gas giant with banded clouds and the Great Red Spot, a storm larger than Earth.": {
+    "translation": "Крупнейшая планета, газовый гигант с полосатыми облаками и Большим красным пятном — штормом больше Земли."
+  },
+  "The most distant planet, a deep-blue ice giant with the fastest winds measured in the solar system.": {
+    "translation": "Самая далёкая планета, тёмно-синий ледяной гигант с самыми быстрыми ветрами в Солнечной системе."
+  },
+  "The nearest known exoplanet to Earth, orbiting the red dwarf Proxima Centauri.": {
+    "translation": "Ближайшая к Земле известная экзопланета вращается вокруг красного карлика Проксима Центавра."
+  },
+  "The nearest large spiral galaxy lies about 2.5 million light-years away and is approaching the Milky Way.": {
+    "translation": "Ближайшая большая спиральная галактика находится примерно в 2,5 миллиона световых лет и приближается к Млечному Пути."
+  },
+  "The page you're looking for has moved, never existed, or is outside the mapped universe.": {
+    "translation": "Страница, которую вы ищете, переехала, никогда не существовала или находится за пределами известной вселенной."
+  },
+  "The phases of the Moon": {
+    "translation": "Фазы Луны"
+  },
+  "The planet surface could not be loaded. Check your connection and try again.": {
+    "translation": "Не удалось загрузить поверхность планеты. Проверьте соединение и попробуйте снова."
+  },
+  "The platform": {
+    "translation": "Платформа"
+  },
+  "The red planet, home to ancient riverbeds, polar ice and the tallest volcano in the solar system.": {
+    "translation": "Красная планета, где находятся древние речные русла, полярные льды и самый высокий вулкан Солнечной системы."
+  },
+  "The remains of a supernova whose central neutron star pulses across the electromagnetic spectrum.": {
+    "translation": "Остатки сверхновой, центральная нейтронная звезда которой излучает импульсы во всём электромагнитном спектре."
+  },
+  "The request failed.": {
+    "translation": "Запрос не удался."
+  },
+  "The science feed could not be loaded right now.": {
+    "translation": "Сейчас не удалось загрузить научную ленту."
+  },
+  "The smallest planet and the closest to the Sun, with a cratered surface and almost no atmosphere.": {
+    "translation": "Самая маленькая планета и ближайшая к Солнцу, с изрезанной кратерами поверхностью и почти отсутствующей атмосферой."
+  },
+  "The supermassive black hole at the centre of our galaxy, about four million solar masses.": {
+    "translation": "Сверхмассивная чёрная дыра в центре нашей галактики имеет массу около четырёх миллионов Солнц."
+  },
+  "The supermassive black hole at the centre of the Milky Way has a mass of about four million Suns.": {
+    "translation": "Сверхмассивная чёрная дыра в центре Млечного Пути имеет массу примерно четыре миллиона солнечных масс."
+  },
+  "The visible outer shell. Rocky planets have solid crust, while giant planets fade gradually into deeper atmospheric layers.": {
+    "translation": "Видимая внешняя оболочка. У каменистых планет она твёрдая, а у гигантов постепенно переходит в глубокие атмосферные слои."
+  },
+  "Thin carbon dioxide atmosphere over iron-oxide-rich basaltic crust": {
+    "translation": "Разреженная углекислая атмосфера над базальтовой корой, богатой оксидами железа"
+  },
+  "Think with NOVA": {
+    "translation": "Думайте с NOVA"
+  },
+  "This conversation belongs to another user.": {
+    "translation": "Этот диалог принадлежит другому пользователю."
+  },
+  "This coordinate doesn't exist.": {
+    "translation": "Такой координаты не существует."
+  },
+  "This email is already in use.": {
+    "translation": "Этот адрес электронной почты уже используется."
+  },
+  "This explorer is still writing their story.": {
+    "translation": "Этот исследователь ещё пишет свою историю."
+  },
+  "This information is visible to other explorers across NOVA.": {
+    "translation": "Эта информация видна другим исследователям в NOVA."
+  },
+  "This link has expired": "Срок действия этой ссылки истёк",
+  "This result is shown on this device only. Sign in to save it and earn XP.": {
+    "translation": "Этот результат показан только на этом устройстве. Войдите, чтобы сохранить его и получить XP."
+  },
+  "Titan": {
+    "translation": "Титан"
+  },
+  "Titan, Enceladus, Rhea, Iapetus": {
+    "translation": "Титан, Энцелад, Рея, Япет"
+  },
+  "Title A–Z": {
+    "translation": "Название А–Я"
+  },
+  "Title must be between 1 and 140 characters.": "Название должно содержать от 1 до 140 символов.",
+  "Today's exploration task is finished.": {
+    "translation": "Задание дня по исследованию выполнено."
+  },
+  "Toggle labels": {
+    "translation": "Переключить метки"
+  },
+  "Toggle menu": {
+    "translation": "Переключить меню"
+  },
+  "Too many comments. Try again shortly.": "Слишком много комментариев. Попробуйте чуть позже.",
+  "Too many sign-in attempts. Try again in a few minutes.": "Слишком много попыток входа. Попробуйте через несколько минут.",
+  "Topics studied": {
+    "translation": "Изучённые темы"
+  },
+  "Total XP": {
+    "translation": "Всего XP"
+  },
+  "Touch": {
+    "translation": "Касание"
+  },
+  "Tour complete": {
+    "translation": "Экскурсия завершена"
+  },
+  "Tour completions": {
+    "translation": "Завершённые экскурсии"
+  },
+  "Tour paused": {
+    "translation": "Экскурсия на паузе"
+  },
+  "Track real learning progress, save discoveries, complete daily challenges and explore the galaxy in the NOVA Space Hub.": {
+    "translation": "Следите за реальным прогрессом, сохраняйте открытия, выполняйте ежедневные задания и исследуйте галактику в Космическом центре NOVA."
+  },
+  "Track real progress, save discoveries, practise daily and travel beyond the planets.": {
+    "translation": "Следите за реальным прогрессом, сохраняйте открытия, тренируйтесь каждый день и отправляйтесь дальше планет."
+  },
+  "Travel from the Sun to Neptune with a scientific guide at every stop.": {
+    "translation": "Путешествуйте от Солнца до Нептуна с научным гидом на каждой остановке."
+  },
+  "Travel through the Sun's corona to investigate how the solar wind is heated and accelerated.": {
+    "translation": "Пролететь через корону Солнца, чтобы изучить, как нагревается и ускоряется солнечный ветер."
+  },
+  "Triton": {
+    "translation": "Тритон"
+  },
+  "Triton, Nereid": {
+    "translation": "Тритон, Нереида"
+  },
+  "Try a different search term or category — or be the first to publish something in this space.": {
+    "translation": "Попробуйте другой запрос или категорию — либо станьте первым, кто опубликует проект здесь."
+  },
+  "Try again": {
+    "translation": "Попробовать снова"
+  },
+  "Try another object or search term.": {
+    "translation": "Попробуйте другой объект или поисковый запрос."
+  },
+  "Try demo": "Попробовать демо-режим",
+  "Type": {
+    "translation": "Тип"
+  },
+  "Update password": "Обновить пароль",
+  "Updated public profile": {
+    "translation": "Обновил публичный профиль"
+  },
+  "Upload a valid PNG, JPEG, WebP or GIF image.": "Загрузите корректное изображение PNG, JPEG, WebP или GIF.",
+  "Uranus": {
+    "translation": "Уран"
+  },
+  "Use AI Studio with your own API key. Conversations are saved, searchable and never faked.": {
+    "translation": "Используйте AI Studio со своим ключом API. Диалоги сохраняются, доступны для поиска и никогда не имитируются."
+  },
+  "Use a strong password you have not used before.": "Используйте надёжный пароль, который вы раньше не использовали.",
+  "Used for account recovery.": {
+    "translation": "Используется для восстановления аккаунта."
+  },
+  "Used for secure password recovery.": "Используется для безопасного восстановления пароля.",
+  "User": {
+    "translation": "Пользователь"
+  },
+  "User activities": {
+    "translation": "Действия пользователя"
+  },
+  "Username": {
+    "translation": "Имя пользователя"
+  },
+  "Venera 7 · Magellan · Akatsuki": {
+    "translation": "Венера-7 · Magellan · Akatsuki"
+  },
+  "Venus": {
+    "translation": "Венера"
+  },
+  "Venus rotates once in about 243 Earth days, slower than it orbits the Sun.": {
+    "translation": "Венера вращается вокруг оси примерно раз в 243 земных суток — медленнее, чем обращается вокруг Солнца."
+  },
+  "Venus spins backwards so slowly that its day is longer than its year.": {
+    "translation": "Венера вращается в обратном направлении так медленно, что её сутки длиннее года."
+  },
+  "Verified missions that transformed our understanding of the Solar System and beyond.": {
+    "translation": "Проверенные миссии, изменившие наше понимание Солнечной системы и за её пределами."
+  },
+  "Verified source": {
+    "translation": "Проверенный источник"
+  },
+  "View all": {
+    "translation": "Смотреть все"
+  },
+  "View dashboard": {
+    "translation": "Открыть панель управления"
+  },
+  "View profile": {
+    "translation": "Смотреть профиль"
+  },
+  "Views": {
+    "translation": "Просмотры"
+  },
+  "Viking 1 · Curiosity · Perseverance": {
+    "translation": "Viking 1 · Curiosity · Perseverance"
+  },
+  "Voyager 1": {
+    "translation": "Вояджер-1"
+  },
+  "Voyager 1 · Galileo · Juno · Europa Clipper": {
+    "translation": "Voyager 1 · Galileo · Juno · Europa Clipper"
+  },
+  "Voyager 2": {
+    "translation": "Вояджер-2"
+  },
+  "Voyager 2 (flyby)": {
+    "translation": "Voyager 2 (пролёт)"
+  },
+  "Voyager 2 is the only spacecraft to have visited all four giant planets.": {
+    "translation": "«Вояджер-2» — единственный аппарат, посетивший все четыре планеты-гиганта."
+  },
+  "Voyager 2 · Cassini–Huygens": {
+    "translation": "Voyager 2 · Cassini–Huygens"
+  },
+  "WHY": {
+    "translation": "ПОЧЕМУ"
+  },
+  "We are inside the Milky Way; its centre lies about 26,000 light-years away.": {
+    "translation": "Мы находимся внутри Млечного Пути; его центр — примерно в 26 000 световых лет от нас."
+  },
+  "We could not load this section.": {
+    "translation": "Не удалось загрузить этот раздел."
+  },
+  "We could not save this attempt.": {
+    "translation": "Не удалось сохранить эту попытку."
+  },
+  "We could not save this attempt. Your score is shown, but no result or XP was recorded.": {
+    "translation": "Не удалось сохранить попытку. Балл показан, но результат или XP не записаны."
+  },
+  "Website": {
+    "translation": "Сайт"
+  },
+  "Weekly activity": {
+    "translation": "Активность за неделю"
+  },
+  "Welcome back": {
+    "translation": "С возвращением"
+  },
+  "Welcome back,": {
+    "translation": "С возвращением,"
+  },
+  "Welcome back, %(name)s.": {
+    "translation": "С возвращением, %(name)s."
+  },
+  "Welcome to NOVA. Your account is ready.": {
+    "translation": "Добро пожаловать в NOVA. Ваш аккаунт готов."
+  },
+  "What is the approximate age of the Solar System?": {
+    "translation": "Каков примерный возраст Солнечной системы?"
+  },
+  "What is the approximate temperature of the Sun's core?": {
+    "translation": "Какова примерная температура ядра Солнца?"
+  },
+  "What is the main element in the Sun?": {
+    "translation": "Какой основной элемент в Солнце?"
+  },
+  "What is the main energy source of a star like the Sun?": {
+    "translation": "Какой основной источник энергии звезды, такой как Солнце?"
+  },
+  "What kind of object is the Sun?": {
+    "translation": "Что такое Солнце?"
+  },
+  "What mainly causes seasons on Earth?": {
+    "translation": "Что в основном вызывает смену времён года на Земле?"
+  },
+  "Which is the largest moon in the Solar System?": {
+    "translation": "Какой крупнейший спутник в Солнечной системе?"
+  },
+  "Which is the largest planet in the Solar System?": {
+    "translation": "Какая крупнейшая планета Солнечной системы?"
+  },
+  "Which mission first landed humans on the Moon?": {
+    "translation": "Какая миссия впервые высадила людей на Луну?"
+  },
+  "Which moon emits plumes of water vapour from an icy ocean?": {
+    "translation": "Какой спутник выбрасывает струи водяного пара из ледяного океана?"
+  },
+  "Which planet has the Great Red Spot?": {
+    "translation": "На какой планете находится Большое красное пятно?"
+  },
+  "Which planet has the fastest measured winds?": {
+    "translation": "На какой планете зафиксированы самые быстрые ветры?"
+  },
+  "Which planet has the slowest rotation around its axis?": {
+    "translation": "Какая планета медленнее всех вращается вокруг оси?"
+  },
+  "Which planet is best known for its bright ring system?": {
+    "translation": "Какая планета известна своими яркими кольцами?"
+  },
+  "Which planet is closest to the Sun?": {
+    "translation": "Какая планета ближе всего к Солнцу?"
+  },
+  "Which planet is known as the Red Planet?": {
+    "translation": "Какая планета известна как Красная планета?"
+  },
+  "Which spacecraft first flew by both Uranus and Neptune?": {
+    "translation": "Какой аппарат первым пролетел мимо Урана и Нептуна?"
+  },
+  "Winds on Neptune can exceed 2,000 km/h despite its great distance from the Sun.": {
+    "translation": "Несмотря на удалённость от Солнца, ветры на Нептуне могут превышать 2 000 км/ч."
+  },
+  "Winds on Neptune can exceed 2,000 km/h, the fastest in the solar system.": {
+    "translation": "Ветры на Нептуне могут превышать 2 000 км/ч — это самые быстрые ветры в Солнечной системе."
+  },
+  "Work worth": {
+    "translation": "Работы, достойные"
+  },
+  "Write a comment first.": "Сначала напишите комментарий.",
+  "XP": {
+    "translation": "XP"
+  },
+  "XP earned": {
+    "translation": "Получено XP"
+  },
+  "You": {
+    "translation": "Вы"
+  },
+  "You are receiving this email because you requested a password reset for your NOVA account.": "Вы получили это письмо, потому что запросили сброс пароля для своего аккаунта NOVA.",
+  "You can compare up to three bodies at once.": {
+    "translation": "Одновременно можно сравнивать до трёх объектов."
+  },
+  "You don't have permission to delete this project.": "У вас нет прав на удаление этого проекта.",
+  "You don't have permission to edit this project.": {
+    "translation": "У вас нет прав на редактирование этого проекта."
+  },
+  "You have been signed out.": {
+    "translation": "Вы вышли из системы."
+  },
+  "You reached the end of the Sun-to-Neptune route.": {
+    "translation": "Вы достигли конца маршрута от Солнца до Нептуна."
+  },
+  "You travelled from the Sun to Neptune and revisited the eight planets. The camera is now at the edge of the planetary system.": {
+    "translation": "Вы путешествовали от Солнца до Нептуна и посетили все восемь планет. Камера теперь на краю планетной системы."
+  },
+  "Your activity will appear here once you start exploring.": {
+    "translation": "Ваша активность появится здесь, когда вы начнёте исследовать платформу."
+  },
+  "Your browser or device doesn't support WebGL. The rest of NOVA — including AI Studio and the project catalog — is fully available.": {
+    "translation": "Ваш браузер или устройство не поддерживает WebGL. Остальная часть NOVA — включая AI Studio и каталог проектов — полностью доступна."
+  },
+  "Your collection": {
+    "translation": "Ваша коллекция"
+  },
+  "Your comment": "Ваш комментарий",
+  "Your comment was added.": "Ваш комментарий добавлен.",
+  "Your journey starts with one observation. Open the Encyclopedia or Galaxy Explorer to record your first discovery.": {
+    "translation": "Ваше путешествие начинается с одного наблюдения. Откройте энциклопедию или «Исследователя галактик», чтобы записать первое открытие."
+  },
+  "Your mission control for learning space": {
+    "translation": "Ваш центр управления изучением космоса"
+  },
+  "Your next move": {
+    "translation": "Ваш следующий шаг"
+  },
+  "Your note": {
+    "translation": "Ваша заметка"
+  },
+  "Your password has been reset. Sign in with your new credentials to continue.": "Ваш пароль был сброшен. Войдите с новыми учётными данными, чтобы продолжить.",
+  "Your password was changed successfully.": "Ваш пароль был успешно изменён.",
+  "Your profile has been updated.": {
+    "translation": "Ваш профиль обновлён."
+  },
+  "Your profile, library, challenges and learning analytics are saved to your NOVA account.": {
+    "translation": "Ваш профиль, библиотека, задания и аналитика обучения сохраняются в учётной записи NOVA."
+  },
+  "Your projects": {
+    "translation": "Ваши проекты"
+  },
+  "Your saved results": {
+    "translation": "Ваши сохранённые результаты"
+  },
+  "Your score is shown, but no result or XP was recorded.": {
+    "translation": "Ваш балл показан, но результат или XP не записаны."
+  },
+  "Your timeline": {
+    "translation": "Ваша лента"
+  },
+  "Your username, in case you've forgotten:": "Ваше имя пользователя, если вы его забыли:",
+  "Zoom": {
+    "translation": "Масштаб"
+  },
+  "Zoom in & out": {
+    "translation": "Приближение и отдаление"
+  },
+  "actually measure.": {
+    "translation": "действительно измерим."
+  },
+  "approximately 15 million°C": {
+    "translation": "примерно 15 миллионов°C"
+  },
+  "approximately 4.6 billion years": {
+    "translation": "примерно 4,6 миллиарда лет"
+  },
+  "approximately 5,500°C": {
+    "translation": "примерно 5 500°C"
+  },
+  "approximately 8 minutes 20 seconds": {
+    "translation": "примерно 8 минут 20 секунд"
+  },
+  "best %(days)s days": {
+    "translation": "лучшие %(days)s дней"
+  },
+  "billion km": {
+    "translation": "млрд км"
+  },
+  "by": {
+    "translation": "от"
+  },
+  "by %(owner)s": {
+    "translation": "от %(owner)s"
+  },
+  "chase.": {
+    "translation": "стоит завоевать."
+  },
+  "chosen": {
+    "translation": "выбрано"
+  },
+  "correct answers": {
+    "translation": "правильных ответов"
+  },
+  "creation.": {
+    "translation": "созданию."
+  },
+  "days": {
+    "translation": "дн."
+  },
+  "email": {
+    "translation": "электронная почта"
+  },
+  "email address": {
+    "translation": "адрес электронной почты"
+  },
+  "first name": {
+    "translation": "имя"
+  },
+  "h": {
+    "translation": "ч"
+  },
+  "hours": {
+    "translation": "часов"
+  },
+  "kg": {
+    "translation": "кг"
+  },
+  "kind of thinking.": {
+    "translation": "любого склада ума."
+  },
+  "km": {
+    "translation": "км"
+  },
+  "last name": {
+    "translation": "фамилия"
+  },
+  "light-years": {
+    "translation": "световых лет"
+  },
+  "looking at.": {
+    "translation": "внимания."
+  },
+  "m/s²": {
+    "translation": "м/с²"
+  },
+  "mainly hydrogen and helium": {
+    "translation": "главным образом водород и гелий"
+  },
+  "million km": {
+    "translation": "млн км"
+  },
+  "missions shown": {
+    "translation": "миссий показано"
+  },
+  "not configured": {
+    "translation": "не настроено"
+  },
+  "password": {
+    "translation": "пароль"
+  },
+  "password confirmation": {
+    "translation": "подтверждение пароля"
+  },
+  "rendered.": {
+    "translation": "воплощённый."
+  },
+  "retrograde": {
+    "translation": "ретроградное"
+  },
+  "the curious.": {
+    "translation": "любопытных."
+  },
+  "username": {
+    "translation": "имя пользователя"
+  },
+  "what's next.": {
+    "translation": "что дальше."
+  },
+  "years": {
+    "translation": "лет"
+  },
+  "you left off.": {
+    "translation": "где вы остановились."
+  },
+  "°C": {
+    "translation": "°C"
+  },
+  "— NOVA MANIFESTO, 01": {
+    "translation": "— МАНИФЕСТ NOVA, 01"
+  },
+  "— NOVA MANIFESTO, 02": {
+    "translation": "— МАНИФЕСТ NOVA, 02"
+  },
+  "“%(title)s” was deleted.": "«%(title)s» удалён.",
+  "“Intelligence is not a destination. It's a workspace.”": {
+    "translation": "«Интеллект — это не пункт назначения. Это рабочее пространство»."
+  },
+  "“The best way to predict the future is to build a place for it.”": {
+    "translation": "«Лучший способ предсказать будущее — построить для него место»."
+  },
+  "A structured CEFR English curriculum with grammar, vocabulary, daily practice, IELTS and exam preparation inside NOVA.": {
+    "translation": "Полная программа CEFR по английскому языку с грамматикой, лексикой, ежедневной практикой, подготовкой к IELTS и экзаменам внутри NOVA."
+  },
+  "Accuracy": {
+    "translation": "Точность"
+  },
+  "Active recall practice": {
+    "translation": "Практика активного вспоминания"
+  },
+  "All words": {
+    "translation": "Все слова"
+  },
+  "Answer saved.": {
+    "translation": "Ответ сохранён."
+  },
+  "Avoid these mistakes": {
+    "translation": "Избегайте этих ошибок"
+  },
+  "Best recent results": {
+    "translation": "Лучшие недавние результаты"
+  },
+  "Breadcrumb": {
+    "translation": "Навигационная цепочка"
+  },
+  "Browse word collections": {
+    "translation": "Просмотрите подборки слов"
+  },
+  "Build real English ability, one measured lesson at a time.": {
+    "translation": "Формируйте реальные навыки английского — один измеримый урок за раз."
+  },
+  "CEFR Preparation": {
+    "translation": "Подготовка CEFR"
+  },
+  "CEFR levels": {
+    "translation": "Уровни CEFR"
+  },
+  "CEFR mock tests": {
+    "translation": "Пробные тесты CEFR"
+  },
+  "Check all answers": {
+    "translation": "Проверить все ответы"
+  },
+  "Check answer": {
+    "translation": "Проверить ответ"
+  },
+  "Choose a preparation area": {
+    "translation": "Выберите направление подготовки"
+  },
+  "Choose a score from 1 to 5.": {
+    "translation": "Выберите оценку от 1 до 5."
+  },
+  "Choose a self-assessment score from 1 to 5.": {
+    "translation": "Выберите оценку самооценки от 1 до 5."
+  },
+  "Choose...": {
+    "translation": "Выберите..."
+  },
+  "Common mistakes": {
+    "translation": "Распространённые ошибки"
+  },
+  "Complete": {
+    "translation": "Выполнено"
+  },
+  "Complete CEFR curriculum": {
+    "translation": "Полная программа CEFR"
+  },
+  "Complete a lesson to start earning English badges.": {
+    "translation": "Завершите урок, чтобы начать получать значки по английскому."
+  },
+  "Complete all sixty NOVA English Academy lessons.": {
+    "translation": "Завершите все шестьдесят уроков NOVA English Academy."
+  },
+  "Complete five English grammar lessons.": {
+    "translation": "Завершите пять уроков грамматики английского."
+  },
+  "Complete five English reading lessons.": {
+    "translation": "Завершите пять уроков чтения на английском."
+  },
+  "Complete lesson": {
+    "translation": "Завершить урок"
+  },
+  "Complete your first NOVA English Academy lesson.": {
+    "translation": "Завершите первый урок NOVA English Academy."
+  },
+  "Completed an English daily task": {
+    "translation": "Выполнено ежедневное задание по английскому"
+  },
+  "Completed an English exercise": {
+    "translation": "Выполнено упражнение по английскому"
+  },
+  "Completed an English lesson": {
+    "translation": "Завершён урок английского"
+  },
+  "Continue Learning": {
+    "translation": "Продолжить обучение"
+  },
+  "Correct": {
+    "translation": "Верно"
+  },
+  "Correct answers today": {
+    "translation": "Верные ответы сегодня"
+  },
+  "Correct so far": {
+    "translation": "Пока верно"
+  },
+  "Could not check this answer.": {
+    "translation": "Не удалось проверить этот ответ."
+  },
+  "Could not complete this lesson.": {
+    "translation": "Не удалось завершить этот урок."
+  },
+  "Could not save your answer. Please try again.": {
+    "translation": "Не удалось сохранить ответ. Попробуйте ещё раз."
+  },
+  "Course progress": {
+    "translation": "Прогресс курса"
+  },
+  "Courses": {
+    "translation": "Курсы"
+  },
+  "Current level": {
+    "translation": "Текущий уровень"
+  },
+  "Current streak": {
+    "translation": "Текущая серия"
+  },
+  "Curriculum": {
+    "translation": "Программа"
+  },
+  "Curriculum lessons": {
+    "translation": "Уроки программы"
+  },
+  "Daily English Practice": {
+    "translation": "Ежедневная практика английского"
+  },
+  "Daily Practice": {
+    "translation": "Ежедневная практика"
+  },
+  "Daily XP": {
+    "translation": "Ежедневный XP"
+  },
+  "Daily XP earned": {
+    "translation": "XP за сегодня"
+  },
+  "Daily accuracy": {
+    "translation": "Точность за день"
+  },
+  "Daily goal": {
+    "translation": "Дневная цель"
+  },
+  "Daily plan": {
+    "translation": "План на день"
+  },
+  "Difficult": {
+    "translation": "Сложное"
+  },
+  "Done": {
+    "translation": "Готово"
+  },
+  "Due": {
+    "translation": "Повторение"
+  },
+  "Due today": {
+    "translation": "Повторение сегодня"
+  },
+  "Each lesson includes an introduction, Uzbek explanation, English rules, structures, examples, common mistakes, practice exercises and homework.": {
+    "translation": "Каждый урок содержит введение, объяснение на узбекском, английские правила, конструкции, примеры, типичные ошибки, упражнения и домашнее задание."
+  },
+  "Each mock test contains ten server-validated objective exercises. Answers are never sent to the browser before submission.": {
+    "translation": "Каждый пробный тест состоит из десяти объективных упражнений, проверяемых сервером. Ответы не передаются браузеру до момента отправки."
+  },
+  "English Academy": {
+    "translation": "Английская академия"
+  },
+  "English Academy Graduate": {
+    "translation": "Выпускник Английской академии"
+  },
+  "English Academy navigation": {
+    "translation": "Навигация Английской академии"
+  },
+  "English Curriculum": {
+    "translation": "Программа по английскому"
+  },
+  "English Dashboard": {
+    "translation": "Панель английского языка"
+  },
+  "English Level": {
+    "translation": "Уровень английского"
+  },
+  "English Mock Tests": {
+    "translation": "Пробные тесты по английскому"
+  },
+  "English Vocabulary": {
+    "translation": "Английская лексика"
+  },
+  "English grammar lessons completed": {
+    "translation": "Завершённые уроки грамматики английского"
+  },
+  "English lessons completed": {
+    "translation": "Завершённые уроки английского"
+  },
+  "English lessons completed for graduation": {
+    "translation": "Уроки английского для выпуска"
+  },
+  "English reading lessons completed": {
+    "translation": "Завершённые уроки чтения на английском"
+  },
+  "English rules and formulas": {
+    "translation": "Правила и формулы английского"
+  },
+  "English words learned": {
+    "translation": "Выученные английские слова"
+  },
+  "English writing reflections": {
+    "translation": "Размышления о письме на английском"
+  },
+  "Every lesson is complete. Amazing work!": {
+    "translation": "Все уроки завершены. Отличная работа!"
+  },
+  "Every part of English, in one path": {
+    "translation": "Все аспекты английского — на одном пути"
+  },
+  "Example": {
+    "translation": "Пример"
+  },
+  "Examples": {
+    "translation": "Примеры"
+  },
+  "Examples with Uzbek translations": {
+    "translation": "Примеры с переводом на узбекский"
+  },
+  "Excellent": {
+    "translation": "Отлично"
+  },
+  "Exercise": {
+    "translation": "Упражнение"
+  },
+  "Exercises": {
+    "translation": "Упражнения"
+  },
+  "False": {
+    "translation": "Неверно"
+  },
+  "Finish five focused tasks today to protect your streak.": {
+    "translation": "Выполните сегодня пять заданий, чтобы сохранить серию."
+  },
+  "First English Lesson": {
+    "translation": "Первый урок английского"
+  },
+  "Five levels, fifteen courses, thirty units and sixty substantive lessons from A1 to C1.": {
+    "translation": "Пять уровней, пятнадцать курсов, тридцать разделов и шестьдесят содержательных уроков от A1 до C1."
+  },
+  "Flashcards": {
+    "translation": "Карточки"
+  },
+  "Flip card": {
+    "translation": "Перевернуть карточку"
+  },
+  "Formulas": {
+    "translation": "Формулы"
+  },
+  "Full curriculum": {
+    "translation": "Полная программа"
+  },
+  "Gapirish vazifasi": {
+    "translation": "Задание на говорение"
+  },
+  "Good": {
+    "translation": "Хорошо"
+  },
+  "Grammar Explorer": {
+    "translation": "Исследователь грамматики"
+  },
+  "Grammar exercise %(index)s": {
+    "translation": "Упражнение по грамматике %(index)s"
+  },
+  "Grammatika mashqi %(index)s": {
+    "translation": "Упражнение по грамматике %(index)s"
+  },
+  "Hide transcript": {
+    "translation": "Скрыть расшифровку"
+  },
+  "Homework": {
+    "translation": "Домашнее задание"
+  },
+  "Honest assessment": {
+    "translation": "Честная оценка"
+  },
+  "How mock tests work": {
+    "translation": "Как работают пробные тесты"
+  },
+  "I need more practice": {
+    "translation": "Мне нужно больше практики"
+  },
+  "I remembered it": {
+    "translation": "Я запомнил(а)"
+  },
+  "IELTS Preparation": {
+    "translation": "Подготовка к IELTS"
+  },
+  "Introduction": {
+    "translation": "Введение"
+  },
+  "Invalid JSON payload.": {
+    "translation": "Некорректные данные JSON."
+  },
+  "Invalid lesson submission.": {
+    "translation": "Некорректная отправка урока."
+  },
+  "Keep a seven-day English learning streak.": {
+    "translation": "Сохраняйте серию занятий английским семь дней."
+  },
+  "Last seven days": {
+    "translation": "Последние семь дней"
+  },
+  "Learn English with a complete A1 to C1 academy, server-validated exercises and honest progress tracking.": {
+    "translation": "Изучайте английский в полной академии от A1 до C1, с упражнениями, проверяемыми сервером, и честным отслеживанием прогресса."
+  },
+  "Learn words by category, hear their pronunciation in the browser, review them with spaced repetition and track learned, learning and difficult states.": {
+    "translation": "Изучайте слова по категориям, слушайте произношение в браузере, повторяйте с интервалами и отслеживайте статус."
+  },
+  "Learned": {
+    "translation": "Выучено"
+  },
+  "Learning": {
+    "translation": "Изучается"
+  },
+  "Learning language": {
+    "translation": "Язык обучения"
+  },
+  "Lesson": {
+    "translation": "Урок"
+  },
+  "Lesson complete! %(xp)s XP added.": {
+    "translation": "Урок завершён! Добавлено %(xp)s XP."
+  },
+  "Lesson exercises": {
+    "translation": "Упражнения урока"
+  },
+  "Lesson map": {
+    "translation": "Карта урока"
+  },
+  "Lessons": {
+    "translation": "Уроки"
+  },
+  "Level progress": {
+    "translation": "Прогресс уровня"
+  },
+  "Level-based reading, listening, writing and speaking practice from A1 to C1, with original mock tests for every level.": {
+    "translation": "Чтение, аудирование, письмо и говорение по уровням от A1 до C1 с оригинальными пробными тестами для каждого уровня."
+  },
+  "Listening practice": {
+    "translation": "Практика аудирования"
+  },
+  "Listening script": {
+    "translation": "Расшифровка аудио"
+  },
+  "Longest streak": {
+    "translation": "Самая длинная серия"
+  },
+  "Lugat %(index)s: %(word)s": {
+    "translation": "Лексика %(index)s: %(word)s"
+  },
+  "Marked for more practice.": {
+    "translation": "Отмечено для дополнительной практики."
+  },
+  "Mock Tests": {
+    "translation": "Пробные тесты"
+  },
+  "Mock test": {
+    "translation": "Пробный тест"
+  },
+  "Model answer": {
+    "translation": "Образец ответа"
+  },
+  "Model answer and checklist": {
+    "translation": "Образец ответа и чек-лист"
+  },
+  "Move twenty English words to the learned status.": {
+    "translation": "Переведите двадцать английских слов в статус «Выучено»."
+  },
+  "My honest score": {
+    "translation": "Моя честная оценка"
+  },
+  "NOVA English Academy": {
+    "translation": "NOVA Английская академия"
+  },
+  "Needs work": {
+    "translation": "Требует работы"
+  },
+  "Negative": {
+    "translation": "Отрицание"
+  },
+  "Network error. Please try again.": {
+    "translation": "Ошибка сети. Попробуйте ещё раз."
+  },
+  "Next": {
+    "translation": "Далее"
+  },
+  "No scored exercises yet. Your best results will appear here.": {
+    "translation": "Пока нет оценённых упражнений. Здесь появятся ваши лучшие результаты."
+  },
+  "Not started": {
+    "translation": "Не начато"
+  },
+  "Not yet": {
+    "translation": "Пока нет"
+  },
+  "O'qishni tushunish": {
+    "translation": "Понимание прочитанного"
+  },
+  "O'zbekcha tushuntirish": {
+    "translation": "Объяснение на узбекском"
+  },
+  "Objective answers are validated by NOVA's server. Writing and speaking tasks show a model answer and checklist for your own review; there is no automated AI scoring.": {
+    "translation": "Объективные ответы проверяются сервером NOVA. Задания на письмо и говорение показывают образец ответа и чек-лист для самостоятельной проверки; автоматической оценки ИИ нет."
+  },
+  "One timed, mixed-skill test for each CEFR level. Every answer is checked by the NOVA server before it counts.": {
+    "translation": "Один тест с ограничением времени и смешанными навыками для каждого уровня CEFR. Каждый ответ проверяется сервером NOVA, прежде чем быть засчитанным."
+  },
+  "Open course": {
+    "translation": "Открыть курс"
+  },
+  "Open daily practice": {
+    "translation": "Открыть ежедневную практику"
+  },
+  "Open lesson": {
+    "translation": "Открыть урок"
+  },
+  "Open section": {
+    "translation": "Открыть раздел"
+  },
+  "Open test": {
+    "translation": "Открыть тест"
+  },
+  "Open unit": {
+    "translation": "Открыть модуль"
+  },
+  "Original practice tasks for all four IELTS skill areas. Objective answers are checked on the server; writing and speaking use model answers and structured self-assessment.": {
+    "translation": "Оригинальные задания для всех четырёх навыков IELTS. Объективные ответы проверяются сервером; для письма и говорения используются образцы и структурированная самооценка."
+  },
+  "Overall curriculum progress": {
+    "translation": "Общий прогресс программы"
+  },
+  "Play audio": {
+    "translation": "Воспроизвести аудио"
+  },
+  "Positive": {
+    "translation": "Утверждение"
+  },
+  "Positive, negative and question forms": {
+    "translation": "Утвердительная, отрицательная и вопросительная формы"
+  },
+  "Practice": {
+    "translation": "Практика"
+  },
+  "Practice after the lesson": {
+    "translation": "Практика после урока"
+  },
+  "Practice task": {
+    "translation": "Практическое задание"
+  },
+  "Pronounce": {
+    "translation": "Произнести"
+  },
+  "Question": {
+    "translation": "Вопрос"
+  },
+  "Questions": {
+    "translation": "Вопросы"
+  },
+  "Quiz scores": {
+    "translation": "Результаты тестов"
+  },
+  "Reading Master": {
+    "translation": "Мастер чтения"
+  },
+  "Reading comprehension": {
+    "translation": "Понимание прочитанного"
+  },
+  "Reading passage": {
+    "translation": "Текст для чтения"
+  },
+  "Recent achievements": {
+    "translation": "Недавние достижения"
+  },
+  "Remembered": {
+    "translation": "Запомнил(а)"
+  },
+  "Reset order": {
+    "translation": "Сбросить порядок"
+  },
+  "Review accuracy": {
+    "translation": "Точность повторения"
+  },
+  "Review again": {
+    "translation": "Повторить снова"
+  },
+  "Review vocabulary": {
+    "translation": "Повторить лексику"
+  },
+  "Reviewed correctly.": {
+    "translation": "Повторено верно."
+  },
+  "Right": {
+    "translation": "Правильно"
+  },
+  "Rules": {
+    "translation": "Правила"
+  },
+  "Rules and formulas": {
+    "translation": "Правила и формулы"
+  },
+  "Satisfactory": {
+    "translation": "Удовлетворительно"
+  },
+  "Save five English writing self-assessments.": {
+    "translation": "Сохраните пять самооценок письменных заданий по английскому."
+  },
+  "Save self-assessment": {
+    "translation": "Сохранить самооценку"
+  },
+  "Saved previously.": {
+    "translation": "Ранее сохранено."
+  },
+  "See all mock tests": {
+    "translation": "Все пробные тесты"
+  },
+  "See exactly where you are, what you finished today and which lesson comes next.": {
+    "translation": "Точно видьте текущий уровень, что вы выполнили сегодня и какой урок следующий."
+  },
+  "Select an answer before checking.": {
+    "translation": "Выберите ответ перед проверкой."
+  },
+  "Self-assessment saved.": {
+    "translation": "Самооценка сохранена."
+  },
+  "Self-check: tick what you completed": {
+    "translation": "Самопроверка: отметьте выполненное"
+  },
+  "Seven-Day Streak": {
+    "translation": "Серия из семи дней"
+  },
+  "Show transcript": {
+    "translation": "Показать расшифровку"
+  },
+  "Skill balance": {
+    "translation": "Баланс навыков"
+  },
+  "Skill coverage": {
+    "translation": "Охват навыков"
+  },
+  "Speaking": {
+    "translation": "Говорение"
+  },
+  "Speaking prompt": {
+    "translation": "Задание на говорение"
+  },
+  "Speaking task": {
+    "translation": "Задание на говорение"
+  },
+  "Start test": {
+    "translation": "Начать тест"
+  },
+  "Stop audio": {
+    "translation": "Остановить аудио"
+  },
+  "Structures": {
+    "translation": "Конструкции"
+  },
+  "Suggested time": {
+    "translation": "Рекомендуемое время"
+  },
+  "Tap a card to reveal the translation. Then mark how well you remembered it.": {
+    "translation": "Нажмите на карточку, чтобы увидеть перевод. Затем отметьте, насколько хорошо вы запомнили."
+  },
+  "Tap the words in the correct order": {
+    "translation": "Нажимайте слова в правильном порядке"
+  },
+  "Task saved.": {
+    "translation": "Задание сохранено."
+  },
+  "Ten vocabulary words, five grammar exercises, reading, listening, three writing tasks and one speaking prompt. Each task saves independently.": {
+    "translation": "Десять слов, пять упражнений по грамматике, чтение, аудирование, три задания на письмо и одно на говорение. Каждое задание сохраняется отдельно."
+  },
+  "The course language is English. Uzbek explanations are provided to help you understand each rule.": {
+    "translation": "Язык курса — английский. Объяснения на узбекском помогают понять каждое правило."
+  },
+  "This lesson was already completed.": {
+    "translation": "Этот урок уже завершён."
+  },
+  "This task is not part of today's plan.": {
+    "translation": "Это задание не входит в план на сегодня."
+  },
+  "This week": {
+    "translation": "Эта неделя"
+  },
+  "Tinglash amaliyoti": {
+    "translation": "Практика аудирования"
+  },
+  "Today's English plan": {
+    "translation": "План английского на сегодня"
+  },
+  "Today's vocabulary quiz": {
+    "translation": "Сегодняшний тест по лексике"
+  },
+  "Topic introduction": {
+    "translation": "Введение в тему"
+  },
+  "Tracked words": {
+    "translation": "Отслеживаемые слова"
+  },
+  "True": {
+    "translation": "Верно"
+  },
+  "Try again.": {
+    "translation": "Попробуйте ещё раз."
+  },
+  "Unit": {
+    "translation": "Раздел"
+  },
+  "Units": {
+    "translation": "Разделы"
+  },
+  "Unknown English course.": {
+    "translation": "Неизвестный курс английского."
+  },
+  "Unknown English lesson.": {
+    "translation": "Неизвестный урок английского."
+  },
+  "Unknown English level.": {
+    "translation": "Неизвестный уровень английского."
+  },
+  "Unknown English unit.": {
+    "translation": "Неизвестный раздел английского."
+  },
+  "Unknown lesson.": {
+    "translation": "Неизвестный урок."
+  },
+  "Unknown mock test.": {
+    "translation": "Неизвестный пробный тест."
+  },
+  "Unknown objective exercise.": {
+    "translation": "Неизвестное объективное упражнение."
+  },
+  "Unknown preparation area.": {
+    "translation": "Неизвестное направление подготовки."
+  },
+  "Unknown preparation section.": {
+    "translation": "Неизвестный раздел подготовки."
+  },
+  "Unknown prompt.": {
+    "translation": "Неизвестное задание."
+  },
+  "Unknown reflection type.": {
+    "translation": "Неизвестный тип размышления."
+  },
+  "Unknown vocabulary status.": {
+    "translation": "Неизвестный статус слова."
+  },
+  "Unknown vocabulary word.": {
+    "translation": "Неизвестное слово."
+  },
+  "Uzbek": {
+    "translation": "Узбекский"
+  },
+  "Uzbek guidance": {
+    "translation": "Узбекское пояснение"
+  },
+  "View level": {
+    "translation": "Посмотреть уровень"
+  },
+  "Vocabulary": {
+    "translation": "Лексика"
+  },
+  "Vocabulary %(index)s: %(word)s": {
+    "translation": "Лексика %(index)s: %(word)s"
+  },
+  "Vocabulary Builder": {
+    "translation": "Собиратель лексики"
+  },
+  "Vocabulary progress": {
+    "translation": "Прогресс лексики"
+  },
+  "Vocabulary trainer": {
+    "translation": "Тренажёр лексики"
+  },
+  "Weekly learning statistics": {
+    "translation": "Недельная статистика обучения"
+  },
+  "What you said": {
+    "translation": "Что вы сказали"
+  },
+  "Why": {
+    "translation": "Почему"
+  },
+  "Write or describe your response here...": {
+    "translation": "Напишите или опишите свой ответ здесь..."
+  },
+  "Write the answers in order, separated by commas": {
+    "translation": "Запишите ответы по порядку, разделяя запятыми"
+  },
+  "Write your response before saving.": {
+    "translation": "Напишите ответ перед сохранением."
+  },
+  "Writing": {
+    "translation": "Письмо"
+  },
+  "Writing Progress": {
+    "translation": "Прогресс в письме"
+  },
+  "Writing task": {
+    "translation": "Задание на письмо"
+  },
+  "Writing task %(index)s": {
+    "translation": "Задание на письмо %(index)s"
+  },
+  "Wrong": {
+    "translation": "Неправильно"
+  },
+  "Your English learning dashboard": {
+    "translation": "Панель изучения английского"
+  },
+  "Your answer": {
+    "translation": "Ваш ответ"
+  },
+  "Your response was saved.": {
+    "translation": "Ваш ответ сохранён."
+  },
+  "Your written answer": {
+    "translation": "Ваш письменный ответ"
+  },
+  "Yozish vazifasi %(index)s": {
+    "translation": "Задание на письмо %(index)s"
+  },
+  "cards": {
+    "translation": "карточек"
+  },
+  "catalog words": {
+    "translation": "слов в каталоге"
+  },
+  "consecutive days": {
+    "translation": "дней подряд"
+  },
+  "consecutive study days": {
+    "translation": "дней занятий подряд"
+  },
+  "earned from today's tasks": {
+    "translation": "получено за сегодняшние задания"
+  },
+  "exercises": {
+    "translation": "упражнений"
+  },
+  "in catalog": {
+    "translation": "в каталоге"
+  },
+  "lessons": {
+    "translation": "уроков"
+  },
+  "lessons completed": {
+    "translation": "уроков завершено"
+  },
+  "min": {
+    "translation": "мин"
+  },
+  "of": {
+    "translation": "из"
+  },
+  "pts": {
+    "translation": "б."
+  },
+  "tasks completed today": {
+    "translation": "заданий выполнено сегодня"
+  },
+  "words": {
+    "translation": "слов"
+  },
+  "words due for review": {
+    "translation": "слов к повторению"
+  },
+  "words learned": {
+    "translation": "слов выучено"
+  },
+  "A snapshot of your adaptive placement result based on server-checked answers.": {
+    "translation": "Краткая сводка результата адаптивного определения уровня, основанная на ответах, проверенных сервером."
+  },
+  "Academy progress": {
+    "translation": "Прогресс в Академии английского языка"
+  },
+  "Access": {
+    "translation": "Доступ"
+  },
+  "Adaptive Placement": {
+    "translation": "Адаптивное определение уровня"
+  },
+  "Adaptive scoring": {
+    "translation": "Адаптивная оценка"
+  },
+  "After practice": {
+    "translation": "После практики"
+  },
+  "All grammar topics": {
+    "translation": "Все темы грамматики"
+  },
+  "Also accepted": {
+    "translation": "Также допускается"
+  },
+  "An original adaptive estimate of your current level, built from the NOVA question bank.": {
+    "translation": "Оригинальная адаптивная оценка вашего текущего уровня, составленная на основе банка вопросов NOVA."
+  },
+  "Answer": {
+    "translation": "Ответ"
+  },
+  "Answer explanations": {
+    "translation": "Пояснения к ответам"
+  },
+  "Answer guidance": {
+    "translation": "Указания к ответу"
+  },
+  "Answer the remaining objective exercises first.": {
+    "translation": "Сначала ответьте на оставшиеся задания с объективной проверкой."
+  },
+  "Answer this lesson's objective exercises before completing it.": {
+    "translation": "Перед завершением урока ответьте на его задания с объективной проверкой."
+  },
+  "Answer-key-free practice": {
+    "translation": "Практика без ключа ответов"
+  },
+  "Any listening playback in this test is synthesized browser speech generated from a transcript; there is no real audio recording.": {
+    "translation": "Воспроизведение заданий на аудирование в этом тесте — синтезированная браузером речь, созданная на основе текста; реальной аудиозаписи нет."
+  },
+  "Any microphone recording you make in the speaking lab stays in this browser and is discarded when you leave the page. It is never uploaded.": {
+    "translation": "Любая запись с микрофона в лаборатории говорения остаётся в этом браузере и удаляется при уходе со страницы. Она никогда не загружается."
+  },
+  "Attempts": {
+    "translation": "Попытки"
+  },
+  "Audio notice": {
+    "translation": "Уведомление об аудио"
+  },
+  "Back to dashboard": {
+    "translation": "Вернуться на панель управления"
+  },
+  "Back to placement": {
+    "translation": "Вернуться к определению уровня"
+  },
+  "Band 6": {
+    "translation": "Диапазон 6"
+  },
+  "Band 7": {
+    "translation": "Диапазон 7"
+  },
+  "Band 8": {
+    "translation": "Диапазон 8"
+  },
+  "Band descriptors": {
+    "translation": "Описатели диапазонов"
+  },
+  "Breakdown": {
+    "translation": "Разбивка"
+  },
+  "CEFR level": {
+    "translation": "Уровень CEFR"
+  },
+  "Case": {
+    "translation": "Падеж"
+  },
+  "Check": {
+    "translation": "Проверить"
+  },
+  "Check answers only": {
+    "translation": "Только проверить ответы"
+  },
+  "Choose an answer before reviewing this word.": {
+    "translation": "Выберите ответ, прежде чем просматривать это слово."
+  },
+  "Choose the Uzbek meaning of “%(word)s”.": {
+    "translation": "Выберите узбекское значение слова “%(word)s”."
+  },
+  "Correct answers": {
+    "translation": "Верные ответы"
+  },
+  "Correct retries": {
+    "translation": "Успешные повторные попытки"
+  },
+  "Criterion": {
+    "translation": "Критерий"
+  },
+  "Deep dive": {
+    "translation": "Подробный разбор"
+  },
+  "Description": {
+    "translation": "Описание"
+  },
+  "Detailed explanation in Uzbek": {
+    "translation": "Подробное объяснение на узбекском языке"
+  },
+  "Difficult word": {
+    "translation": "Сложное слово"
+  },
+  "Difficulty range": {
+    "translation": "Диапазон сложности"
+  },
+  "Each task gives you original prompts, model answers, vocabulary, a paragraph plan and a transparent rubric. Your submission is an honest self-assessment; NOVA does not claim AI essay grading.": {
+    "translation": "Каждое задание содержит оригинальные формулировки, образцы ответов, лексику, план абзаца и прозрачные критерии оценивания. Отправленная вами работа — это честная самооценка; NOVA не заявляет об оценивании сочинений ИИ."
+  },
+  "English Analytics": {
+    "translation": "Аналитика английского языка"
+  },
+  "English placement estimate": {
+    "translation": "Оценка уровня английского языка"
+  },
+  "English rules": {
+    "translation": "Правила английского языка"
+  },
+  "Essay editor": {
+    "translation": "Редактор сочинения"
+  },
+  "Estimated level": {
+    "translation": "Предполагаемый уровень"
+  },
+  "Every item below comes from a real, server-checked incorrect answer. Review the explanation and retry the lesson.": {
+    "translation": "Каждый пункт ниже взят из реального неверного ответа, проверенного сервером. Изучите пояснение и пройдите урок повторно."
+  },
+  "Every metric below is calculated from your recorded attempts, reviews and submissions.": {
+    "translation": "Все показатели ниже рассчитаны на основе зафиксированных попыток, повторений и отправленных работ."
+  },
+  "Exam task": {
+    "translation": "Экзаменационное задание"
+  },
+  "Exceptions": {
+    "translation": "Исключения"
+  },
+  "Exceptions and special cases": {
+    "translation": "Исключения и особые случаи"
+  },
+  "Explanation": {
+    "translation": "Объяснение"
+  },
+  "Extended homework": {
+    "translation": "Расширенное домашнее задание"
+  },
+  "Focus": {
+    "translation": "Фокус"
+  },
+  "Follow-up questions": {
+    "translation": "Дополнительные вопросы"
+  },
+  "Follow-ups": {
+    "translation": "Продолжения"
+  },
+  "Form": {
+    "translation": "Форма"
+  },
+  "Formula reference": {
+    "translation": "Справочник формул"
+  },
+  "Formula table": {
+    "translation": "Таблица формул"
+  },
+  "Full result": {
+    "translation": "Полный результат"
+  },
+  "Grammar": {
+    "translation": "Грамматика"
+  },
+  "Grammar Master": {
+    "translation": "Мастер грамматики"
+  },
+  "Grammar mastery": {
+    "translation": "Освоение грамматики"
+  },
+  "Grammar mastery progress": {
+    "translation": "Прогресс освоения грамматики"
+  },
+  "Grammar topic": {
+    "translation": "Тема грамматики"
+  },
+  "History": {
+    "translation": "История"
+  },
+  "How this lab works": {
+    "translation": "Как работает эта лаборатория"
+  },
+  "How to read this result": {
+    "translation": "Как читать этот результат"
+  },
+  "I focused on the task prompt": {
+    "translation": "Я сосредоточился на формулировке задания"
+  },
+  "I reviewed the model and feedback": {
+    "translation": "Я изучил образец и отзыв"
+  },
+  "Important": {
+    "translation": "Важно"
+  },
+  "Improvement summary": {
+    "translation": "Сводка улучшений"
+  },
+  "In progress": {
+    "translation": "В процессе"
+  },
+  "Incorrect": {
+    "translation": "Неверно"
+  },
+  "Instructions": {
+    "translation": "Инструкции"
+  },
+  "Invalid daily task target.": {
+    "translation": "Недопустимая цель ежедневного задания."
+  },
+  "Invalid daily task.": {
+    "translation": "Недопустимое ежедневное задание."
+  },
+  "Invalid placement session.": {
+    "translation": "Недопустимая сессия определения уровня."
+  },
+  "Last practiced": {
+    "translation": "Последняя практика"
+  },
+  "Learn from your mistakes": {
+    "translation": "Учитесь на своих ошибках"
+  },
+  "Learning streak": {
+    "translation": "Серия занятий"
+  },
+  "Lessons completed": {
+    "translation": "Завершённые уроки"
+  },
+  "Limits": {
+    "translation": "Ограничения"
+  },
+  "Listening": {
+    "translation": "Аудирование"
+  },
+  "Listening focus": {
+    "translation": "Фокус аудирования"
+  },
+  "Listening playback here is synthesized browser speech from a transcript, not a real recording.": {
+    "translation": "Воспроизведение здесь — синтезированная браузером речь на основе транскрипта, а не реальная запись."
+  },
+  "Listening practice uses browser-generated (synthesized) speech built from a transcript, clearly labelled": {
+    "translation": "Практика аудирования использует созданную браузером (синтезированную) речь на основе транскрипта, с чётким обозначением"
+  },
+  "Listening tasks": {
+    "translation": "Задания на аудирование"
+  },
+  "Local recording practice": {
+    "translation": "Практика локальной записи"
+  },
+  "Local recording, synthesized listening": {
+    "translation": "Локальная запись, синтезированное аудирование"
+  },
+  "Master every grammar topic with level-based practice, transparent mastery rules and prerequisite tracking.": {
+    "translation": "Освойте каждую тему грамматики с помощью практики по уровням, прозрачных правил освоения и отслеживания предварительных условий."
+  },
+  "Mastered": {
+    "translation": "Освоено"
+  },
+  "Mastery is calculated only from correct, server-checked practice attempts.": {
+    "translation": "Освоение рассчитывается только по верным попыткам, проверенным сервером."
+  },
+  "Mastery score": {
+    "translation": "Оценка освоения"
+  },
+  "Maximum score": {
+    "translation": "Максимальный балл"
+  },
+  "Minimum practice levels": {
+    "translation": "Минимальные уровни практики"
+  },
+  "Mistake Review": {
+    "translation": "Разбор ошибок"
+  },
+  "Mistake review": {
+    "translation": "Разбор ошибок"
+  },
+  "Mistakes": {
+    "translation": "Ошибки"
+  },
+  "Model answer, rubric and checks": {
+    "translation": "Образец ответа, критерии и проверки"
+  },
+  "Model response": {
+    "translation": "Образец ответа"
+  },
+  "Next steps": {
+    "translation": "Следующие шаги"
+  },
+  "No grammar attempts recorded yet.": {
+    "translation": "Попыток по грамматике пока не зафиксировано."
+  },
+  "No grammar topics are available yet.": {
+    "translation": "Темы грамматики пока недоступны."
+  },
+  "No listening tasks are available yet.": {
+    "translation": "Задания на аудирование пока недоступны."
+  },
+  "No mistakes recorded yet. Your reviewed errors will appear here.": {
+    "translation": "Ошибки пока не зафиксированы. Здесь появятся разобранные вами ошибки."
+  },
+  "No paragraph plan for this task.": {
+    "translation": "Для этого задания плана абзаца нет."
+  },
+  "No placement estimate yet.": {
+    "translation": "Оценка уровня пока не получена."
+  },
+  "No retries recorded yet.": {
+    "translation": "Повторных попыток пока не зафиксировано."
+  },
+  "No revision areas flagged yet. Keep practising to reveal them.": {
+    "translation": "Области для повторения пока не отмечены. Продолжайте практиковаться, чтобы их увидеть."
+  },
+  "No skill breakdown was recorded for this session.": {
+    "translation": "Для этой сессии разбивка по навыкам не была зафиксирована."
+  },
+  "No speaking tasks are available yet.": {
+    "translation": "Задания на говорение пока недоступны."
+  },
+  "No vocabulary suggestions for this task.": {
+    "translation": "Для этого задания рекомендаций по лексике нет."
+  },
+  "No writing self-assessments saved yet.": {
+    "translation": "Самооценок письменных заданий пока не сохранено."
+  },
+  "No writing tasks are available yet.": {
+    "translation": "Задания на письмо пока недоступны."
+  },
+  "Not yet mastered": {
+    "translation": "Ещё не освоено"
+  },
+  "Open": {
+    "translation": "Открыть"
+  },
+  "Open mistakes": {
+    "translation": "Открыть ошибки"
+  },
+  "Open task": {
+    "translation": "Открыть задание"
+  },
+  "Open these notes only after you have attempted the exercises.": {
+    "translation": "Открывайте эти заметки только после выполнения упражнений."
+  },
+  "Open these notes only after you have tried the exercises above.": {
+    "translation": "Открывайте эти заметки только после того, как попробуете упражнения выше."
+  },
+  "Open topic": {
+    "translation": "Открыть тему"
+  },
+  "Overall mastery": {
+    "translation": "Общее освоение"
+  },
+  "Paragraph plan": {
+    "translation": "План абзаца"
+  },
+  "Part": {
+    "translation": "Часть"
+  },
+  "Pattern": {
+    "translation": "Шаблон"
+  },
+  "Placement": {
+    "translation": "Определение уровня"
+  },
+  "Placement Result": {
+    "translation": "Результат определения уровня"
+  },
+  "Placement estimate": {
+    "translation": "Оценка уровня"
+  },
+  "Placement score": {
+    "translation": "Балл за определение уровня"
+  },
+  "Plan, draft and review original writing tasks with model answers and transparent rubrics. NOVA does not pretend to grade essays with AI.": {
+    "translation": "Планируйте, пишите черновик и проверяйте оригинальные задания на письмо с образцами ответов и прозрачными критериями. NOVA не притворяется, что оценивает сочинения с помощью ИИ."
+  },
+  "Plan, draft, review": {
+    "translation": "План, черновик, проверка"
+  },
+  "Play synthesized speech": {
+    "translation": "Воспроизвести синтезированную речь"
+  },
+  "Playback is synthesized browser speech from a transcript, not a real recording.": {
+    "translation": "Воспроизведение — синтезированная браузером речь на основе транскрипта, а не реальная запись."
+  },
+  "Practice after this topic": {
+    "translation": "Практика после этой темы"
+  },
+  "Practice with original prompts and model responses. Listening uses clearly labelled browser-generated speech from transcripts; recording stays local to your browser.": {
+    "translation": "Практикуйтесь с оригинальными заданиями и образцами ответов. Для аудирования используется чётко обозначенная речь, созданная браузером на основе транскриптов; запись остаётся в вашем браузере."
+  },
+  "Prerequisites": {
+    "translation": "Предварительные условия"
+  },
+  "Previous attempts": {
+    "translation": "Предыдущие попытки"
+  },
+  "Previous placement estimates": {
+    "translation": "Предыдущие оценки уровня"
+  },
+  "Privacy and audio": {
+    "translation": "Конфиденциальность и аудио"
+  },
+  "Progress": {
+    "translation": "Прогресс"
+  },
+  "Prompt": {
+    "translation": "Задание"
+  },
+  "Quiz accuracy": {
+    "translation": "Точность теста"
+  },
+  "Read the transcript": {
+    "translation": "Прочитать транскрипт"
+  },
+  "Real progress": {
+    "translation": "Реальный прогресс"
+  },
+  "Recent writing history": {
+    "translation": "Недавняя история письменных заданий"
+  },
+  "Recorder": {
+    "translation": "Запись"
+  },
+  "Recorder is ready.": {
+    "translation": "Запись готова."
+  },
+  "Recording stays in this browser and is discarded when you leave.": {
+    "translation": "Запись остаётся в этом браузере и удаляется при вашем уходе."
+  },
+  "Reference": {
+    "translation": "Справочник"
+  },
+  "Required accuracy": {
+    "translation": "Требуемая точность"
+  },
+  "Required correct attempts": {
+    "translation": "Требуемые верные попытки"
+  },
+  "Resolved": {
+    "translation": "Исправлено"
+  },
+  "Response": {
+    "translation": "Ответ"
+  },
+  "Result": {
+    "translation": "Результат"
+  },
+  "Retention split": {
+    "translation": "Распределение по запоминанию"
+  },
+  "Retries": {
+    "translation": "Повторные попытки"
+  },
+  "Retry": {
+    "translation": "Повторить"
+  },
+  "Retry history": {
+    "translation": "История повторных попыток"
+  },
+  "Retry this lesson": {
+    "translation": "Повторить этот урок"
+  },
+  "Reveal": {
+    "translation": "Показать"
+  },
+  "Review mistakes": {
+    "translation": "Разобрать ошибки"
+  },
+  "Review queue": {
+    "translation": "Очередь повторения"
+  },
+  "Revision areas": {
+    "translation": "Области для повторения"
+  },
+  "Rubric": {
+    "translation": "Критерии оценивания"
+  },
+  "Save your reflection": {
+    "translation": "Сохраните свои размышления"
+  },
+  "Score bands": {
+    "translation": "Диапазоны баллов"
+  },
+  "Script": {
+    "translation": "Текст"
+  },
+  "Section": {
+    "translation": "Раздел"
+  },
+  "Self reported": {
+    "translation": "Самостоятельно указано"
+  },
+  "Self-assessment": {
+    "translation": "Самооценка"
+  },
+  "Server checked": {
+    "translation": "Проверено сервером"
+  },
+  "Session": {
+    "translation": "Сессия"
+  },
+  "Show model answer": {
+    "translation": "Показать образец ответа"
+  },
+  "Skill scores": {
+    "translation": "Оценки по навыкам"
+  },
+  "Skills measured": {
+    "translation": "Измеряемые навыки"
+  },
+  "Speaking & Listening Lab": {
+    "translation": "Лаборатория говорения и аудирования"
+  },
+  "Speaking Lab": {
+    "translation": "Лаборатория говорения"
+  },
+  "Speaking tasks": {
+    "translation": "Задания на говорение"
+  },
+  "Start placement estimate": {
+    "translation": "Начать оценку уровня"
+  },
+  "Start recording": {
+    "translation": "Начать запись"
+  },
+  "Started": {
+    "translation": "Начато"
+  },
+  "Status": {
+    "translation": "Статус"
+  },
+  "Still open": {
+    "translation": "Всё ещё открыто"
+  },
+  "Stop recording": {
+    "translation": "Остановить запись"
+  },
+  "Strong": {
+    "translation": "Сильный"
+  },
+  "Submit test": {
+    "translation": "Отправить тест"
+  },
+  "Summary": {
+    "translation": "Сводка"
+  },
+  "Synthesized browser speech": {
+    "translation": "Синтезированная браузером речь"
+  },
+  "Take placement": {
+    "translation": "Пройти тест определения уровня"
+  },
+  "Task instructions": {
+    "translation": "Инструкция к заданию"
+  },
+  "Tasks": {
+    "translation": "Задания"
+  },
+  "There is no real audio file or human recording.": {
+    "translation": "Реального аудиофайла или записи человека нет."
+  },
+  "There is no real audio recording. Playback is generated in your browser from the transcript shown below.": {
+    "translation": "Реальной аудиозаписи нет. Воспроизведение создаётся в вашем браузере на основе приведённого ниже транскрипта."
+  },
+  "There is no real audio recording; playback is generated in your browser from a transcript.": {
+    "translation": "Реальной аудиозаписи нет; воспроизведение создаётся в вашем браузере на основе транскрипта."
+  },
+  "This is an honest self-assessment. NOVA does not claim AI grading for writing or speaking.": {
+    "translation": "Это честная самооценка. NOVA не заявляет об оценивании ИИ письма или говорения."
+  },
+  "This is an original NOVA estimate, not an official CEFR certificate.": {
+    "translation": "Это оригинальная оценка NOVA, а не официальный сертификат CEFR."
+  },
+  "This is not an official certificate": {
+    "translation": "Это не официальный сертификат"
+  },
+  "This lab is not available.": {
+    "translation": "Эта лаборатория недоступна."
+  },
+  "This placement session is not available.": {
+    "translation": "Эта сессия определения уровня недоступна."
+  },
+  "This placement test is an original adaptive estimate created by NOVA. It is not an official CEFR certificate, not an internationally recognised score, and not a substitute for a teacher's assessment.": {
+    "translation": "Этот тест определения уровня — оригинальная адаптивная оценка, созданная NOVA. Он не является официальным сертификатом CEFR, международно признанным баллом или заменой оценки преподавателя."
+  },
+  "This reward does not match the submitted exercise.": {
+    "translation": "Эта награда не соответствует отправленному упражнению."
+  },
+  "This reward does not match the submitted task.": {
+    "translation": "Эта награда не соответствует отправленному заданию."
+  },
+  "This reward does not match the submitted word.": {
+    "translation": "Эта награда не соответствует отправленному слову."
+  },
+  "This topic has no prerequisites.": {
+    "translation": "У этой темы нет предварительных условий."
+  },
+  "Time remaining": {
+    "translation": "Оставшееся время"
+  },
+  "Time spent": {
+    "translation": "Затраченное время"
+  },
+  "Topic details": {
+    "translation": "Подробности темы"
+  },
+  "Topic mastery": {
+    "translation": "Освоение темы"
+  },
+  "Topic mastery score": {
+    "translation": "Оценка освоения темы"
+  },
+  "Topic summary": {
+    "translation": "Кратко о теме"
+  },
+  "Topic vocabulary": {
+    "translation": "Лексика темы"
+  },
+  "Topics mastered": {
+    "translation": "Освоенные темы"
+  },
+  "Total recorded": {
+    "translation": "Всего зафиксировано"
+  },
+  "Tracked retries": {
+    "translation": "Отслеживаемые повторные попытки"
+  },
+  "Transcript": {
+    "translation": "Транскрипт"
+  },
+  "Translation": {
+    "translation": "Перевод"
+  },
+  "Unknown exam task.": {
+    "translation": "Неизвестное экзаменационное задание."
+  },
+  "Unknown grammar topic.": {
+    "translation": "Неизвестная тема грамматики."
+  },
+  "Unknown lab task.": {
+    "translation": "Неизвестное задание лаборатории."
+  },
+  "Unknown lab type.": {
+    "translation": "Неизвестный тип лаборатории."
+  },
+  "Unknown placement question.": {
+    "translation": "Неизвестный вопрос теста определения уровня."
+  },
+  "Unknown placement result.": {
+    "translation": "Неизвестный результат определения уровня."
+  },
+  "Unknown writing task.": {
+    "translation": "Неизвестное задание на письмо."
+  },
+  "Usage notes": {
+    "translation": "Примечания по использованию"
+  },
+  "View result": {
+    "translation": "Посмотреть результат"
+  },
+  "Weak": {
+    "translation": "Слабый"
+  },
+  "What did you do well and what will you improve?": {
+    "translation": "Что у вас получилось хорошо и что вы улучшите?"
+  },
+  "What this estimate cannot tell you": {
+    "translation": "Что эта оценка вам не скажет"
+  },
+  "What went well and what will you improve?": {
+    "translation": "Что прошло хорошо и что вы улучшите?"
+  },
+  "Word": {
+    "translation": "Слово"
+  },
+  "Write your draft in your own words. This editor is a local drafting aid; nothing here is graded by AI.": {
+    "translation": "Пишите черновик своими словами. Этот редактор — локальное средство для черновиков; ничего здесь не оценивается ИИ."
+  },
+  "Write your essay here...": {
+    "translation": "Напишите своё сочинение здесь..."
+  },
+  "Writing Lab": {
+    "translation": "Лаборатория письма"
+  },
+  "Writing scores shown here are your own honest self-assessments, not AI grading.": {
+    "translation": "Показанные здесь оценки письма — ваша честная самооценка, а не оценка ИИ."
+  },
+  "Writing tasks": {
+    "translation": "Задания на письмо"
+  },
+  "You have not practiced this topic yet.": {
+    "translation": "Вы ещё не практиковались по этой теме."
+  },
+  "You have not taken a placement estimate yet.": {
+    "translation": "Вы ещё не проходили оценку уровня."
+  },
+  "Your essay": {
+    "translation": "Ваше сочинение"
+  },
+  "Your level is estimated from server-checked answers only. Listening questions use clearly labelled browser-synthesized speech from transcripts; there are no real audio recordings.": {
+    "translation": "Ваш уровень оценивается только по ответам, проверенным сервером. В заданиях на аудирование используется чётко обозначенная речь, синтезированная браузером на основе транскриптов; реальных аудиозаписей нет."
+  },
+  "Your mastery": {
+    "translation": "Ваше освоение"
+  },
+  "Your mistakes": {
+    "translation": "Ваши ошибки"
+  },
+  "Your placement estimate": {
+    "translation": "Ваша оценка уровня"
+  },
+  "Your previous submissions": {
+    "translation": "Ваши предыдущие отправленные работы"
+  },
+  "Your progress, from real data": {
+    "translation": "Ваш прогресс на основе реальных данных"
+  },
+  "Your reflection": {
+    "translation": "Ваши размышления"
+  },
+  "Your score is a private self-assessment. NOVA does not claim AI grading for these labs.": {
+    "translation": "Ваш балл — это личная самооценка. NOVA не заявляет об оценивании ИИ в этих лабораториях."
+  },
+  "Your self-assessments": {
+    "translation": "Ваши самооценки"
+  },
+  "adaptive estimate": {
+    "translation": "адаптивная оценка"
+  },
+  "assessed exercises": {
+    "translation": "оценённые упражнения"
+  },
+  "correct": {
+    "translation": "верно"
+  },
+  "correct attempts": {
+    "translation": "верные попытки"
+  },
+  "correct practice attempts": {
+    "translation": "верные попытки практики"
+  },
+  "corrected in a later attempt": {
+    "translation": "исправлено в последующей попытке"
+  },
+  "finished lessons in the curriculum": {
+    "translation": "завершённые уроки учебной программы"
+  },
+  "left": {
+    "translation": "осталось"
+  },
+  "linked lessons": {
+    "translation": "связанные уроки"
+  },
+  "mastered": {
+    "translation": "освоено"
+  },
+  "mastery": {
+    "translation": "освоение"
+  },
+  "mistake entries in your account": {
+    "translation": "записей об ошибках в вашем аккаунте"
+  },
+  "mistakes with a retry history": {
+    "translation": "ошибок с историей повторных попыток"
+  },
+  "not yet mastered": {
+    "translation": "ещё не освоено"
+  },
+  "open": {
+    "translation": "открыто"
+  },
+  "out of": {
+    "translation": "из"
+  },
+  "recorded exercise attempts": {
+    "translation": "зафиксированные попытки упражнений"
+  },
+  "resolved": {
+    "translation": "исправлено"
+  },
+  "sec": {
+    "translation": "сек"
+  },
+  "still need a correct retry": {
+    "translation": "всё ещё требуется верная повторная попытка"
+  },
+  "topics mastered": {
+    "translation": "освоено тем"
+  },
+  "words tracked": {
+    "translation": "отслеживаемых слов"
+  },
+  "“%(word)s” so'zining o'zbekcha ma'nosini tanlang.": {
+    "translation": "Выберите узбекское значение слова “%(word)s”."
+  },
+  "AI STUDIO": {
+    "translation": "ИИ СТУДИЯ"
+  },
+  "ENGLISH ACADEMY": {
+    "translation": "АКАДЕМИЯ АНГЛИЙСКОГО"
+  },
+  "3D WORLD": {
+    "translation": "3D МИР"
+  },
+  "SPACE HUB": {
+    "translation": "КОСМИЧЕСКИЙ ЦЕНТР"
+  },
+  "PROJECTS": {
+    "translation": "ПРОЕКТЫ"
+  },
+  "CONTROLS": {
+    "translation": "УПРАВЛЕНИЕ"
+  },
+  "LIVE": {
+    "translation": "ЭФИР"
+  },
+  "CROSS-SECTION": {
+    "translation": "РАЗРЕЗ"
+  },
+  "SURFACE VIEW": {
+    "translation": "ПОВЕРХНОСТЬ"
+  },
+  "Planet type": {
+    "translation": "Тип планеты"
+  },
+  "Approximate model.": {
+    "translation": "Приблизительная модель."
+  },
+  "Solid iron core": {
+    "translation": "Твёрдое железное ядро"
+  },
+  "Liquid iron core": {
+    "translation": "Жидкое железное ядро"
+  },
+  "Silicate mantle": {
+    "translation": "Силикатная мантия"
+  },
+  "Rocky crust": {
+    "translation": "Каменная кора"
+  },
+  "Basaltic crust": {
+    "translation": "Базальтовая кора"
+  },
+  "Iron-sulfide core": {
+    "translation": "Железно-сульфидное ядро"
+  },
+  "Diluted core": {
+    "translation": "Размытое ядро"
+  },
+  "Metallic hydrogen": {
+    "translation": "Металлический водород"
+  },
+  "Molecular hydrogen": {
+    "translation": "Молекулярный водород"
+  },
+  "Cloud layers": {
+    "translation": "Облачные слои"
+  },
+  "Rocky core": {
+    "translation": "Каменное ядро"
+  },
+  "Ionic water mantle": {
+    "translation": "Ионная водяная мантия"
+  },
+  "Gas envelope": {
+    "translation": "Газовая оболочка"
+  },
+  "A solid iron inner core beneath a deep liquid metal layer. Mercury's core fills most of the planet's radius.": {
+    "translation": "Твёрдое железное внутреннее ядро под глубоким слоем жидкого металла. Ядро Меркурия занимает большую часть радиуса планеты."
+  },
+  "A liquid iron shell around the inner core. Its circulation still drives Mercury's weak global magnetic field.": {
+    "translation": "Жидкая железная оболочка вокруг внутреннего ядра. Её циркуляция до сих пор создаёт слабое глобальное магнитное поле Меркурия."
+  },
+  "A relatively thin silicate mantle separating the metallic core from the cratered surface.": {
+    "translation": "Относительно тонкая силикатная мантия, отделяющая металлическое ядро от кратерированной поверхности."
+  },
+  "A heavily cratered crust shaped by early volcanic plains and billions of years of impacts.": {
+    "translation": "Сильно кратерированная кора, сформированная ранними вулканическими равнинами и миллиардами лет ударов."
+  },
+  "A large iron core. Venus has no strong global magnetic field, so the state and circulation of its core remain modeled.": {
+    "translation": "Большое железное ядро. У Венеры нет сильного глобального магнитного поля, поэтому состояние и циркуляция ядра описываются моделями."
+  },
+  "A thick silicate mantle linked to widespread volcanism and possible rising mantle plumes.": {
+    "translation": "Толстая силикатная мантия, связанная с широким вулканизмом и возможными восходящими плюмами."
+  },
+  "A basaltic crust beneath a dense carbon-dioxide atmosphere and an extremely hot surface.": {
+    "translation": "Базальтовая кора под плотной атмосферой из углекислого газа и экстремально горячей поверхностью."
+  },
+  "A core rich in iron and sulfur, probably partly molten. Seismic data still leave its exact structure uncertain.": {
+    "translation": "Ядро, богатое железом и серой, вероятно частично расплавленное. Сейсмические данные пока не определяют его точную структуру."
+  },
+  "A silicate mantle that fed ancient volcanism and may still host limited slow convection.": {
+    "translation": "Силикатная мантия, питавшая древний вулканизм и, возможно, всё ещё имеющая слабую медленную конвекцию."
+  },
+  "A basaltic crust thicker than Earth's, forming highlands, giant volcanoes and deep canyon systems.": {
+    "translation": "Базальтовая кора толще земной; она образует нагорья, гигантские вулканы и глубокие каньоны."
+  },
+  "A central blend of heavy elements and hydrogen rather than a sharply bounded rock core.": {
+    "translation": "Центральная область из тяжёлых элементов и водорода, а не чётко ограниченное каменное ядро."
+  },
+  "A deep electrically conducting hydrogen layer that generates Jupiter's powerful magnetic field.": {
+    "translation": "Глубокий электропроводящий слой водорода, создающий мощное магнитное поле Юпитера."
+  },
+  "A thick molecular-hydrogen envelope that gradually changes into metallic hydrogen at depth.": {
+    "translation": "Толстая оболочка молекулярного водорода, которая на глубине постепенно переходит в металлический водород."
+  },
+  "Ammonia and ammonium-sulfide cloud bands above the deeper hydrogen atmosphere.": {
+    "translation": "Слои аммиачных и аммиачно-сернистых облаков над более глубокой водородной атмосферой."
+  },
+  "A central heavy-element core mixed with hydrogen and helium; its exact mass is model dependent.": {
+    "translation": "Центральное ядро из тяжёлых элементов, смешанных с водородом и гелием; его точная масса зависит от модели."
+  },
+  "A conducting metallic-hydrogen layer where helium droplets rain downward and release heat.": {
+    "translation": "Проводящий слой металлического водорода, где капли гелия опускаются вниз и выделяют тепло."
+  },
+  "A molecular-hydrogen and helium envelope surrounding the metallic interior.": {
+    "translation": "Оболочка молекулярного водорода и гелия вокруг металлического ядра."
+  },
+  "Pale ammonia-cloud bands high above Saturn's deep, slowly layered atmosphere.": {
+    "translation": "Бледные аммиачные облачные полосы высоко над глубокой, медленно слоистой атмосферой Сатурна."
+  },
+  "A rock-rich central core. Ice-giant models differ on its size and composition.": {
+    "translation": "Каменное центральное ядро. Модели ледяных гигантов расходятся в оценках его размера и состава."
+  },
+  "A hot water–ammonia–methane layer, likely ionic or superionic, surrounding the core.": {
+    "translation": "Горячий слой воды, аммиака и метана, вероятно ионный или суперионный, окружающий ядро."
+  },
+  "A hydrogen–helium envelope that gradually blends into the deep ionic mantle.": {
+    "translation": "Водородно-гелиевая оболочка, постепенно переходящая в глубокую ионную мантию."
+  },
+  "A methane-rich atmosphere that absorbs red light and gives Uranus its pale cyan color.": {
+    "translation": "Метаном богатая атмосфера, поглощающая красный свет и придающая Урану бледно-голубой цвет."
+  },
+  "A rock-rich central core. Its mass and depth are not tightly constrained by observations.": {
+    "translation": "Каменное центральное ядро. Наблюдения не ограничивают его массу и глубину с высокой точностью."
+  },
+  "A hot ionic water–ammonia–methane layer that helps explain Neptune's strong internal heat flow.": {
+    "translation": "Горячая ионная мантия из воды, аммиака и метана, помогающая объяснить сильный внутренний тепловой поток Нептуна."
+  },
+  "A hydrogen–helium envelope over the deep ionic mantle, feeding the planet's fast winds.": {
+    "translation": "Водородно-гелиевая оболочка над глубокой ионной мантией, питающая быстрые ветры планеты."
+  },
+  "A methane-rich atmosphere with dark storms and the fastest winds measured in the Solar System.": {
+    "translation": "Метаном богатая атмосфера с тёмными штормами и самыми быстрыми ветрами в Солнечной системе."
+  },
+  "Five levels, fifteen courses, thirty units and eighty-four substantive lessons from A1 to C1.": {
+    "translation": "Пять уровней, пятнадцать курсов, тридцать разделов и восемьдесят четыре содержательных уроков от A1 до C1."
+  }
+}

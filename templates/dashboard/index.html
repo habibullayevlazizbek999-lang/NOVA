@@ -1,0 +1,127 @@
+{% extends "base.html" %}
+{% load static i18n %}
+{% block title %}{% trans "Dashboard" %} — NOVA{% endblock %}
+{% block head %}<link rel="stylesheet" href="{% static 'css/achievement-cards.css' %}?v=20261118a">{% endblock %}
+{% block body_class %}page-dashboard{% endblock %}
+
+{% block content %}
+<section class="section section--top-nav">
+  <div class="container container--wide">
+    <div class="dash-head">
+      <div>
+        <span class="eyebrow">{% trans "Personal command centre" %}</span>
+        <h1>{% trans "Welcome back," %} <span class="text-gradient">{{ profile.user.first_name|default:profile.user.username }}.</span></h1>
+        <p>{% trans "Here's what's happening across your NOVA workspace today." %}</p>
+      </div>
+      <div class="glass dash-level">
+        <div class="dash-level-top"><span>{% trans "LEVEL" %} {{ profile.level }}</span><strong>{{ profile.xp_in_level }} / {{ profile.XP_PER_LEVEL }} {% trans "XP" %}</strong></div>
+        <div class="progress-track"><div class="progress-fill" style="width: {{ profile.level_progress }}%"></div></div>
+        <small>{% blocktrans with xp=profile.xp_to_next_level level=profile.level|add:1 rank=rank|default:"—" %}{{ xp }} XP until level {{ level }} · Rank #{{ rank }}{% endblocktrans %}</small>
+      </div>
+    </div>
+
+    <div class="metric-grid">
+      <div class="card metric-card">
+        <div class="metric-top"><span class="metric-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m12 2 9 5v10l-9 5-9-5V7l9-5Z"/></svg></span><span class="metric-trend">{% trans "All time" %}</span></div>
+        <strong class="metric-value" data-count="{{ project_count }}">{{ project_count }}</strong>
+        <span class="metric-label">{% trans "Published projects" %}</span>
+      </div>
+      <div class="card metric-card">
+        <div class="metric-top"><span class="metric-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 12a8 8 0 0 1-8 8H8l-5 3 1.5-5A8 8 0 1 1 21 12Z"/></svg></span><span class="metric-trend">{% blocktrans count count=conversation_count %}{{ count }} thread{% plural %}{{ count }} threads{% endblocktrans %}</span></div>
+        <strong class="metric-value" data-count="{{ conversation_count }}">{{ conversation_count }}</strong>
+        <span class="metric-label">{% trans "AI conversations" %}</span>
+      </div>
+      <div class="card metric-card">
+        <div class="metric-top"><span class="metric-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 21h8M12 17v4M12 3a6 6 0 0 0-3.5 10.9c.9.7 1.5 1.7 1.5 2.9h4c0-1.2.6-2.2 1.5-2.9A6 6 0 0 0 12 3Z"/></svg></span><span class="metric-trend">{% blocktrans count count=badge_count %}{{ count }} earned{% plural %}{{ count }} earned{% endblocktrans %}</span></div>
+        <strong class="metric-value" data-count="{{ profile.xp }}">{{ profile.xp }}</strong>
+        <span class="metric-label">{% trans "Total XP" %}</span>
+      </div>
+      <div class="card metric-card">
+        <div class="metric-top"><span class="metric-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg></span><span class="metric-trend">{% blocktrans with days=profile.longest_streak %}best {{ days }} days{% endblocktrans %}</span></div>
+        <strong class="metric-value" data-count="{{ profile.streak }}">{{ profile.streak }}</strong>
+        <span class="metric-label">{% trans "Day streak" %}</span>
+      </div>
+    </div>
+
+    <div class="dash-grid">
+      <div style="display:grid;gap:20px">
+        <div class="card panel">
+          <div class="panel-head"><h2>{% trans "Activity pulse" %}</h2><a href="{% url 'accounts:activity' %}">{% trans "Full log" %} →</a></div>
+          <div class="chart">
+            {% for day in activity_chart %}
+              <div class="chart-bar-wrap" title="{% blocktrans with label=day.label count=day.count %}{{ label }}: {{ count }} activities{% endblocktrans %}"><div class="chart-bar {% if day.active %}is-active{% endif %}" style="--h: {{ day.height }}%"></div></div>
+            {% endfor %}
+          </div>
+          <div class="chart-labels">{% for day in activity_chart %}<span>{{ day.label }}</span>{% endfor %}</div>
+        </div>
+
+        <div class="card panel">
+          <div class="panel-head"><h2>{% trans "Activity breakdown" %}</h2><a href="{% url 'accounts:activity' %}">{% trans "Full log" %} →</a></div>
+          {% for item in activity_breakdown %}
+            <div class="profile-project-row"><span>{{ item.label }}</span><small>{% blocktrans count count=item.count %}{{ count }} event{% plural %}{{ count }} events{% endblocktrans %}</small></div>
+          {% empty %}
+            <p class="muted" style="font-size:.85rem">{% trans "No activity recorded yet." %}</p>
+          {% endfor %}
+        </div>
+
+        <div class="card panel">
+          <div class="panel-head"><h2>{% trans "Recent activity" %}</h2><a href="{% url 'accounts:activity' %}">{% trans "View all" %} →</a></div>
+          <div class="activity-list">
+            {% for activity in activities %}
+              <div class="activity-item">
+                <span class="activity-dot">{% if activity.activity_type == 'achievement' %}★{% elif activity.activity_type == 'project' %}◆{% elif activity.activity_type == 'ai' %}◈{% else %}✦{% endif %}</span>
+                <div><strong>{{ activity.title }}</strong><span>{% if activity.description %}{{ activity.description }}{% else %}{% trans "NOVA activity" %}{% endif %}</span></div>
+                <time>{% blocktrans with time=activity.created_at|timesince %}{{ time }} ago{% endblocktrans %}</time>
+              </div>
+            {% empty %}
+              <p class="activity-empty">{% trans "Your activity will appear here once you start exploring." %}</p>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+
+      <div style="display:grid;gap:20px;align-content:start">
+        <div class="card panel">
+          <div class="panel-head"><h2>{% trans "Next milestones" %}</h2><a href="{% url 'achievements:leaderboard' %}">{% trans "All badges" %} →</a></div>
+          {% for item in next_badges %}
+            <div class="badge-progress-row">
+              <div><span>{{ item.achievement.display_name }}</span><span class="mono dim">{{ item.current }}/{{ item.target }}</span></div>
+              <div class="progress-track"><div class="progress-fill" style="width: {{ item.percent }}%"></div></div>
+            </div>
+          {% empty %}
+            <p class="muted" style="font-size:.85rem">{% if has_active_achievements %}{% trans "Every badge has been earned. Remarkable." %}{% else %}{% trans "No badges have been configured yet." %}{% endif %}</p>
+          {% endfor %}
+        </div>
+
+        <div class="card panel">
+          <div class="panel-head"><h2>{% trans "Badge collection" %}</h2><span class="pill pill--violet">{{ badge_count }}</span></div>
+          {% if badges %}
+            <div class="badge-mini-grid">
+              {% for award in badges %}
+                <div class="badge-mini tier-{{ award.achievement.tier }}"><span class="badge-glyph" aria-hidden="true">✦</span><span>{{ award.achievement.display_name }}</span></div>
+              {% endfor %}
+            </div>
+          {% else %}
+            <p class="muted" style="font-size:.85rem">{% trans "No badges yet. Publishing your first project is a great place to start." %}</p>
+          {% endif %}
+        </div>
+
+        <div class="card panel">
+          <div class="panel-head"><h2>{% trans "Your projects" %}</h2><a href="{% url 'projects:list' %}">{% trans "Catalog" %} →</a></div>
+          {% for project in projects %}
+            <a class="profile-project-row" href="{{ project.get_absolute_url }}"><strong>{{ project.title }}</strong><small>{% blocktrans with count=project.views %}{{ count }} views{% endblocktrans %}</small></a>
+          {% empty %}
+            <p class="muted" style="font-size:.85rem">{% trans "Nothing published yet." %}</p>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+
+    <div class="quick-grid">
+      <a class="card quick-card" href="{% url 'ai_assistant:studio' %}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 12a8 8 0 0 1-8 8H8l-5 3 1.5-5A8 8 0 1 1 21 12Z"/></svg><div><strong>{% trans "Open AI Studio" %}</strong><span>{% trans "Continue a conversation" %}</span></div></a>
+      <a class="card quick-card" href="{% url 'projects:create' %}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v14M5 12h14"/></svg><div><strong>{% trans "New project" %}</strong><span>{% trans "Share something you built" %}</span></div></a>
+      <a class="card quick-card" href="{% url 'core:world' %}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/></svg><div><strong>{% trans "Enter 3D World" %}</strong><span>{% trans "Take a break in another space" %}</span></div></a>
+    </div>
+  </div>
+</section>
+{% endblock %}

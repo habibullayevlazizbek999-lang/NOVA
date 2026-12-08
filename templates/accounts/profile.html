@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% load static i18n %}
+{% block title %}{% blocktrans with name=profile.display_name %}{{ name }} — NOVA{% endblocktrans %}{% endblock %}
+{% block head %}<link rel="stylesheet" href="{% static 'css/achievement-cards.css' %}?v=20261118a">{% endblock %}
+
+{% block content %}
+<section class="profile-hero">
+  <div class="container container--wide">
+    <div class="profile-hero-inner">
+      <div class="profile-avatar">
+        {% if profile.avatar %}<img src="{{ profile.avatar.url }}" alt="{{ profile.display_name }}">{% else %}{{ profile.initials }}{% endif %}
+      </div>
+      <div class="profile-hero-main">
+        <span class="eyebrow">{% trans "Explorer profile" %}</span>
+        <h1>{{ profile.display_name }}</h1>
+        <div class="headline">{{ profile.headline }}</div>
+        <p class="bio">{% if profile.bio %}{{ profile.bio }}{% else %}{% trans "This explorer is still writing their story." %}{% endif %}</p>
+        <div class="profile-hero-meta">
+          <span>@{{ profile_user.username }}</span>
+          {% if profile.location %}<span>◈ {{ profile.location }}</span>{% endif %}
+          {% if profile.website %}<a href="{{ profile.website }}" target="_blank" rel="noopener noreferrer" style="color:#9db6ff">↗ {% trans "Website" %}</a>{% endif %}
+          <span>{% blocktrans with date=profile_user.date_joined|date:"M Y" %}Member since {{ date }}{% endblocktrans %}</span>
+        </div>
+      </div>
+      {% if request.user == profile_user %}
+        <a href="{% url 'accounts:profile_edit' %}" class="btn btn--ghost">{% trans "Edit profile" %}</a>
+      {% endif %}
+    </div>
+
+    <div class="profile-stat-grid">
+      <div class="card profile-stat"><strong>{{ profile.xp }}</strong><span>{% trans "Total XP" %}</span></div>
+      <div class="card profile-stat"><strong>{{ profile.level }}</strong><span>{% trans "Level" %}</span></div>
+      <div class="card profile-stat"><strong>{{ projects|length }}</strong><span>{% trans "Projects" %}</span></div>
+      <div class="card profile-stat"><strong>{{ achievements|length }}</strong><span>{% trans "Badges" %}</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container container--wide dash-grid">
+    <div class="card panel">
+      <div class="panel-head"><h2>{% trans "Published projects" %}</h2></div>
+      {% for project in projects %}
+        <a class="profile-project-row" href="{{ project.get_absolute_url }}"><strong>{{ project.title }}</strong><small>{{ project.category.name }} · {% blocktrans with count=project.views %}{{ count }} views{% endblocktrans %}</small></a>
+      {% empty %}
+        <p class="muted" style="font-size:.85rem">{% trans "No published projects yet." %}</p>
+      {% endfor %}
+    </div>
+    <div class="card panel">
+      <div class="panel-head"><h2>{% trans "Achievements" %}</h2><a href="{% url 'achievements:leaderboard' %}">{% trans "Leaderboard" %} →</a></div>
+      {% for award in achievements %}
+        <div class="profile-project-row"><strong><span class="badge-glyph" aria-hidden="true">✦</span> {{ award.achievement.display_name }}</strong><small>{{ award.awarded_at|date:"M d" }}</small></div>
+      {% empty %}
+        <p class="muted" style="font-size:.85rem">{% trans "No badges earned yet." %}</p>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,5336 @@
+{
+  "%(count)s day": {
+    "plural": [
+      "%(count)s kun",
+      "%(count)s kun"
+    ],
+    "translation": "%(count)s kun"
+  },
+  "%(count)s earned": {
+    "plural": [
+      "%(count)s qo‘lga kiritildi",
+      "%(count)s qo‘lga kiritildi"
+    ],
+    "translation": "%(count)s qo‘lga kiritildi"
+  },
+  "%(count)s event": {
+    "plural": [
+      "%(count)s voqea",
+      "%(count)s voqea"
+    ],
+    "translation": "%(count)s voqea"
+  },
+  "%(count)s message": {
+    "plural": [
+      "%(count)s xabar",
+      "%(count)s xabar"
+    ],
+    "translation": "%(count)s xabar"
+  },
+  "%(count)s result found": {
+    "plural": [
+      "%(count)s natija topildi",
+      "%(count)s natija topildi"
+    ],
+    "translation": "%(count)s natija topildi"
+  },
+  "%(count)s saved session": {
+    "plural": [
+      "%(count)s saqlangan sessiya",
+      "%(count)s saqlangan sessiya"
+    ],
+    "translation": "%(count)s saqlangan sessiya"
+  },
+  "%(count)s thread": {
+    "plural": [
+      "%(count)s mavzu",
+      "%(count)s mavzu"
+    ],
+    "translation": "%(count)s mavzu"
+  },
+  "%(count)s views": {
+    "translation": "%(count)s marta ko‘rilgan"
+  },
+  "%(label)s: %(count)s activities": {
+    "translation": "%(label)s: %(count)s faoliyat"
+  },
+  "%(name)s (%(tier)s)": {
+    "translation": "%(name)s (%(tier)s)"
+  },
+  "%(name)s — NOVA": {
+    "translation": "%(name)s — NOVA"
+  },
+  "%(role)s: %(content)s": {
+    "translation": "%(role)s: %(content)s"
+  },
+  "%(time)s ago": {
+    "translation": "%(time)s oldin"
+  },
+  "%(title)s cover": {
+    "translation": "%(title)s muqovasi"
+  },
+  "%(title)s — %(username)s": {
+    "translation": "%(title)s — %(username)s"
+  },
+  "%(user)s completed %(tour)s": {
+    "translation": "%(user)s %(tour)s sayohatini yakunladi"
+  },
+  "%(user)s saved %(title)s": {
+    "translation": "%(user)s %(title)s ni saqladi"
+  },
+  "%(user)s studied %(entry)s": {
+    "translation": "%(user)s %(entry)s ni o‘rgandi"
+  },
+  "%(user)s: %(challenge)s on %(date)s": {
+    "translation": "%(user)s: %(date)s kuni %(challenge)s"
+  },
+  "%(user)s: %(reason)s": {
+    "translation": "%(user)s: %(reason)s"
+  },
+  "%(username)s commented on %(title)s": "%(username)s %(title)s ga izoh qoldirdi",
+  "%(username)s earned %(name)s": {
+    "translation": "%(username)s %(name)s ni qo‘lga kiritdi"
+  },
+  "%(username)s likes %(title)s": {
+    "translation": "%(username)s %(title)s ni yoqtiradi"
+  },
+  "%(username)s scored %(score)s on %(difficulty)s": {
+    "translation": "%(username)s %(difficulty)s bo‘yicha %(score)s ball to‘pladi"
+  },
+  "%(username)s: %(title)s": {
+    "translation": "%(username)s: %(title)s"
+  },
+  "%(xp)s XP until level %(level)s · Rank #%(rank)s": {
+    "translation": "%(level)s darajagacha %(xp)s XP · O‘rin #%(rank)s"
+  },
+  "+%(count)s XP": {
+    "translation": "+%(count)s XP"
+  },
+  "1,392,700 km": {
+    "translation": "1,392,700 km"
+  },
+  "1.989 × 10³⁰ kg": {
+    "translation": "1.989 × 10³⁰ kg"
+  },
+  "274 m/s²": {
+    "translation": "274 m/s²"
+  },
+  "3D Explorer": {
+    "translation": "3D tadqiqotchi"
+  },
+  "3D Planet Explorer": {
+    "translation": "3D sayyora tadqiqotchisi"
+  },
+  "3D World": {
+    "translation": "3D dunyosi"
+  },
+  "3D controls": {
+    "translation": "3D boshqaruvlari"
+  },
+  "3D is unavailable here": {
+    "translation": "3D bu yerda mavjud emas"
+  },
+  "3D rendering is unavailable on this device.": {
+    "translation": "Ushbu qurilmada 3D renderlash mavjud emas."
+  },
+  "3D rendering is unavailable; showing the accessible 2D distance map.": {
+    "translation": "3D render mavjud emas; foydalanish mumkin bo‘lgan 2D masofa xaritasi ko‘rsatiladi."
+  },
+  "<strong>AI is not configured on this server.</strong> Add <code>AI_API_KEY</code> to your <code>.env</code> file and restart Django to enable responses. NOVA will never pretend an API call happened. See <code>.env.example</code> for details.": {
+    "translation": "<strong>AI ushbu serverda sozlanmagan.</strong> Javob berishni yoqish uchun <code>.env</code> faylingizga <code>AI_API_KEY</code> qoʻshing va Django serverini qayta ishga tushiring. NOVA hech qachon API chaqiruvi yuz bergandek koʻrsatmaydi. Tafsilotlar uchun <code>.env.example</code> fayliga qarang."
+  },
+  "<strong>External AI calls are disabled in this build.</strong> Demo mode uses scripted local replies and is labelled everywhere. Nothing in demo mode is saved as an AI response. A real provider can be connected later without changing your conversations.": "<strong>Tashqi AI chaqiruvlari ushbu versiyada o‘chirilgan.</strong> Demo rejimi mahalliy ravishda tayyorlangan javoblardan foydalanadi va ular hamma joyda shunday deb belgilanadi. Demo rejimidagi hech narsa AI javobi sifatida saqlanmaydi. Haqiqiy provayder keyinroq suhbatlaringizni o‘zgartirmasdan ulanishi mumkin.",
+  "A G-type main-sequence star whose fusion powers the Solar System and defines our unit of planetary distance.": {
+    "translation": "Quyosh tizimini quvvatlantiradigan va sayyora masofasi birligini belgilaydigan G tipidagi asosiy ketma-ketlik yulduzi."
+  },
+  "A bright star-forming region about 1,300 light-years away, visible as a fuzzy patch in Orion's sword.": {
+    "translation": "Orion qilichida xira dog‘ sifatida ko‘rinadigan, taxminan 1 300 yorug‘lik yili uzoqlikdagi yorqin yulduz hosil bo‘lish mintaqasi."
+  },
+  "A brilliant binary star system only 8.6 light-years from Earth.": {
+    "translation": "Yerdan atigi 8,6 yorug‘lik yili uzoqlikdagi yorqin qo‘sh yulduz tizimi."
+  },
+  "A calm, personal command centre with activity history, progress indicators and shortcuts to what matters next.": {
+    "translation": "Faoliyat tarixi, taraqqiyot ko‘rsatkichlari va keyingi muhim qadamlarga tezkor yo‘llar bilan jihozlangan tinch, shaxsiy boshqaruv markazi."
+  },
+  "A comet's tail always points roughly away from the Sun, not behind its path of travel.": {
+    "translation": "Kometa dumi doim taxminan Quyoshdan uzoqqa yo‘naladi, harakat yo‘nalishining orqasiga emas."
+  },
+  "A curated catalog of ambitious work. Search, filter, publish and collect recognition from the community.": {
+    "translation": "Ustuvor ishlar tanlangan katalogi. Qidirish, saralash, nashr etish va hamjamiyatdan e’tirof olish."
+  },
+  "A day on Mercury (sunrise to sunrise) lasts about 176 Earth days — twice its year.": {
+    "translation": "Merkuriyda bir kun (tongdan tonggacha) taxminan 176 Yer kuniga teng — bu uning yilining ikki barobaridir."
+  },
+  "A documented REST API with session and token-friendly authentication, ready to power your own experiments.": {
+    "translation": "Sessiya va token asosidagi autentifikatsiyani qo‘llab-quvvatlaydigan, hujjatlashtirilgan REST API — o‘z tajribalaringiz uchun tayyor."
+  },
+  "A dodecahedral transmitter broadcasting quietly to everything else in the field.": {
+    "translation": "Maydondagi barcha obyektlarga jimjit signal tarqatuvchi dodekaedr shaklidagi uzatuvchi."
+  },
+  "A dwarf planet in the asteroid belt with a dusty icy surface and evidence of brines below it.": {
+    "translation": "Asteroid kamarida joylashgan, changli muzli yuzasi va ostida sho‘r suv izlari bo‘lgan mitti sayyora."
+  },
+  "A famous short-period comet that returns to the inner Solar System about every 76 years.": {
+    "translation": "Har 76 yilda bir marta Quyosh tizimining ichki qismiga qaytadigan mashhur qisqa davrli kometa."
+  },
+  "A fast-rotating A-type star in Lyra that once served as the pole star.": {
+    "translation": "Lira yulduz turkumidagi tez aylanadigan A tipidagi yulduz, bir vaqtlar qutb yulduzi bo‘lgan."
+  },
+  "A gas giant renowned for its bright ring system of ice and rock particles.": {
+    "translation": "Muz va tosh zarralaridan tashkil topgan yorqin halqalar tizimi bilan mashhur gaz giganti."
+  },
+  "A giant elliptical and spiral galaxy 31 million light-years away with a prominent dust lane.": {
+    "translation": "31 million yorug‘lik yili uzoqlikdagi, yorqin chang bo‘lagi bo‘lgan yirik elliptik va spiral galaktika."
+  },
+  "A glimpse of what happens when intelligent tools meet people with something to say.": {
+    "translation": "Aqlli vositalar aytarli gapga ega odamlar bilan uchrashganda nima sodir bo‘lishining bir ko‘rinishi."
+  },
+  "A large spiral galaxy on a collision course with the Milky Way in roughly four billion years.": {
+    "translation": "Taxminan 4 milliard yildan keyin Somon yo‘li bilan to‘qnashuv yo‘lida bo‘lgan yirik spiral galaktika."
+  },
+  "A liquid iron–nickel layer about 2,200 km thick. Its moving metal generates Earth's magnetic field.": {
+    "translation": "Temir-nikeldan tashkil topgan suyuq qavat, qalinligi taxminan 2,200 km. Uning harakatlanuvchi metali Yer magnit maydonini hosil qiladi."
+  },
+  "A living lattice at the centre of the world. Its geometry reorganises as you move around it.": {
+    "translation": "Dunyoning markazidagi jonli to‘r. Uning geometriyasi Siz atrofida harakat qilganda qayta shakllanadi."
+  },
+  "A logarithmic distance map of our neighbourhood and the wider universe.": {
+    "translation": "Bizning kosmik mahallamiz va kengroq olam uchun logarifmik masofa xaritasi."
+  },
+  "A moon": {
+    "translation": "Oy"
+  },
+  "A nearby stellar nursery where new stars and protoplanetary discs are forming.": {
+    "translation": "Yangi yulduzlar va protoplanetal disklari hosil bo‘layotgan yaqin yulduz boloxonasi."
+  },
+  "A planet": {
+    "translation": "Sayyora"
+  },
+  "A rapidly spinning neutron star at its centre powers the nebula's bright emission.": {
+    "translation": "Markazidagi tez aylanadigan neytron yulduz tumanlikning yorqin nurlanishini ta’minlaydi."
+  },
+  "A real-time 3D environment with atmospheric lighting, particle fields and objects that respond to your cursor.": {
+    "translation": "Atmosferali yoritish, zarralar maydonlari va kursoriga javob beruvchi obyektlar bilan real vaqtda ishlaydigan 3D muhit."
+  },
+  "A record of the meaningful actions you've taken on NOVA.": {
+    "translation": "NOVA da amalga oshirgan mazmunli harakatlaringizning qaydi."
+  },
+  "A red supergiant in Orion whose changing brightness reveals unstable outer layers.": {
+    "translation": "Oriondagi qizil o‘ta gigant yulduz; uning o‘zgaruvchan yorqinligi beqaror tashqi qatlamlarni ko‘rsatadi."
+  },
+  "A rocky world wrapped in dense clouds, where extreme greenhouse warming makes it the hottest planet.": {
+    "translation": "Zich bulutlar o‘ragan toshli dunyo; kuchli issiqxona effekti uni eng issiq sayyoraga aylantiradi."
+  },
+  "A single environment for thinking, building and exploring with real AI, interactive worlds and ambitious builders.": {
+    "translation": "Haqiqiy AI, interaktiv dunyolar va maqsadli yaratuvchilar bilan fikrlash, yaratish va kashf qilish uchun yagona muhit."
+  },
+  "A single environment for thinking, building and exploring. Converse with real AI, step inside interactive worlds, and ship work that feels like the future.": {
+    "translation": "Fikrlash, yaratish va kashf qilish uchun yagona muhit. Haqiqiy AI bilan suhbatlashing, interaktiv dunyolarga kiring va kelajakdek tuyuladigan ishlarni namoyish eting."
+  },
+  "A solid iron–nickel sphere about 1,220 km in radius. Extreme pressure keeps it solid despite temperatures near 5,400°C.": {
+    "translation": "Radiyasi taxminan 1,220 km bo‘lgan qattiq temir-nikel shar. Yuqori bosim uni 5,400°C haroratda ham qattiq saqlaydi."
+  },
+  "A star": {
+    "translation": "Yulduz"
+  },
+  "A star's mass determines its lifespan: massive stars burn quickly, while small red dwarfs can last trillions of years.": {
+    "translation": "Yulduz massasi uning umrini belgilaydi: og‘ir yulduzlar tez yonadi, kichik qizil karliklar esa trillionlab yillar yashashi mumkin."
+  },
+  "A system hiccup.": {
+    "translation": "Tizimda vaqtinchalik uzilish yuz berdi."
+  },
+  "A thick silicate layer about 2,900 km deep. Slow convection moves tectonic plates over millions of years.": {
+    "translation": "Qalinligi taxminan 2,900 km bo‘lgan silikat qavat. Sekin konvektiv harakat tektonik plitalarni millionlab yillar davomida siljitadi."
+  },
+  "A thin envelope of gases held by gravity. It regulates temperature, carries weather and, on some worlds, shields the surface from radiation.": {
+    "translation": "Tortishish kuchi bilan ushlab turilgan yupqa gaz qobig‘i. U haroratni boshqaradi, ob-havoni tashiydi va ba’zi sayyoralarda sirtni radiatsiyadan himoya qiladi."
+  },
+  "A torus knot with no beginning or end — a study in continuous systems and recursive thinking.": {
+    "translation": "Boshi va oxiri bo‘lmagan torus tuguni — uzluksiz tizimlar va rekursiv fikrlash ustida tadqiqot."
+  },
+  "A user with that username already exists.": {
+    "translation": "Bunday foydalanuvchi nomi allaqachon mavjud."
+  },
+  "AI Studio": {
+    "translation": "AI Studio"
+  },
+  "AI Studio exchange": {
+    "translation": "AI Studio almashinuvi"
+  },
+  "AI conversations": {
+    "translation": "AI suhbatlari"
+  },
+  "AI is not configured on this server.": {
+    "translation": "Bu serverda AI sozlanmagan."
+  },
+  "AI is not configured on this server. The assistant is unavailable until an API key is added.": {
+    "translation": "Bu serverda AI sozlanmagan. API kaliti qo‘shilmaguncha yordamchi mavjud emas."
+  },
+  "AI is not configured. Add AI_API_KEY to your .env file and restart the server.": {
+    "translation": "AI sozlanmagan. .env faylingizga AI_API_KEY qo‘shing va serverni qayta ishga tushiring."
+  },
+  "AI messages": {
+    "translation": "AI xabarlari"
+  },
+  "ARROWS": {
+    "translation": "STRELKALAR"
+  },
+  "AU": {
+    "translation": "AB"
+  },
+  "AWAITING CONFIGURATION": {
+    "translation": "SOZLASHNI KUTMOQDA"
+  },
+  "About 1 million°C": {
+    "translation": "Taxminan 1 million°C"
+  },
+  "About 100 million years": {
+    "translation": "Taxminan 100 million yil"
+  },
+  "About 100,000°C": {
+    "translation": "Taxminan 100,000°C"
+  },
+  "About 13.8 billion years": {
+    "translation": "Taxminan 13.8 milliard yil"
+  },
+  "About 15 million°C": {
+    "translation": "Taxminan 15 million°C"
+  },
+  "About 4.6 billion years": {
+    "translation": "Taxminan 4.6 milliard yil"
+  },
+  "About 5,500°C": {
+    "translation": "Taxminan 5,500°C"
+  },
+  "About 600 million years": {
+    "translation": "Taxminan 600 million yil"
+  },
+  "About this project": {
+    "translation": "Bu loyiha haqida"
+  },
+  "About you": {
+    "translation": "Siz haqingizda"
+  },
+  "Account": {
+    "translation": "Hisob"
+  },
+  "Account created — welcome aboard": {
+    "translation": "Hisob yaratildi — NOVAga xush kelibsiz"
+  },
+  "Account recovery": "Hisobni tiklash",
+  "Account security": "Hisob xavfsizligi",
+  "Account settings": {
+    "translation": "Hisob sozlamalari"
+  },
+  "Achievement": {
+    "translation": "Yutuq"
+  },
+  "Achievement types": {
+    "translation": "Yutuq turlari"
+  },
+  "Achievements": {
+    "translation": "Yutuqlar"
+  },
+  "Achievements & Badges": {
+    "translation": "Yutuqlar va nishonlar"
+  },
+  "Active": {
+    "translation": "Faol"
+  },
+  "Activity breakdown": "Faoliyat taqsimoti",
+  "Activity log": {
+    "translation": "Faoliyat jurnali"
+  },
+  "Activity pages": {
+    "translation": "Faoliyat sahifalari"
+  },
+  "Activity pulse": {
+    "translation": "Faoliyat ritmi"
+  },
+  "Add a note": {
+    "translation": "Izoh qo‘shish"
+  },
+  "Administration": {
+    "translation": "Boshqaruv"
+  },
+  "Administrator": {
+    "translation": "Administrator"
+  },
+  "Advanced": {
+    "translation": "Kengaytirilgan"
+  },
+  "Age": {
+    "translation": "Yoshi"
+  },
+  "All badges": {
+    "translation": "Barcha yutuqlar"
+  },
+  "All categories": {
+    "translation": "Barcha toifalar"
+  },
+  "All items": {
+    "translation": "Barcha elementlar"
+  },
+  "All objects": {
+    "translation": "Barcha obyektlar"
+  },
+  "All projects": {
+    "translation": "Barcha loyihalar"
+  },
+  "All targets": {
+    "translation": "Barcha obyektlar"
+  },
+  "All time": "Barcha vaqt",
+  "Already completed today": {
+    "translation": "Bugun allaqachon bajarilgan"
+  },
+  "Already have an account?": {
+    "translation": "Hisobingiz allaqachon bormi?"
+  },
+  "An Earth-sized exoplanet orbiting a red dwarf about 580 light-years from Earth.": {
+    "translation": "Yerdan taxminan 580 yorug‘lik yili uzoqlikdagi qizil karlik atrofida aylanadigan Yer kattaligidagi ekzosayyora."
+  },
+  "An Earth-sized rocky planet receiving starlight similar in intensity to Mars.": {
+    "translation": "Marsnikiga o‘xshash yorug‘lik oladigan, Yer kattaligidagi toshli sayyora."
+  },
+  "An account with this email already exists.": {
+    "translation": "Bu elektron pochta manzili bilan hisob allaqachon mavjud."
+  },
+  "An asteroid": {
+    "translation": "Asteroid"
+  },
+  "An environment where intelligence becomes tangible. Designed for builders, researchers and the quietly curious.": {
+    "translation": "Aql moddiy ko‘rinishga ega bo‘ladigan muhit. Yaratuvchilar, tadqiqotchilar va tinch qiziquvchilar uchun yaratilgan."
+  },
+  "An ice giant that rotates on its side, giving it extreme seasons and a pale cyan atmosphere.": {
+    "translation": "Yon tomonga aylanadigan muz giganti; bu unga keskin fasllar va och ko‘kimtir atmosfera beradi."
+  },
+  "An infrared space observatory studying the first galaxies, star birth and exoplanet atmospheres.": {
+    "translation": "Dastlabki galaktikalar, yulduz tug‘ilishi va ekzosayyora atmosferalarini o‘rganadigan infraqizil kosmik rasadxona."
+  },
+  "An octahedral lens that splits light into the platform's three signature frequencies.": {
+    "translation": "Yorug‘likni platformaning uchta o‘ziga xos chastotasiga ajratuvchi oktaedr shaklidagi linza."
+  },
+  "An ultra-cool dwarf star about 40 light-years away with seven Earth-sized planets.": {
+    "translation": "Yerdan taxminan 40 yorug‘lik yili uzoqlikdagi, yetti ta Yer kattaligidagi sayyorasi bo‘lgan o‘ta sovuq karlik yulduz."
+  },
+  "Analytics": {
+    "translation": "Tahlil"
+  },
+  "Andromeda Galaxy": {
+    "translation": "Andromeda galaktikasi"
+  },
+  "Andromeda is visible to the unaided eye from a dark sky and contains roughly one trillion stars.": {
+    "translation": "Andromeda qorong‘u osmonda yalang‘och ko‘z bilan ko‘rinadi va taxminan bir trillion yulduzni o‘z ichiga oladi."
+  },
+  "Answer option": {
+    "translation": "Javob varianti"
+  },
+  "Apollo 11": {
+    "translation": "Apollo 11"
+  },
+  "Apollo 11 landed Neil Armstrong and Buzz Aldrin on the Moon in July 1969.": {
+    "translation": "Apollo 11 1969-yil iyul oyida Nil Armstrong va Baz Aldrinni Oyga qondirgan."
+  },
+  "Apollo 11 was the culmination of the race to land people on the Moon before the end of the 1960s.": {
+    "translation": "Apollo 11 1960-yillar oxiriga qadar odamlarni Oyga qondirish poygasining cho‘qqisi bo‘ldi."
+  },
+  "Apply": {
+    "translation": "Qo‘llash"
+  },
+  "Appreciate": {
+    "translation": "Yoqtirish"
+  },
+  "Appreciation": {
+    "translation": "Yoqtirishlar"
+  },
+  "Architect": {
+    "translation": "Me’mor"
+  },
+  "Archivist": {
+    "translation": "Arxivarius"
+  },
+  "Ask a question, explore an idea or bring a problem. Your conversation is saved to your account.": {
+    "translation": "Savol bering, fikrni oʻrganing yoki muammoni taqdim eting. Suhbatingiz hisobingizga saqlanadi."
+  },
+  "Assistant": {
+    "translation": "Yordamchi"
+  },
+  "Asteroids": {
+    "translation": "Asteroidlar"
+  },
+  "Atmosphere": {
+    "translation": "Atmosfera"
+  },
+  "Attempt": {
+    "translation": "Urinish"
+  },
+  "Auto": {
+    "translation": "Avto"
+  },
+  "Auto-advance in": {
+    "translation": "Avtomatik o‘tish: "
+  },
+  "Auto-rotate": {
+    "translation": "Avtomatik aylantirish"
+  },
+  "Available": {
+    "translation": "Mavjud"
+  },
+  "Avatar": {
+    "translation": "Avatar"
+  },
+  "Avatar images must be 3 MB or smaller.": "Avatar rasmlari 3 MB yoki undan kichik bo‘lishi kerak.",
+  "Avatar images must be 4000 × 4000 pixels or smaller.": "Avatar rasmlari 4000 × 4000 piksel yoki undan kichik bo‘lishi kerak.",
+  "Axial tilt": {
+    "translation": "O‘q egilishi"
+  },
+  "BUILT ON": {
+    "translation": "ASOSIDA"
+  },
+  "Back to catalog": {
+    "translation": "Katalogga qaytish"
+  },
+  "Back to sign in": "Kirish sahifasiga qaytish",
+  "Badge collection": {
+    "translation": "Yutuqlar to‘plami"
+  },
+  "Badge unlocked: %(name)s": {
+    "translation": "Yutuq ochildi: %(name)s"
+  },
+  "Badges": {
+    "translation": "Yutuqlar"
+  },
+  "Badges earned": {
+    "translation": "Qo‘lga kiritilgan yutuqlar"
+  },
+  "Badges to": {
+    "translation": "Yutuqlar:"
+  },
+  "Balanced": {
+    "translation": "Muvozanatli"
+  },
+  "Bars use a logarithmic scale so very different magnitudes remain readable.": {
+    "translation": "Ustunlar logarifmik shkala bo‘yicha ko‘rsatiladi, shunda juda farq qiluvchi qiymatlar ham o‘qiladi."
+  },
+  "Beacon Twelve": {
+    "translation": "Beacon Twelve"
+  },
+  "Begin a thought.": {
+    "translation": "Fikringizni boshlang."
+  },
+  "Beginner": {
+    "translation": "Boshlang‘ich"
+  },
+  "Best quiz score": {
+    "translation": "Eng yaxshi viktorina natijasi"
+  },
+  "Black Holes": {
+    "translation": "Qora tuynuklar"
+  },
+  "Black holes": {
+    "translation": "Qora tuynuklar"
+  },
+  "Black holes are not cosmic vacuum cleaners; from a distance their gravity behaves like any other mass.": {
+    "translation": "Qora tuynuklar kosmik changyutgich emas; uzoqdan ularning tortishishi boshqa har qanday massanikidek ishlaydi."
+  },
+  "Bloom: off": {
+    "translation": "Porlash: o‘chiq"
+  },
+  "Bloom: on": {
+    "translation": "Porlash: yoqilgan"
+  },
+  "Bloom: unavailable": {
+    "translation": "Yorug‘lik effekti: mavjud emas"
+  },
+  "Bodies studied": {
+    "translation": "O‘rganilgan jismlar"
+  },
+  "Bookmark": {
+    "translation": "Xatcho‘p qo‘yish"
+  },
+  "Bookmarks and notes saved to your account and searchable in every language view.": {
+    "translation": "Hisobingizga saqlangan xatcho‘plar va izohlar har bir til ko‘rinishida qidiriladi."
+  },
+  "Bronze": {
+    "translation": "Bronza"
+  },
+  "Browse projects": {
+    "translation": "Loyihalarni ko‘rib chiqish"
+  },
+  "Build & be seen": {
+    "translation": "Yarating va taniling"
+  },
+  "Built by the": {
+    "translation": "Yaratgan:"
+  },
+  "Built with Django, Three.js & intention": {
+    "translation": "Django, Three.js va maqsad bilan yaratilgan"
+  },
+  "CELESTIAL BODY": {
+    "translation": "OSMON JISMI"
+  },
+  "CLICK": {
+    "translation": "BOSISH"
+  },
+  "COMPARE METRIC": {
+    "translation": "SOLISHTIRISH KO‘RSATKICHI"
+  },
+  "CONTINUUM": {
+    "translation": "CONTINUUM"
+  },
+  "CORE ARTIFACT": {
+    "translation": "ASOSIY ARTIFAKT"
+  },
+  "CURRENT STOP": {
+    "translation": "JORIY BEKAT"
+  },
+  "Cached copy": {
+    "translation": "Saqlangan nusxa"
+  },
+  "Calculated from studied planets, missions, deep-space objects, tour completions and quiz mastery.": {
+    "translation": "O‘rganilgan sayyoralar, missiyalar, chuqur kosmik obyektlar, sayohat yakunlari va viktorina mahorati asosida hisoblanadi."
+  },
+  "Callisto": {
+    "translation": "Callisto"
+  },
+  "Cancel": {
+    "translation": "Bekor qilish"
+  },
+  "Carbon dioxide": {
+    "translation": "Karbon dioksid"
+  },
+  "Carbon dioxide atmosphere over basaltic crust, with sulphuric-acid clouds": {
+    "translation": "Bazalt qobiq ustidagi karbonat angidrid atmosferasi va sulfat kislota bulutlari"
+  },
+  "Cassini": {
+    "translation": "Cassini"
+  },
+  "Cassini observed plumes erupting from cracks near Enceladus's south pole.": {
+    "translation": "Cassini Enkelad janubiy qutbi yaqinidagi yoriqlardan otilayotgan suv bulutlarini kuzatgan."
+  },
+  "Cassini reached Saturn in 2004 and spent 13 years in orbit before a deliberate plunge into the planet in 2017.": {
+    "translation": "Kassini 2004-yilda Saturnga yetib bordi va 13 yil orbitada bo‘lgach, 2017-yilda sayyoraga atayin tushib ketdi."
+  },
+  "Catalog": {
+    "translation": "Katalog"
+  },
+  "Categories": {
+    "translation": "Kategoriyalar"
+  },
+  "Category": {
+    "translation": "Kategoriya"
+  },
+  "Ceres": {
+    "translation": "Ceres"
+  },
+  "Challenge completions": {
+    "translation": "Vazifa yakunlari"
+  },
+  "Challenge streak": {
+    "translation": "Vazifa seriyasi"
+  },
+  "Change difficulty": {
+    "translation": "Darajani o‘zgartirish"
+  },
+  "Change password": "Parolni o‘zgartirish",
+  "Changing distance from the Sun": {
+    "translation": "Quyoshdan masofaning o‘zgarishi"
+  },
+  "Charts are built only from your saved NOVA records.": {
+    "translation": "Grafiklar faqat saqlangan NOVA yozuvlaringiz asosida qurilgan."
+  },
+  "Check your email": "Elektron pochtangizni tekshiring",
+  "Check your inbox": "Kiruvchi xabarlaringizni tekshiring",
+  "Chemical burning": {
+    "translation": "Kimyoviy yonish"
+  },
+  "Choose a difficulty to begin.": {
+    "translation": "Boshlash uchun darajani tanlang."
+  },
+  "Choose a new password": "Yangi parol tanlang",
+  "Choose a strong password and confirm it below.": "Mustahkam parol tanlang va uni pastda tasdiqlang.",
+  "Choose two or three bodies and explore their measured properties side by side.": {
+    "translation": "Ikki yoki uchta obyekt tanlang va ularning o‘lchangan xususiyatlarini yonma-yon o‘rganing."
+  },
+  "Click a planet to reveal its scientific profile. Drag to orbit the camera.": {
+    "translation": "Ilmiy profilni ko‘rish uchun sayyorani bosing. Kamerani aylantirish uchun sudrang."
+  },
+  "Closest badge": {
+    "translation": "Eng yaqin nishon"
+  },
+  "Comets": {
+    "translation": "Kometalar"
+  },
+  "Comma-separated technologies": {
+    "translation": "Vergul bilan ajratilgan texnologiyalar"
+  },
+  "Comments must be 2000 characters or fewer.": "Izohlar 2000 ta belgi yoki undan kam bo‘lishi kerak.",
+  "Comments must be at least 2 characters.": "Izohlar kamida 2 belgidan iborat bo‘lishi kerak.",
+  "Community": {
+    "translation": "Hamjamiyat"
+  },
+  "Community rankings": {
+    "translation": "Hamjamiyat reytinglari"
+  },
+  "Compare worlds, follow real missions, inspect planetary layers, test your knowledge and take a guided tour.": {
+    "translation": "Dunyolarni solishtiring, haqiqiy missiyalarni kuzating, sayyora qatlamlarini o‘rganing, bilimingizni sinang va ekskursiyaga qatnashing."
+  },
+  "Comparison": {
+    "translation": "Solishtirish"
+  },
+  "Complete a Space Tour": {
+    "translation": "Kosmik sayohatni yakunlash"
+  },
+  "Complete challenge": {
+    "translation": "Vazifani bajarish"
+  },
+  "Complete three guided space tours.": {
+    "translation": "Uchta boshqariladigan kosmik sayohatni yakunlang."
+  },
+  "Completed": {
+    "translation": "Tugallangan"
+  },
+  "Completed a daily space challenge": {
+    "translation": "Kundalik kosmik vazifa bajarildi"
+  },
+  "Completed a guided space tour": {
+    "translation": "Boshqariladigan kosmik sayohat yakunlandi"
+  },
+  "Completed a tour": {
+    "translation": "Sayohat yakunlandi"
+  },
+  "Completed challenges": {
+    "translation": "Bajarilgan vazifalar"
+  },
+  "Completed tours": {
+    "translation": "Yakunlangan sayohatlar"
+  },
+  "Composition": {
+    "translation": "Tarkib"
+  },
+  "Confirmed that Jezero held a long-lived lake and recorded organic molecules in Martian rocks.": {
+    "translation": "Jezero kraterida uzoq vaqt mavjud bo‘lgan ko‘l borligini tasdiqladi va Mars jinslarida organik molekulalarni qayd etdi."
+  },
+  "Confirmed water ice in permanently shadowed polar craters and measured Mercury's shrinking crust.": {
+    "translation": "Doimiy soyada qolgan qutbiy kraterlarda suv muzini tasdiqladi va Merkuriy qobig‘ining qisqarishini o‘lchadi."
+  },
+  "Connected": {
+    "translation": "Ulangan"
+  },
+  "Continue": {
+    "translation": "Davom etdirish"
+  },
+  "Continue a conversation": {
+    "translation": "Suhbatni davom ettirish"
+  },
+  "Continuous observation from orbit and the surface": {
+    "translation": "Orbita va yuzadan uzluksiz kuzatish"
+  },
+  "Conversation not found.": {
+    "translation": "Suhbat topilmadi."
+  },
+  "Conversation title": "Suhbat nomi",
+  "Conversations": {
+    "translation": "Suhbatlar"
+  },
+  "Converse with a real AI provider in the NOVA AI Studio. Conversations are stored server-side.": {
+    "translation": "NOVA AI Studio da haqiqiy AI provayderi bilan suhbatlashing. Suhbatlar serverda saqlanadi."
+  },
+  "Core": {
+    "translation": "Yadro"
+  },
+  "Core temperature": {
+    "translation": "Yadro harorati"
+  },
+  "Correct answer": {
+    "translation": "To‘g‘ri javob"
+  },
+  "Correct!": {
+    "translation": "To‘g‘ri!"
+  },
+  "Cosmic Scholar": {
+    "translation": "Koinot olimi"
+  },
+  "Could not create conversation.": {
+    "translation": "Suhbat yaratib bo‘lmadi."
+  },
+  "Could not delete that conversation.": {
+    "translation": "Bu suhbatni o‘chirib bo‘lmadi."
+  },
+  "Could not reach the AI provider.": {
+    "translation": "AI provayderiga ulanib bo‘lmadi."
+  },
+  "Could not rename that conversation.": "Bu suhbat nomini o‘zgartirib bo‘lmadi.",
+  "Could not update appreciation. Please try again.": {
+    "translation": "Yoqtirishni yangilab bo‘lmadi. Iltimos, qayta urining."
+  },
+  "Cover image (optional)": {
+    "translation": "Muqova tasviri (ixtiyoriy)"
+  },
+  "Cover images must be 5 MB or smaller.": "Muqova rasmlari 5 MB yoki undan kichik bo‘lishi kerak.",
+  "Crab Nebula": {
+    "translation": "Qisqichbaqa tumanligi"
+  },
+  "Crafted for the curious.": {
+    "translation": "Qiziquvchilar uchun yaratilgan."
+  },
+  "Create account": {
+    "translation": "Hisob yaratish"
+  },
+  "Create an account": {
+    "translation": "Hisob yaratish"
+  },
+  "Create your account": {
+    "translation": "Hisobingizni yaratish"
+  },
+  "Create your account to save conversations, publish projects and track your progress.": {
+    "translation": "Suhbatlarni saqlash, loyihalarni nashr etish va taraqqiyotingizni kuzatish uchun hisobingizni yarating."
+  },
+  "Create your space": {
+    "translation": "O‘z makoningizni yaratish"
+  },
+  "Creator": {
+    "translation": "Yaratuvchi"
+  },
+  "Credits": {
+    "translation": "Mualliflar"
+  },
+  "Criteria value must be at least 1.": "Mezon qiymati kamida 1 bo‘lishi kerak.",
+  "Critique my approach": {
+    "translation": "Mening yondashuvimni tanqid qiling"
+  },
+  "Crust": {
+    "translation": "Qobiq"
+  },
+  "Curator": {
+    "translation": "Kolleksioner"
+  },
+  "Curiosity used a sky-crane landing in Gale Crater in 2012 to begin a long survey of Martian habitability.": {
+    "translation": "Kyuriositi 2012-yilda Geyl krateriga osmon krani bilan qo‘ndi va Mars yashashga yaroqliligini uzoq muddat o‘rganishni boshladi."
+  },
+  "Current password": "Joriy parol",
+  "DAILY STREAK": {
+    "translation": "KUNLIK SERIYA"
+  },
+  "DEMO · NOT AI": "DEMO · AI EMAS",
+  "DEMO · NOT SAVED": "DEMO · SAQLANMAYDI",
+  "DIFFICULTY": {
+    "translation": "DARAJА"
+  },
+  "DISTANCE FROM EARTH": {
+    "translation": "YERDAN MASOFA"
+  },
+  "DISTANCE RINGS": {
+    "translation": "MASOFA HALQALARI"
+  },
+  "DRAG": {
+    "translation": "SURISH"
+  },
+  "Daily Challenges": {
+    "translation": "Kundalik vazifalar"
+  },
+  "Daily Quiz": {
+    "translation": "Kundalik viktorina"
+  },
+  "Daily Space Challenges": {
+    "translation": "Kundalik kosmik vazifalar"
+  },
+  "Daily challenges completed": {
+    "translation": "Bajarilgan kundalik vazifalar"
+  },
+  "Daily streak": {
+    "translation": "Kundalik seriya"
+  },
+  "Dashboard": {
+    "translation": "Boshqaruv paneli"
+  },
+  "Dawn was the first spacecraft to orbit two different worlds beyond Earth: Vesta and Ceres.": {
+    "translation": "Dawn Yerdan tashqarida ikki xil olam — Vesta va Ceres — atrofida aylangan birinchi kosmik apparat bo‘ldi."
+  },
+  "Day streak": {
+    "translation": "Kunlar seriyasi"
+  },
+  "Deep Thinker": {
+    "translation": "Chuqur fikrlovchi"
+  },
+  "Deep space": {
+    "translation": "Chuqur fazo"
+  },
+  "Deep-space objects studied": {
+    "translation": "O‘rganilgan chuqur kosmik obyektlar"
+  },
+  "Delete %(title)s": {
+    "translation": "%(title)sni oʻchirish"
+  },
+  "Delete %(title)s permanently?": "%(title)s ni butunlay o‘chirishni xohlaysizmi?",
+  "Delete conversation": {
+    "translation": "Suhbatni oʻchirish"
+  },
+  "Delete project": "Loyihani o‘chirish",
+  "Delete this conversation permanently?": {
+    "translation": "Bu suhbatni butunlay o‘chirishni xohlaysizmi?"
+  },
+  "Delete this project permanently?": "Bu loyihani butunlay o‘chirishni xohlaysizmi?",
+  "Demo URL (optional)": {
+    "translation": "Demo URL (ixtiyoriy)"
+  },
+  "Demo mode": "Demo rejimi",
+  "Demo mode is on. Replies are scripted locally and are never saved as AI responses.": "Demo rejimi yoqilgan. Javoblar mahalliy ravishda tayyorlanadi va hech qachon AI javobi sifatida saqlanmaydi.",
+  "Demo reply — Check the goal, the evidence and the weakest assumption. Then change one thing and measure the result. This is a scripted example, not an AI-generated answer.": "Demo javob — Maqsadni, dalillarni va eng zaif farazni tekshiring. Keyin bir narsani o‘zgartirib, natijani o‘lchang. Bu tayyorlangan misol, AI tomonidan yaratilgan javob emas.",
+  "Demo reply — I would define the idea in one sentence, give a concrete example, then connect it to something you already know. This is a scripted example, not an AI-generated answer.": "Demo javob — Fikrni bir jumlada ifodalayman, aniq misol keltiraman, so‘ng uni siz allaqachon bilgan narsa bilan bog‘layman. Bu tayyorlangan misol, AI tomonidan yaratilgan javob emas.",
+  "Demo reply — NOVA would clarify the goal, outline two or three options and suggest a next step. This is a scripted example, not an AI-generated answer.": "Demo javob — NOVA maqsadni aniqlashtirar, ikki-uch variantni bayon qilar va keyingi qadamni taklif qilar edi. Bu tayyorlangan misol, AI tomonidan yaratilgan javob emas.",
+  "Demo reply — Start with the outcome, list three milestones, then choose the smallest first step you can finish today. This is a scripted example, not an AI-generated answer.": "Demo javob — Natijadan boshlang, uchta bosqichni yozing, so‘ng bugun bajara oladigan eng kichik birinchi qadamni tanlang. Bu tayyorlangan misol, AI tomonidan yaratilgan javob emas.",
+  "Demonstration activity": {
+    "translation": "Namoyish faoliyati"
+  },
+  "Describe the problem, approach and outcome.": {
+    "translation": "Muammo, yondashuv va natijani tavsiflang."
+  },
+  "Desktop": {
+    "translation": "Ish stoli"
+  },
+  "Determine whether Mars ever had environments capable of supporting microbial life.": {
+    "translation": "Marsda mikrob hayotini qo‘llab-quvvatlay oladigan muhitlar mavjud bo‘lganligini aniqlash."
+  },
+  "Developed by NASA, ESA and CSA, Webb unfolded its 6.5-metre mirror after launch and began science operations in 2022.": {
+    "translation": "NASA, ESA va CSA tomonidan yaratilgan Uebb uchirilgandan keyin 6,5 metrli ko‘zgusini ochdi va 2022-yilda ilmiy ishga tushdi."
+  },
+  "Developer API": {
+    "translation": "Dasturchilar API’si"
+  },
+  "Diameter": {
+    "translation": "Diametri"
+  },
+  "Did you know?": {
+    "translation": "Bilasizmi?"
+  },
+  "Difficulty": {
+    "translation": "Murakkablik"
+  },
+  "Discover a Planet": {
+    "translation": "Sayyora kashf qilish"
+  },
+  "Discovered by William Herschel in 1781": {
+    "translation": "1781-yilda Uilyam Gerschel tomonidan kashf etilgan"
+  },
+  "Discovered water plumes on Enceladus and revealed Titan's lakes of liquid methane.": {
+    "translation": "Enkeladda suv plyumalarini kashf etdi va Titanda suyuq metan ko‘llarini ko‘rsatdi."
+  },
+  "Discovery": {
+    "translation": "Kashf etilishi"
+  },
+  "Discussion": "Muhokama",
+  "Display scale: planet sizes, orbital distances and speeds are visualised independently for clarity. The scientific values above use real measurements.": {
+    "translation": "Ko‘rsatish masshtabi: sayyoralar hajmi, orbital masofalar va tezliklar tushunarli bo‘lishi uchun alohida masshtablarda ko‘rsatiladi. Yuqoridagi ilmiy qiymatlar haqiqiy o‘lchovlarga asoslangan."
+  },
+  "Distance from Sun": {
+    "translation": "Quyoshdan masofa"
+  },
+  "Draft": {
+    "translation": "Qoralama"
+  },
+  "Draft saved. Only you can see it until you publish.": {
+    "translation": "Qoralama saqlandi. Nashr etguningizcha uni faqat Siz ko‘rasiz."
+  },
+  "Draft updated.": {
+    "translation": "Qoralama yangilandi."
+  },
+  "Drafts are hidden from the public catalog.": {
+    "translation": "Qoralamalar ommaviy katalogda ko‘rsatilmaydi."
+  },
+  "Drag to rotate · scroll or pinch to zoom": {
+    "translation": "Aylantirish uchun torting · kattalashtirish uchun aylantiring yoki siqing"
+  },
+  "Each tag must be 32 characters or fewer.": "Har bir teg 32 belgi yoki undan kam bo‘lishi kerak.",
+  "Earn %(xp)s more XP to reach level %(level)s.": {
+    "translation": "Daraja %(level)s ga yetish uchun yana %(xp)s XP to‘plang."
+  },
+  "Earn three achievement badges.": {
+    "translation": "Uchta yutuq nishonini qo‘lga kiriting."
+  },
+  "Earn your first 100 XP on NOVA.": {
+    "translation": "NOVAda ilk 100 XP to‘plang."
+  },
+  "Earned": {
+    "translation": "Qo‘lga kiritilgan"
+  },
+  "Earned %(date)s": {
+    "translation": "%(date)s da qoʻlga kiritildi"
+  },
+  "Earned Progress": {
+    "translation": "Erishilgan taraqqiyot"
+  },
+  "Earned a new badge": {
+    "translation": "Yangi yutuqqa ega bo‘ldi"
+  },
+  "Earth": {
+    "translation": "Yer"
+  },
+  "Earth's 23.4° axial tilt changes how sunlight is distributed through the year.": {
+    "translation": "Yerning 23.4° o‘qi egilishi quyosh nurining yil davomida taqsimlanishini o‘zgartiradi."
+  },
+  "Earth's Moon": {
+    "translation": "Yer Oyi"
+  },
+  "Earth's axial tilt": {
+    "translation": "Yer o‘qining egilishi"
+  },
+  "Earth's interior has four distinct layers.": {
+    "translation": "Yer ichi to‘rtta alohida qavatdan iborat."
+  },
+  "Earth's only natural satellite, shaped by impacts and stabilising our planet's axial tilt.": {
+    "translation": "Yerning yagona tabiiy yo‘ldoshi, zarbalar natijasida shakllangan va sayyoraning eksa egilishini barqaror ushlab turadi."
+  },
+  "Earth's thin, solid outer shell, averaging only 15–20 km thick. It forms the continents and ocean floors.": {
+    "translation": "Yerning yupqa, qattiq tashqi qobig‘i, o‘rtacha qalinligi atigi 15–20 km. U materiklar va okean tubini hosil qiladi."
+  },
+  "Eco": {
+    "translation": "Tejamkor"
+  },
+  "Eco mode: off": {
+    "translation": "Eko rejim: o‘chiq"
+  },
+  "Eco mode: on": {
+    "translation": "Eko rejim: yoqilgan"
+  },
+  "Edit profile": {
+    "translation": "Profilni tahrirlash"
+  },
+  "Edit project": {
+    "translation": "Loyihani tahrirlash"
+  },
+  "Edmund Halley predicted its return in 1758; it was the first comet recognised as periodic.": {
+    "translation": "Edmund Xalli 1758-yilda uning qaytishini bashorat qilgan; bu davriy ekani aniqlangan birinchi kometa edi."
+  },
+  "Eight": {
+    "translation": "Sakkiz"
+  },
+  "Email": {
+    "translation": "Elektron pochta"
+  },
+  "Email address": {
+    "translation": "Elektron pochta manzili"
+  },
+  "Enceladus": {
+    "translation": "Enkelad"
+  },
+  "Encrypted": {
+    "translation": "Shifrlangan"
+  },
+  "Encyclopedia": {
+    "translation": "Entsiklopediya"
+  },
+  "Endless Loop": {
+    "translation": "Endless Loop"
+  },
+  "Energy generation": {
+    "translation": "Energiya hosil qilishi"
+  },
+  "Engine": {
+    "translation": "Dvigatel"
+  },
+  "Enter 3D World": {
+    "translation": "3D dunyosiga kirish"
+  },
+  "Enter AI Studio": {
+    "translation": "AI Studio ga kirish"
+  },
+  "Enter a title.": "Nom kiriting.",
+  "Enter the email address on your NOVA account. If it exists, we will send a secure reset link.": "NOVA hisobingizdagi elektron pochta manzilini kiriting. Agar u mavjud bo‘lsa, sizga xavfsiz tiklash havolasini yuboramiz.",
+  "Enter to send · Shift + Enter for a new line · Demo replies are scripted locally and are never saved as AI responses": "Yuborish uchun Enter · Yangi satr uchun Shift + Enter · Demo javoblari mahalliy ravishda tayyorlanadi va hech qachon AI javobi sifatida saqlanmaydi",
+  "Enter to send · Shift + Enter for a new line · Messages are sent to your configured provider": {
+    "translation": "Yuborish uchun Enter · Yangi satr uchun Shift + Enter · Xabarlar sozlangan provayderga yuboriladi"
+  },
+  "Enter world": {
+    "translation": "Dunyoga kirish"
+  },
+  "Enter your current password to change your email address.": "Elektron pochta manzilini o‘zgartirish uchun joriy parolingizni kiriting.",
+  "Entered the 3D World": {
+    "translation": "3D dunyosiga kirdi"
+  },
+  "Entered the Space Hub": {
+    "translation": "Kosmos markaziga kirdi"
+  },
+  "Environment": {
+    "translation": "Muhit"
+  },
+  "Every answer is data. Try another run.": {
+    "translation": "Har bir javob — ma’lumot. Yana bir urinish qiling."
+  },
+  "Every badge has been earned.": {
+    "translation": "Barcha nishonlar qo‘lga kiritildi."
+  },
+  "Every badge has been earned. Remarkable.": {
+    "translation": "Barcha nishonlar qoʻlga kiritildi. Ajoyib."
+  },
+  "Every meaningful action moves you forward. XP, levels, streaks and badges reflect real activity — not vanity metrics.": {
+    "translation": "Har bir mazmunli harakat Sizni oldinga siljitadi. XP, darajalar, seriyalar va yutuqlar haqiqiy faoliyatni aks ettiradi — ko‘zbo‘yamachilik emas."
+  },
+  "Everything here comes from saved NOVA records — no demo numbers.": {
+    "translation": "Bu yerdagi hamma ma’lumotlar NOVA yozuvlaridan olingan — namunaviy raqamlar yo‘q."
+  },
+  "Exchange 25 messages in AI Studio.": {
+    "translation": "AI Studioda 25 xabar almashing."
+  },
+  "Exit demo": "Demo rejimidan chiqish",
+  "Exoplanets": {
+    "translation": "Ekzosayyoralar"
+  },
+  "Explain a concept simply": {
+    "translation": "Tushunchani sodda tushuntirib bering"
+  },
+  "Exploration": {
+    "translation": "Tadqiqotlar"
+  },
+  "Exploration modules": {
+    "translation": "Tadqiqot modullari"
+  },
+  "Explore 3D World": {
+    "translation": "3D dunyosini o‘rganish"
+  },
+  "Explore API": {
+    "translation": "API’ni o‘rganish"
+  },
+  "Explore Jezero Crater for signs of ancient microbial life and cache samples for future return.": {
+    "translation": "Jezero kraterida qadimgi mikrob hayoti izlarini qidirish va kelajakda qaytarish uchun namunalar yig‘ish."
+  },
+  "Explore NOVA community rankings based on published work, streaks, badges and XP.": {
+    "translation": "Nashr etilgan ishlar, seriyalar, yutuqlar va XP asosida NOVA hamjamiyati reytinglarini o‘rganing."
+  },
+  "Explore a Mission": {
+    "translation": "Missiyani o‘rganish"
+  },
+  "Explore a scientific solar system of eight planets, orbital paths and detailed planetary profiles. Every object responds to your presence.": {
+    "translation": "Sakkiz sayyora, orbital yo‘llar va batafsil sayyora profillaridan iborat ilmiy Quyosh tizimini o‘rganing. Har bir obyekt sizning harakatingizga javob beradi."
+  },
+  "Explore a scientific universe of planets, orbital systems and interactive artifacts. Every object responds to your presence.": {
+    "translation": "Planetalar, orbital tizimlar va interaktiv artefaktlardan tashkil topgan ilmiy olamni o‘rganing. Har bir obyekt sizga javob beradi."
+  },
+  "Explore an interactive solar system with eight planets, orbital paths and scientific profiles in the NOVA 3D World.": {
+    "translation": "NOVA 3D Worldda sakkiz sayyora, orbital yo‘llar va ilmiy profillar bilan interaktiv Quyosh tizimini o‘rganing."
+  },
+  "Explore five different space missions.": {
+    "translation": "Besh xil kosmik missiyani o‘rganing."
+  },
+  "Explore projects built by the NOVA community. Search by name, technology or category.": {
+    "translation": "NOVA hamjamiyati yaratgan loyihalarni o‘rganing. Nom, texnologiya yoki kategoriya bo‘yicha qidiring."
+  },
+  "Explore the NOVA AI Studio workspace with saved conversations and clearly labelled demo interactions. External AI calls are disabled until integration is enabled later.": "NOVA AI Studio ish maydonini saqlangan suhbatlar va aniq belgilangan demo o‘zaro ta’sirlar bilan o‘rganing. Tashqi AI chaqiruvlari keyinroq integratsiya yoqilgunga qadar o‘chirilgan.",
+  "Explore the full catalog": {
+    "translation": "To‘liq katalogni o‘rganing"
+  },
+  "Explore the universe, layer by layer": {
+    "translation": "Koinotni qatlam-qatlam o‘rganing"
+  },
+  "Explore what the community is building. Search by name, technology or category — and publish your own.": {
+    "translation": "Hamjamiyat nima yaratayotganini o‘rganing. Nom, texnologiya yoki kategoriya bo‘yicha qidiring — va o‘z loyihangizni nashr eting."
+  },
+  "Explored mission": {
+    "translation": "O‘rganilgan missiya"
+  },
+  "Explored the 3D World": {
+    "translation": "3D dunyosini o‘rgandi"
+  },
+  "Explored the interactive NOVA environment": {
+    "translation": "Interaktiv NOVA muhitini o‘rgandi"
+  },
+  "Explorer": {
+    "translation": "Kashshof"
+  },
+  "Explorer at NOVA": {
+    "translation": "NOVA kashshofi"
+  },
+  "Explorer profile": {
+    "translation": "Kashshof profili"
+  },
+  "Explorers": {
+    "translation": "Kashshoflar"
+  },
+  "Extended mission": {
+    "translation": "Kengaytirilgan missiya"
+  },
+  "External AI calls are disabled in this build. Demo replies are scripted locally and are never saved as AI responses.": "Ushbu versiyada tashqi AI chaqiruvlari o‘chirilgan. Demo javoblari mahalliy ravishda tayyorlanadi va hech qachon AI javobi sifatida saqlanmaydi.",
+  "External AI provider calls are disabled in this build. Use Demo mode to explore the interface.": "Ushbu versiyada tashqi AI provayderiga chaqiruvlar o‘chirilgan. Interfeysni o‘rganish uchun Demo rejimidan foydalaning.",
+  "FILTER BY OBJECT": {
+    "translation": "OBYEKT BO‘YICHA FILTR"
+  },
+  "FRAGMENT": {
+    "translation": "FRAGMENT"
+  },
+  "Famous stars": {
+    "translation": "Mashhur yulduzlar"
+  },
+  "Favorite Missions": {
+    "translation": "Sevimli missiyalar"
+  },
+  "Favorite Planets": {
+    "translation": "Sevimli sayyoralar"
+  },
+  "Favorite mission": {
+    "translation": "Sevimli missiya"
+  },
+  "Favorite planet": {
+    "translation": "Sevimli sayyora"
+  },
+  "Feature this project on the home page": {
+    "translation": "Bu loyihani asosiy sahifada namoyish etish"
+  },
+  "Featured projects appear on the home page.": {
+    "translation": "Tanlangan loyihalar asosiy sahifada ko‘rsatiladi."
+  },
+  "Feed status": {
+    "translation": "Lenta holati"
+  },
+  "Finish a guided tour route and record the completion.": {
+    "translation": "Boshqariladigan sayohat marshrutini yakunlab, natijani saqlang."
+  },
+  "Finish the requirement first": {
+    "translation": "Avval talabni bajaring"
+  },
+  "First Contact": {
+    "translation": "Ilk aloqa"
+  },
+  "First Discovery": {
+    "translation": "Ilk kashfiyot"
+  },
+  "First Light": {
+    "translation": "Ilk yorug‘lik"
+  },
+  "First name": {
+    "translation": "Ism"
+  },
+  "Five dated tasks. Each one can be completed once per local day.": {
+    "translation": "Besh ta sanalangan vazifa; har biri mahalliy kuniga bir marta bajarilishi mumkin."
+  },
+  "Five random questions from each difficulty. Explanations turn every answer into a learning moment.": {
+    "translation": "Har bir darajadan tasodifiy besh savol. Tushuntirishlar har bir javobni o‘rganish imkoniyatiga aylantiradi."
+  },
+  "Focus in 3D World": {
+    "translation": "3D Worldda fokuslash"
+  },
+  "Focus planet": {
+    "translation": "Sayyoraga e’tibor qaratish"
+  },
+  "Focus selected object": {
+    "translation": "Tanlangan obyektga fokuslanish"
+  },
+  "Focus selected planet": {
+    "translation": "Tanlangan sayyoraga e’tibor qaratish"
+  },
+  "Forgot your password?": "Parolni unutdingizmi?",
+  "Found evidence of ancient lakes, organic molecules and seasonal methane variations in Gale Crater.": {
+    "translation": "Geyl kraterida qadimgi ko‘llar, organik molekulalar va mavsumiy metan o‘zgarishlari dalillarini topdi."
+  },
+  "Found switchbacks in the solar wind and showed that the corona is hotter than the visible surface.": {
+    "translation": "Quyosh shamolida burilishlarni topdi va korona ko‘rinadigan sirtidan issiqroq ekanligini ko‘rsatdi."
+  },
+  "Found that Jupiter's storms extend far below the cloud tops and that its core may be diluted.": {
+    "translation": "Yupiter bo‘ronlari bulutlar ostiga chuqur cho‘zilganligini va uning yadrosi aralashgan bo‘lishi mumkinligini aniqladi."
+  },
+  "From curiosity to": {
+    "translation": "Qiziquvchanlikdan"
+  },
+  "From the centre outward: core, radiative zone, convective zone, photosphere, chromosphere and corona. The corona extends far into space and is much hotter than the visible surface.": {
+    "translation": "Markazdan tashqariga: yadro, radiatsiya zonasi, konveksiya zonasi, fotosfera, xromosfera va korona. Korona fazoga ancha cho‘zilgan va ko‘rinadigan yuzadan issiqroq."
+  },
+  "Full description": {
+    "translation": "To‘liq tavsif"
+  },
+  "Full log": {
+    "translation": "To‘liq jurnal"
+  },
+  "Full rankings": {
+    "translation": "To‘liq reytinglar"
+  },
+  "GAS GIANT": {
+    "translation": "GAZ GIGANTI"
+  },
+  "GOAL": {
+    "translation": "MAQSAD"
+  },
+  "Galaxies": {
+    "translation": "Galaktikalar"
+  },
+  "Galaxy Explorer": {
+    "translation": "Galaktika tadqiqotchisi"
+  },
+  "Ganymede": {
+    "translation": "Ganimed"
+  },
+  "Ganymede is the only moon known to generate its own magnetic field.": {
+    "translation": "Ganimed o‘z magnit maydonini hosil qiladigan yagona yo‘ldosh ekani ma’lum."
+  },
+  "Ganymede, a moon of Jupiter, is larger than the planet Mercury.": {
+    "translation": "Yupiter oyosi Ganimed Merkuriy sayyorasidan kattaroq."
+  },
+  "Get started": {
+    "translation": "Boshlang"
+  },
+  "Go to dashboard": "Boshqaruv paneliga o‘tish",
+  "Gold": {
+    "translation": "Oltin"
+  },
+  "Gravity alone": {
+    "translation": "Faqat tortishish"
+  },
+  "Gravity: off": {
+    "translation": "Gravitatsiya: o‘chiq"
+  },
+  "Gravity: on": {
+    "translation": "Gravitatsiya: yoqilgan"
+  },
+  "Guided Space Tours": {
+    "translation": "Boshqariladigan kosmik sayohatlar"
+  },
+  "Guided Tours": {
+    "translation": "Ekskursiyalar"
+  },
+  "Guided tours completed": {
+    "translation": "Yakunlangan boshqariladigan sayohatlar"
+  },
+  "HISTORY": {
+    "translation": "TARIX"
+  },
+  "HOVER": {
+    "translation": "USTIGA OLISH"
+  },
+  "Halley's Comet": {
+    "translation": "Xalli kometasi"
+  },
+  "Has identified surprisingly early massive galaxies and detailed molecular signatures in exoplanet atmospheres.": {
+    "translation": "Kutilganidan ham erta yirik galaktikalarni va ekzosayyora atmosferalaridagi molekulyar izlarni aniqladi."
+  },
+  "Has returned the first close-up images of the Sun's poles and revealed fine structures in the solar corona.": {
+    "translation": "Quyosh qutblarining ilk yaqin suratlarini qaytardi va quyosh tojida nozik tuzilmalarni ochib berdi."
+  },
+  "Headline": {
+    "translation": "Sarlavha"
+  },
+  "Hello": "Assalomu alaykum",
+  "Help me plan a project": {
+    "translation": "Loyihani rejalashtirishimga yordam bering"
+  },
+  "Helped measure the expansion rate of the universe and documented star formation in unprecedented detail.": {
+    "translation": "Koinotning kengayish sur’atini o‘lchashga yordam berdi va yulduz hosil bo‘lishini misli ko‘rilmagan tafsilotlarda qayd etdi."
+  },
+  "Here's what's happening across your NOVA workspace today.": {
+    "translation": "Bugun NOVA ish maydoningizda nima sodir bo‘layotgani mana shu yerda."
+  },
+  "Hex accent colour for this category.": {
+    "translation": "Bu kategoriyaning hex aksent rangi."
+  },
+  "High": {
+    "translation": "Yuqori"
+  },
+  "Hover over an object to reveal its story. Click to focus your view on it.": {
+    "translation": "Obyektning hikoyasini ko‘rish uchun ustiga kursor olib boring. Ko‘rishni unga qaratish uchun bosing."
+  },
+  "How it works": {
+    "translation": "Qanday ishlaydi"
+  },
+  "How many major planets orbit the Sun?": {
+    "translation": "Quyosh atrofida nechta asosiy sayyora aylanadi?"
+  },
+  "Hubble": {
+    "translation": "Hubble"
+  },
+  "Hubble was deployed from Space Shuttle Discovery in 1990 and later serviced five times by astronauts.": {
+    "translation": "Xabbl 1990-yilda Discovery kosmik kemasidan joylashtirilgan va keyinchalik astronautlar tomonidan besh marta ta’mirlangan."
+  },
+  "Hydrogen": {
+    "translation": "Vodorod"
+  },
+  "Hydrogen and helium around a dense core; ammonia cloud bands": {
+    "translation": "Zich yadro atrofida vodorod va geliy; ammiak bulutlari kamarlari"
+  },
+  "Hydrogen and helium with ammonia clouds and water-ice rings": {
+    "translation": "Ammiak bulutlari va suv-muz halqalari bilan vodorod hamda geliy"
+  },
+  "Hydrogen fusion into helium": {
+    "translation": "Vodorodning geliyga sintezi"
+  },
+  "Hydrogen makes up most of the Sun's mass; helium is the second most abundant element.": {
+    "translation": "Quyosh massasining katta qismi vodoroddan; geliy ikkinchi eng ko‘p element hisoblanadi."
+  },
+  "Hydrogen nuclei fuse into helium in the core, releasing energy from the mass difference.": {
+    "translation": "Yadorda vodorod yadrolari geliyga birlashadi va massa farqi energiya sifatida ajraladi."
+  },
+  "Hydrogen, helium and methane around a water-ammonia icy interior": {
+    "translation": "Suv-ammiak muzli ichki qism atrofida vodorod, geliy va metan"
+  },
+  "Hydrogen, helium and methane with a hot, dense icy interior": {
+    "translation": "Issiq, zich muzli ichki qism bilan vodorod, geliy va metan"
+  },
+  "ICE GIANT": {
+    "translation": "MUZ GIGANTI"
+  },
+  "INITIALIZING": {
+    "translation": "ISHGA TUSHIRILMOQDA"
+  },
+  "INTERESTING FACT": {
+    "translation": "QIZIQARLI FAKT"
+  },
+  "INTERESTING FACTS": {
+    "translation": "QIZIQARLI FAKTLAR"
+  },
+  "Icy small bodies that develop glowing comas and tails when warmed by the Sun.": {
+    "translation": "Quyosh issiqligida yorqin koma va dum hosil qiladigan muzli kichik jismlar."
+  },
+  "If an account matches that address, a password reset link is on its way. The link expires in one hour.": "Agar shu manzilga mos hisob mavjud bo‘lsa, parolni tiklash havolasi yuborildi. Havola bir soatdan keyin amal qilmaydi.",
+  "If you did not request this, you can safely ignore this email.": "Agar buni siz so‘ramagan bo‘lsangiz, bu xabarni xavfsiz tarzda e’tiborsiz qoldirishingiz mumkin.",
+  "Importance": {
+    "translation": "Ahamiyati"
+  },
+  "In the core, hydrogen nuclei fuse into helium under extreme pressure and temperature. The mass difference is released as energy, which takes thousands of years to reach the photosphere and about 8 minutes 20 seconds to reach Earth as sunlight.": {
+    "translation": "Yadorda juda yuqori bosim va haroratda vodorod yadrolari geliyga birlashadi. Massalar farqi energiya sifatida ajraladi; bu energiya fotosferagacha minglab yillar, Yergacha esa yorug‘lik sifatida taxminan 8 daqiqa 20 soniyada yetadi."
+  },
+  "Inner core": {
+    "translation": "Ichki yadro"
+  },
+  "Inspect an object": {
+    "translation": "Obyektni tekshirish"
+  },
+  "Inspect today's mission and record it as explored.": {
+    "translation": "Bugungi missiyani ko‘rib chiqing va uni o‘rganilgan deb belgilang."
+  },
+  "Intelligence,": {
+    "translation": "Aql,"
+  },
+  "Intelligence, rendered.": {
+    "translation": "Aql, tasvirlangan."
+  },
+  "Interactive 3D planet model": {
+    "translation": "Interaktiv 3D sayyora modeli"
+  },
+  "Interactive 3D schematic — distances use a logarithmic scale; object sizes are symbolic.": {
+    "translation": "Interaktiv 3D sxema — masofalar logarifmik shkala bo‘yicha, jismlar hajmi ramziydir."
+  },
+  "Interactive deep-space distance map": {
+    "translation": "Interaktiv chuqur kosmos masofa xaritasi"
+  },
+  "Interactive measurement chart": {
+    "translation": "Interaktiv o‘lchov diagrammasi"
+  },
+  "Interactive science deck": {
+    "translation": "Interaktiv ilmiy panel"
+  },
+  "Interactive solar system with a selectable Sun and planets": {
+    "translation": "Tanlash mumkin bo‘lgan Quyosh va sayyoralar bilan interaktiv quyosh tizimi"
+  },
+  "Interactive solar system with selectable planets": {
+    "translation": "Tanlash mumkin bo‘lgan sayyoralar bilan interaktiv Quyosh tizimi"
+  },
+  "Interactive three-dimensional NOVA environment": {
+    "translation": "Interaktiv uch o‘lchamli NOVA muhiti"
+  },
+  "Interesting facts": {
+    "translation": "Qiziqarli faktlar"
+  },
+  "Intermediate": {
+    "translation": "O‘rta daraja"
+  },
+  "Invalid JSON body.": {
+    "translation": "JSON tanasi noto‘g‘ri."
+  },
+  "Invalid comment.": "Izoh noto‘g‘ri.",
+  "Invalid conversation.": {
+    "translation": "Suhbat noto‘g‘ri."
+  },
+  "Invalid leaderboard sort option.": "Yetakchilar jadvalini saralash noto‘g‘ri varianti.",
+  "Invalid response from the server.": {
+    "translation": "Serverdan noto‘g‘ri javob olindi."
+  },
+  "Io": {
+    "translation": "Io"
+  },
+  "Io, Europa, Ganymede, Callisto (Galilean moons)": {
+    "translation": "Io, Yevropa, Ganimed, Kallisto (Galiley yo‘ldoshlari)"
+  },
+  "Iron": {
+    "translation": "Temir"
+  },
+  "Iron oxide minerals give Mars its reddish colour.": {
+    "translation": "Temir oksidi minerallari Marsga qizg‘ish rang beradi."
+  },
+  "Iron-rich core beneath a silicate mantle and cratered crust": {
+    "translation": "Temirga boy yadro, silikat mantiya va kraterli qobiq"
+  },
+  "It was the first Earth-sized planet confirmed in the habitable zone of another star.": {
+    "translation": "Bu boshqa yulduzning yashash zonasida tasdiqlangan birinchi Yer kattaligidagi sayyora edi."
+  },
+  "Its 98° tilt means each pole gets about 42 years of continuous sunlight and darkness.": {
+    "translation": "Uning 98° egilishi tufayli har bir qutb taxminan 42 yil uzluksiz quyosh nuri va 42 yil qorong‘ulik oladi."
+  },
+  "Its white-dwarf companion was the first white dwarf ever discovered.": {
+    "translation": "Uning oq karlik hamkori tarixda kashf etilgan birinchi oq karlik bo‘lgan."
+  },
+  "James Webb Space Telescope": {
+    "translation": "Jeyms Uebb kosmik teleskopi"
+  },
+  "Join NOVA": {
+    "translation": "NOVA ga qo‘shiling"
+  },
+  "Join a platform built for people who would rather make the next thing than talk about it.": {
+    "translation": "Keyingi narsa haqida gapirishdan ko‘ra uni yaratishni ma’qul ko‘radiganlar uchun yaratilgan platformaga qo‘shiling."
+  },
+  "Join in seconds. Your profile, XP and activity history become the home base for everything you do.": {
+    "translation": "Bir necha soniyada qo‘shiling. Profilingiz, XP va faoliyat tarixingiz qilgan ishlaringizning asosiy bazasiga aylanadi."
+  },
+  "Joined NOVA": {
+    "translation": "NOVA ga qo‘shildi"
+  },
+  "Jump to any stop": {
+    "translation": "Istalgan bekatga o‘ting"
+  },
+  "Juno entered orbit around Jupiter in 2016 on a highly elliptical path designed to limit radiation exposure.": {
+    "translation": "Yuno 2016-yilda radiatsiya ta’sirini cheklash uchun mo‘ljallangan juda cho‘ziq ellips orbita bo‘yicha Yupiter atrofida aylana boshladi."
+  },
+  "Jupiter": {
+    "translation": "Yupiter"
+  },
+  "Jupiter's diameter is about 139,820 km, more than eleven times Earth's.": {
+    "translation": "Yupiter diametri taxminan 139,820 km — Yernikidan o‘ndan ko‘p barobar katta."
+  },
+  "Jupiter's largest moon and the largest moon in the Solar System, with a subsurface ocean.": {
+    "translation": "Yupiterning eng katta yo‘ldoshi va Quyosh tizimidagi eng katta yo‘ldosh; uning ostida suv okeani bor."
+  },
+  "KEY DISCOVERY": {
+    "translation": "ASOSIY KASHFIYOT"
+  },
+  "KEY MEASUREMENTS": {
+    "translation": "ASOSIY O‘LCHOVLAR"
+  },
+  "Keep a 3-day activity streak.": {
+    "translation": "3 kunlik faollik seriyasini saqlang."
+  },
+  "Kepler-186f": {
+    "translation": "Kepler-186f"
+  },
+  "Keyboard controls": {
+    "translation": "Klaviatura boshqaruvlari"
+  },
+  "Keys never reach the browser": {
+    "translation": "Kalitlar brauzerga yetib bormaydi"
+  },
+  "Known moons": {
+    "translation": "Ma’lum oylar"
+  },
+  "Known since antiquity": {
+    "translation": "Qadimgi davrlardan ma’lum"
+  },
+  "Known since antiquity · Galilean moons discovered in 1610": {
+    "translation": "Qadimgi davrlardan ma’lum · Galiley yo‘ldoshlari 1610-yilda kashf etilgan"
+  },
+  "Known since antiquity · rings observed by Galileo in 1610": {
+    "translation": "Qadimgi davrlardan ma’lum · halqalarni Galiley 1610-yilda kuzatgan"
+  },
+  "LAUNCH": {
+    "translation": "UCHIRILISH"
+  },
+  "LAYER": {
+    "translation": "QAVAT"
+  },
+  "LAYER INFORMATION": {
+    "translation": "QAVAT MA’LUMOTI"
+  },
+  "LEADERBOARD RANK": {
+    "translation": "REYTINGDAGI O‘RIN"
+  },
+  "LEVEL": {
+    "translation": "DARAJA"
+  },
+  "Labels: off": {
+    "translation": "Yorliqlar: o‘chiq"
+  },
+  "Labels: on": {
+    "translation": "Yorliqlar: yoqilgan"
+  },
+  "Land the first humans on the Moon and return them safely to Earth.": {
+    "translation": "Birinchi odamlarni Oyga qondirib, ularni Yerga xavfsiz qaytarish."
+  },
+  "Language": {
+    "translation": "Til"
+  },
+  "Last name": {
+    "translation": "Familiya"
+  },
+  "Latest from NASA Science": {
+    "translation": "NASA Science so‘nggi yangiliklari"
+  },
+  "Launched in 1977, Voyager 1 flew past Jupiter and Saturn before crossing into interstellar space in 2012.": {
+    "translation": "1977-yilda uchirilgan Voyager 1 Yupiter va Saturn yonidan uchib o‘tib, 2012-yilda yulduzlararo fazoga kirdi."
+  },
+  "Launched in 2020 as an ESA–NASA partnership, it uses repeated gravity assists to tilt its orbit over the Sun's poles.": {
+    "translation": "2020-yilda ESA–NASA hamkorligida uchirilgan bu apparat Quyosh qutblari ustidan orbitasini egish uchun tortishish yordamlaridan foydalanadi."
+  },
+  "Launched weeks before Voyager 1, Voyager 2 remains the only spacecraft to visit all four giant planets.": {
+    "translation": "Voyager 1 dan bir necha hafta oldin uchirilgan Voyager 2 to‘rtta gigant sayyoraga tashrif buyurgan yagona kosmik apparat bo‘lib qolmoqda."
+  },
+  "Leaderboard": {
+    "translation": "Yetakchilar jadvali"
+  },
+  "Learn a Space Fact": {
+    "translation": "Kosmik faktni o‘rganish"
+  },
+  "Learned a space fact": {
+    "translation": "Kosmik fakt o‘rganildi"
+  },
+  "Learning Analytics": {
+    "translation": "O‘rganish tahlili"
+  },
+  "Learning events": {
+    "translation": "O‘rganish voqealari"
+  },
+  "Level": {
+    "translation": "Daraja"
+  },
+  "Level %(level)s · %(badges)s badges": {
+    "translation": "%(level)s-daraja · %(badges)s nishon"
+  },
+  "Library items saved": {
+    "translation": "Saqlangan kutubxona elementlari"
+  },
+  "Light leaving the Sun reaches Earth in about 8 minutes 20 seconds, while energy made in the core can take tens of thousands of years to work outward.": {
+    "translation": "Quyoshdan chiqqan yorug‘lik Yergacha taxminan 8 daqiqa 20 soniyada yetadi, yadorda hosil bo‘lgan energiyaning tashqariga chiqishi esa o‘n minglab yillar davom etishi mumkin."
+  },
+  "Light travel time to Earth": {
+    "translation": "Yergacha yorug‘lik vaqti"
+  },
+  "Like %(title)s": {
+    "translation": "%(title)sni yoqtirish"
+  },
+  "Liked": {
+    "translation": "Yoqtirildi"
+  },
+  "Liquid water covers about 71% of Earth's surface and its magnetic field deflects the solar wind.": {
+    "translation": "Suyuq suv Yer yuzasining taxminan 71% ini qoplaydi, magnit maydoni esa quyosh shamolini qaytaradi."
+  },
+  "Live Dashboard": {
+    "translation": "Jonli boshqaruv paneli"
+  },
+  "Live demo": {
+    "translation": "Jonli demo"
+  },
+  "Live from NASA": {
+    "translation": "NASA’dan jonli ma’lumot"
+  },
+  "Loading NASA headlines…": {
+    "translation": "NASA sarlavhalari yuklanmoqda…"
+  },
+  "Loading missions…": {
+    "translation": "Missiyalar yuklanmoqda…"
+  },
+  "Loading planet surface…": {
+    "translation": "Sayyora yuzi yuklanmoqda…"
+  },
+  "Loading saved results…": {
+    "translation": "Saqlangan natijalar yuklanmoqda…"
+  },
+  "Loading your space data…": {
+    "translation": "Kosmos ma’lumotlaringiz yuklanmoqda…"
+  },
+  "Loading…": {
+    "translation": "Yuklanmoqda…"
+  },
+  "Location": {
+    "translation": "Joylashuv"
+  },
+  "Locked": {
+    "translation": "Qulflangan"
+  },
+  "Log this fact": {
+    "translation": "Bu faktni qayd etish"
+  },
+  "Luminous": {
+    "translation": "Nurli"
+  },
+  "MEMBER ACCESS": {
+    "translation": "A’ZO KIRISHI"
+  },
+  "MESSENGER launched in 2004, orbited Mercury from 2011 and ended in a controlled impact in 2015.": {
+    "translation": "MESSENGER 2004-yilda uchirilib, 2011-yildan Merkuriy atrofida aylandi va 2015-yilda boshqarilgan zarba bilan yakunlandi."
+  },
+  "MODE": {
+    "translation": "REJIM"
+  },
+  "MODEL": {
+    "translation": "MODEL"
+  },
+  "Main navigation": {
+    "translation": "Asosiy navigatsiya"
+  },
+  "Major moons": {
+    "translation": "Asosiy yo‘ldoshlar"
+  },
+  "Manage": {
+    "translation": "Boshqarish"
+  },
+  "Mantle": {
+    "translation": "Mantiya"
+  },
+  "Map Mercury's surface, composition and magnetic field from orbit.": {
+    "translation": "Merkuriy sirti, tarkibi va magnit maydonini orbitadan xaritaga olish."
+  },
+  "Map Pluto and then investigate worlds in the distant Kuiper Belt.": {
+    "translation": "Plutonni xaritaga olish, so‘ng uzoq Kuiper kamaridagi dunyolarni o‘rganish."
+  },
+  "Mariner 10 · MESSENGER · BepiColombo": {
+    "translation": "Mariner 10 · MESSENGER · BepiColombo"
+  },
+  "Mark as explored": {
+    "translation": "O‘rganilgan deb belgilash"
+  },
+  "Mark as studied": {
+    "translation": "O‘rganilgan deb belgilash"
+  },
+  "Mars": {
+    "translation": "Mars"
+  },
+  "Mass": {
+    "translation": "Massa"
+  },
+  "Mass (Earth = 1)": {
+    "translation": "Massa (Yer = 1)"
+  },
+  "Master planets, missions, tours and deep-space objects.": {
+    "translation": "Sayyoralar, missiyalar, sayohatlar va chuqur kosmik obyektlarni o‘zlashtiring."
+  },
+  "Mean temperature": {
+    "translation": "O‘rtacha harorat"
+  },
+  "Measure Jupiter's gravity, magnetic field and deep atmosphere from a polar orbit.": {
+    "translation": "Yupiter tortishish kuchi, magnit maydoni va chuqur atmosferasini qutbiy orbitadan o‘lchash."
+  },
+  "Member": {
+    "translation": "A’zo"
+  },
+  "Member since %(date)s": {
+    "translation": "A’zo bo‘lgan vaqti: %(date)s"
+  },
+  "Mercury": {
+    "translation": "Merkuriy"
+  },
+  "Mercury orbits at an average distance of about 58 million kilometres from the Sun.": {
+    "translation": "Merkuriy Quyoshdan o‘rtacha 58 million km masofada aylanadi."
+  },
+  "Message NOVA": {
+    "translation": "NOVA ga xabar yuborish"
+  },
+  "Message NOVA…": {
+    "translation": "NOVA ga xabar yuboring…"
+  },
+  "Message cannot be empty.": {
+    "translation": "Xabar bo‘sh bo‘lmasligi kerak."
+  },
+  "Message must be between 1 and 4000 characters.": {
+    "translation": "Xabar 1 dan 4000 gacha belgidan iborat bo‘lishi kerak."
+  },
+  "Message must be text.": "Xabar matn bo‘lishi kerak.",
+  "Message rate limit reached.": {
+    "translation": "Xabar yuborish tezligi chegarasiga yetildi."
+  },
+  "Miranda, Ariel, Umbriel, Titania, Oberon": {
+    "translation": "Miranda, Ariel, Umbriel, Titaniya, Oberon"
+  },
+  "Mission Expert": {
+    "translation": "Missiya mutaxassisi"
+  },
+  "Mission debrief": {
+    "translation": "Missiya yakuni"
+  },
+  "Missions": {
+    "translation": "Missiyalar"
+  },
+  "Missions explored": {
+    "translation": "O‘rganilgan missiyalar"
+  },
+  "Momentum": {
+    "translation": "Sur’at"
+  },
+  "Moon": {
+    "translation": "Oy"
+  },
+  "Moons": {
+    "translation": "Yo‘ldoshlar"
+  },
+  "More in %(category)s": {
+    "translation": "%(category)s boʻyicha yana"
+  },
+  "Most liked": {
+    "translation": "Eng ko‘p yoqtirilgan"
+  },
+  "Most viewed": {
+    "translation": "Eng ko‘p ko‘rilgan"
+  },
+  "Move through a living field of light and geometry in the interactive NOVA 3D World.": {
+    "translation": "Interaktiv NOVA 3D dunyosida yorug‘lik va geometriyaning jonli maydoni bo‘ylab harakatlaning."
+  },
+  "Move through a living field of light and geometry. Every object responds to your presence.": {
+    "translation": "Yorug‘lik va geometriyaning jonli maydoni bo‘ylab harakatlaning. Har bir obyekt Sizning mavjudligingizga javob beradi."
+  },
+  "My Space Profile": {
+    "translation": "Mening kosmik profilim"
+  },
+  "My profile": {
+    "translation": "Mening profilim"
+  },
+  "M⊕": {
+    "translation": "M⊕"
+  },
+  "NASA Science headlines are provided by the agency and cached on this server; NOVA does not rewrite their publication times.": {
+    "translation": "NASA Science sarlavhalari agentlik tomonidan taqdim etiladi va ushbu serverda vaqtincha saqlanadi; NOVA ularning nashr vaqtlarini o‘zgartirmaydi."
+  },
+  "NASA feed updated": {
+    "translation": "NASA lentasi yangilangan"
+  },
+  "NOVA PLATFORM": {
+    "translation": "NOVA PLATFORMI"
+  },
+  "NOVA activity": {
+    "translation": "NOVA faoliyati"
+  },
+  "NOVA community.": {
+    "translation": "NOVA hamjamiyati."
+  },
+  "NOVA connects conversation, creation and exploration into a single coherent workflow — without the noise.": {
+    "translation": "NOVA suhbat, yaratish va kashf qilishni yagona izchil ish jarayoniga birlashtiradi — ortiqcha shovqinsiz."
+  },
+  "NOVA home": {
+    "translation": "NOVA bosh sahifasi"
+  },
+  "NOVA is an immersive platform for intelligent tools, spatial experiences and ambitious builders.": {
+    "translation": "NOVA — aqlli vositalar, fazoviy tajribalar va ulugʻvor yaratuvchilar uchun qamrab oluvchi platforma."
+  },
+  "Name of an icon in the local icon set.": {
+    "translation": "Mahalliy ikonkalar to‘plamidagi ikonka nomi."
+  },
+  "Named after physicist Eugene Parker, the probe launched in 2018 to make the first dive through the Sun's corona.": {
+    "translation": "Fizik Yujin Parker sharafiga nomlangan apparat 2018-yilda Quyosh tojiga birinchi marta kirish uchun uchirildi."
+  },
+  "Nebula": {
+    "translation": "Tumanlik"
+  },
+  "Nebulae": {
+    "translation": "Tumanliklar"
+  },
+  "Neptune": {
+    "translation": "Neptun"
+  },
+  "Network": {
+    "translation": "Tarmoq"
+  },
+  "Network error while creating a conversation.": {
+    "translation": "Suhbat yaratilayotganda tarmoq xatosi yuz berdi."
+  },
+  "Network error while deleting.": {
+    "translation": "O‘chirish paytida tarmoq xatosi yuz berdi."
+  },
+  "Network error — your message was not sent.": {
+    "translation": "Tarmoq xatosi — xabaringiz yuborilmadi."
+  },
+  "New %(category)s project added to the catalog": {
+    "translation": "Katalogga yangi %(category)s loyiha qo‘shildi"
+  },
+  "New Horizons": {
+    "translation": "New Horizons"
+  },
+  "New Horizons launched in 2006, flew past Pluto in 2015 and later visited the Kuiper Belt object Arrokoth.": {
+    "translation": "New Horizons 2006-yilda uchirilib, 2015-yilda Pluton yonidan uchib o‘tdi va keyinchalik Kuiper kamaridagi Arrokoth obyektiga tashrif buyurdi."
+  },
+  "New conversation": {
+    "translation": "Yangi suhbat"
+  },
+  "New project": {
+    "translation": "Yangi loyiha"
+  },
+  "New to NOVA?": {
+    "translation": "NOVA da yangimisiz?"
+  },
+  "Newest first": {
+    "translation": "Eng yangilari birinchi"
+  },
+  "Next level": {
+    "translation": "Keyingi daraja"
+  },
+  "Next milestones": {
+    "translation": "Keyingi bosqichlar"
+  },
+  "Next page": {
+    "translation": "Keyingi sahifa"
+  },
+  "Next question": {
+    "translation": "Keyingi savol"
+  },
+  "Next stop": {
+    "translation": "Keyingi bekat"
+  },
+  "Nexus": {
+    "translation": "Nexus"
+  },
+  "Nine": {
+    "translation": "To‘qqiz"
+  },
+  "Nitrogen-oxygen atmosphere, silicate mantle and liquid-water oceans": {
+    "translation": "Azot-kislorod atmosferasi, silikat mantiya va suyuq suv okeanlari"
+  },
+  "No AI credentials are configured on this server.": {
+    "translation": "Bu serverda AI kirish ma’lumotlari sozlanmagan."
+  },
+  "No NASA headlines are available right now.": {
+    "translation": "Hozircha NASA sarlavhalari mavjud emas."
+  },
+  "No active badges are configured.": {
+    "translation": "Faol nishonlar sozlanmagan."
+  },
+  "No activity recorded yet.": {
+    "translation": "Hali hech qanday faoliyat qayd etilmagan."
+  },
+  "No articles match this search.": {
+    "translation": "Bu qidiruvga mos maqola yo‘q."
+  },
+  "No badges earned yet.": {
+    "translation": "Hali hech qanday nishon qoʻlga kiritilmagan."
+  },
+  "No badges have been configured yet.": "Hali hech qanday nishon sozlanmagan.",
+  "No badges yet. Publishing your first project is a great place to start.": {
+    "translation": "Hali nishon yoʻq. Birinchi loyihangizni nashr etish — boshlash uchun ajoyib joy."
+  },
+  "No challenges are configured.": {
+    "translation": "Vazifalar sozlanmagan."
+  },
+  "No comments yet. Start the conversation.": "Hali izoh yo‘q. Muhokamani boshlang.",
+  "No conversations yet. Start one below.": {
+    "translation": "Hali suhbat yoʻq. Pastda birini boshlang."
+  },
+  "No explorers yet.": {
+    "translation": "Hali tadqiqotchilar yoʻq."
+  },
+  "No guided tours completed yet.": {
+    "translation": "Hali boshqariladigan sayohat yakunlanmadi."
+  },
+  "No matching body in this 3D scene": {
+    "translation": "Ushbu 3D sahifada mos obyekt yo‘q"
+  },
+  "No missions match this filter.": {
+    "translation": "Ushbu filtrga mos missiya yo‘q."
+  },
+  "No missions match this filter. Try another object or search term.": {
+    "translation": "Ushbu filtrga mos missiya yo‘q. Boshqa obyekt yoki qidiruv so‘zini sinang."
+  },
+  "No objects in this category.": {
+    "translation": "Bu toifada obyekt yo‘q."
+  },
+  "No projects found": {
+    "translation": "Loyihalar topilmadi"
+  },
+  "No projects have been published yet. Be the first to put your work on the map.": {
+    "translation": "Hali hech qanday loyiha nashr etilmagan. Ishingizni xaritaga joylashtirgan birinchi shaxs boʻling."
+  },
+  "No published projects yet.": {
+    "translation": "Hali nashr etilgan loyihalar yoʻq."
+  },
+  "No quiz results saved yet.": {
+    "translation": "Hali viktorina natijalari saqlanmadi."
+  },
+  "No saved activity yet.": {
+    "translation": "Hali saqlangan faoliyat yo‘q."
+  },
+  "No saved learning data yet. Complete a quiz or study an object to see your chart.": {
+    "translation": "Hali o‘rganish ma’lumotlari yo‘q. Grafikni ko‘rish uchun viktorina topshiring yoki biror obyektni o‘rganing."
+  },
+  "No saved quiz attempts yet. Complete a quiz to see it here.": {
+    "translation": "Hali saqlangan test urinishlari yo‘q. Testni yakunlasangiz, natija bu yerda ko‘rinadi."
+  },
+  "No tour stops are available right now.": {
+    "translation": "Hozircha ekskursiya bekatlari mavjud emas."
+  },
+  "None": {
+    "translation": "Yo‘q"
+  },
+  "Not found": {
+    "translation": "Topilmadi"
+  },
+  "Not quite.": {
+    "translation": "To‘g‘ri emas."
+  },
+  "Not saved — your message was not sent.": "Saqlanmadi — xabaringiz yuborilmadi.",
+  "Note title": {
+    "translation": "Izoh sarlavhasi"
+  },
+  "Nothing published yet.": {
+    "translation": "Hali hech narsa nashr etilmagan."
+  },
+  "Nothing saved here yet. Use Save on an article, mission or deep-space object.": {
+    "translation": "Bu yerga hali hech narsa saqlanmadi. Maqola, missiya yoki chuqur kosmik obyektdagi Saqlash tugmasidan foydalaning."
+  },
+  "OBJECT PROFILE": {
+    "translation": "OBYEKT PROFILI"
+  },
+  "OBJECT STUDIED": {
+    "translation": "O‘RGANILGAN OBYEKT"
+  },
+  "OBJECTS": {
+    "translation": "OBYEKTLAR"
+  },
+  "ONLINE": {
+    "translation": "ONLAYN"
+  },
+  "Observatory": {
+    "translation": "Rasadxona"
+  },
+  "Observe the Sun's magnetic field and polar regions in close detail, linking the surface to the solar wind.": {
+    "translation": "Quyosh magnit maydoni va qutb mintaqalarini yaqindan kuzatib, sirt bilan quyosh shamoli o‘rtasidagi bog‘lanishni o‘rganish."
+  },
+  "Observe the first galaxies, star-forming regions and exoplanet atmospheres in infrared light.": {
+    "translation": "Infraqizil nurda dastlabki galaktikalar, yulduz hosil bo‘lish sohalari va ekzosayyora atmosferalarini kuzatish."
+  },
+  "Observe the universe from above Earth's atmosphere across visible and ultraviolet wavelengths.": {
+    "translation": "Yer atmosferasi ustidan ko‘rinadigan va ultrabinafsha to‘lqinlarda koinotni kuzatish."
+  },
+  "Olympus Mons rises about 22 km, nearly three times the height of Everest.": {
+    "translation": "Olimp tog‘i taxminan 22 km balandlikka ko‘tarilib, Everest cho‘qqisidan deyarli uch barobar baland."
+  },
+  "One of the first confirmed black-hole candidates, pulling matter from a companion star.": {
+    "translation": "Ilk tasdiqlangan qora tuynuk nomzodlaridan biri; u hamkor yulduzdan modda tortib oladi."
+  },
+  "One space for every": {
+    "translation": "Har bir fikrlash turi uchun"
+  },
+  "One-line summary": {
+    "translation": "Bir satrli xulosa"
+  },
+  "Only %(remaining)s left for %(name)s.": {
+    "translation": "%(name)s uchun yana %(remaining)s qoldi."
+  },
+  "Open AI Studio": {
+    "translation": "AI Studio ni ochish"
+  },
+  "Open challenge": {
+    "translation": "Vazifani ochish"
+  },
+  "Open dashboard": {
+    "translation": "Boshqaruv panelini ochish"
+  },
+  "Open in 3D Explorer": {
+    "translation": "3D tadqiqotchida ochish"
+  },
+  "Open quiz": {
+    "translation": "Viktorinani ochish"
+  },
+  "Open studio": {
+    "translation": "Studiyani ochish"
+  },
+  "Open the target planet and record it as studied.": {
+    "translation": "Maqsadli sayyorani oching va uni o‘rganilgan deb qayd eting."
+  },
+  "Open your Space Hub": {
+    "translation": "Kosmos markazingizni ochish"
+  },
+  "Open your dashboard": {
+    "translation": "Boshqaruv panelingizni ochish"
+  },
+  "Opened the personal space learning platform.": {
+    "translation": "Shaxsiy kosmik o‘rganish platformasi ochildi."
+  },
+  "Orbit": {
+    "translation": "Orbit"
+  },
+  "Orbit View": {
+    "translation": "Orbita ko‘rinishi"
+  },
+  "Orbit paths: off": {
+    "translation": "Orbita yo‘llari: o‘chiq"
+  },
+  "Orbit paths: on": {
+    "translation": "Orbita yo‘llari: yoqilgan"
+  },
+  "Orbital Analyst": {
+    "translation": "Orbital tahlilchi"
+  },
+  "Orbital period": {
+    "translation": "Orbita davri"
+  },
+  "Origin Shard": {
+    "translation": "Origin Shard"
+  },
+  "Orion Nebula": {
+    "translation": "Orion tumanligi"
+  },
+  "Our barred spiral galaxy contains hundreds of billions of stars and a supermassive black hole at its centre.": {
+    "translation": "Bizning chiziqli spiral galaktikamiz yuzlab milliard yulduz va markazida o‘ta massiv qora tuynukni o‘z ichiga oladi."
+  },
+  "Our barred spiral galaxy: a disc of stars, gas and dust surrounding a central bar and black hole.": {
+    "translation": "Bizning chiziqli spiral galaktikamiz: markaziy chiziq va qora tuynuk atrofida yulduzlar, gaz va chang diski."
+  },
+  "Our ocean world: the only known planet with liquid surface water and life. A thin nitrogen-oxygen atmosphere and a magnetic field help sustain it.": {
+    "translation": "Bizning okean sayyoramiz: sirtida suyuq suv va hayot mavjud bo‘lgan yagona ma’lum sayyora. Yupqa azot-kislorod atmosferasi va magnit maydon uni qo‘llab-quvvatlaydi."
+  },
+  "Outer core": {
+    "translation": "Tashqi yadro"
+  },
+  "Overall learning progress": {
+    "translation": "Umumiy o‘rganish jarayoni"
+  },
+  "Overview": {
+    "translation": "Umumiy ko‘rinish"
+  },
+  "Oxygen": {
+    "translation": "Kislorod"
+  },
+  "PNG, JPEG, WebP or GIF up to 3 MB and 4000 × 4000 pixels.": "PNG, JPEG, WebP yoki GIF, 3 MB gacha va 4000 × 4000 pikselgacha.",
+  "POWERED BY %(model)s": {
+    "translation": "%(model)s QUVVATI BILAN"
+  },
+  "PROGRESS": {
+    "translation": "JARAYON"
+  },
+  "PROVIDER DISABLED": "PROVAYDER O‘CHIRILGAN",
+  "Page %(number)s": {
+    "translation": "Sahifa %(number)s"
+  },
+  "Page not found": {
+    "translation": "Sahifa topilmadi"
+  },
+  "Parker Solar Probe · Solar Orbiter · SOHO · Yohkoh · Ulysses": {
+    "translation": "Parker Solar Probe · Solar Orbiter · SOHO · Yohkoh · Ulysses"
+  },
+  "Particle": {
+    "translation": "Zarra"
+  },
+  "Particle Field": {
+    "translation": "Zarralar maydoni"
+  },
+  "Password": {
+    "translation": "Parol"
+  },
+  "Password changed": "Parol o‘zgartirildi",
+  "Password confirmation": {
+    "translation": "Parolni tasdiqlash"
+  },
+  "Password updated": "Parol yangilandi",
+  "Pause": {
+    "translation": "To‘xtatish"
+  },
+  "Pause or resume": {
+    "translation": "To‘xtatish yoki davom ettirish"
+  },
+  "Perfect orbit — flawless navigation!": {
+    "translation": "Mukammal orbit — benuqson navigatsiya!"
+  },
+  "Perseverance landed in Jezero Crater in 2021 carrying the Ingenuity helicopter and a system for caching rock samples.": {
+    "translation": "Perseverance 2021-yilda Jezero krateriga Ingenuity vertolyoti va tog‘ jinslarini saqlash tizimi bilan qo‘ndi."
+  },
+  "Personal Notes": {
+    "translation": "Shaxsiy izohlar"
+  },
+  "Personal command centre": {
+    "translation": "Shaxsiy boshqaruv markazi"
+  },
+  "Personal note": {
+    "translation": "Shaxsiy izoh"
+  },
+  "Personal space experience": {
+    "translation": "Shaxsiy kosmik tajriba"
+  },
+  "Phobos": {
+    "translation": "Fobos"
+  },
+  "Phobos, Deimos": {
+    "translation": "Fobos, Deymos"
+  },
+  "Photosphere temperature": {
+    "translation": "Fotosfera harorati"
+  },
+  "Pick up where": {
+    "translation": "Qolgan joydan"
+  },
+  "Planet": {
+    "translation": "Sayyora"
+  },
+  "Planet Comparison": {
+    "translation": "Sayyoralarni solishtirish"
+  },
+  "Planet Explorer": {
+    "translation": "Sayyora tadqiqotchisi"
+  },
+  "Planet maps": {
+    "translation": "Sayyora xaritalari"
+  },
+  "Planet profile": {
+    "translation": "Sayyora profili"
+  },
+  "Planet surface unavailable": {
+    "translation": "Sayyora yuzasi yuklanmadi"
+  },
+  "Planet zoom level": {
+    "translation": "Sayyora masshtabi"
+  },
+  "Platform": {
+    "translation": "Platforma"
+  },
+  "Platform interactions": {
+    "translation": "Platforma o‘zaro ta’sirlari"
+  },
+  "Platform telemetry": {
+    "translation": "Platforma telemetriyasi"
+  },
+  "Platinum": {
+    "translation": "Platina"
+  },
+  "Play again": {
+    "translation": "Qayta o‘ynash"
+  },
+  "Please check the information and try again.": {
+    "translation": "Ma’lumotlarni tekshirib, qaytadan urinib ko‘ring."
+  },
+  "Please go to the following page and choose a new password:": "Quyidagi sahifaga o‘tib, yangi parol tanlang:",
+  "Please use at most 8 tags.": {
+    "translation": "Eng ko‘pi bilan 8 ta teg ishlating."
+  },
+  "Post comment": "Izoh qoldirish",
+  "Post-processing is unavailable on this device": {
+    "translation": "Ushbu qurilmada keyingi ishlov berish mavjud emas"
+  },
+  "PostgreSQL ready": {
+    "translation": "PostgreSQL tayyor"
+  },
+  "Predicted mathematically, discovered in 1846": {
+    "translation": "Matematik jihatdan oldindan aytilgan, 1846-yilda kashf etilgan"
+  },
+  "Preparing the route…": {
+    "translation": "Marshrut tayyorlanmoqda…"
+  },
+  "Preparing the science deck…": {
+    "translation": "Ilmiy panel tayyorlanmoqda…"
+  },
+  "Previous": {
+    "translation": "Oldingi"
+  },
+  "Previous page": {
+    "translation": "Oldingi sahifa"
+  },
+  "Prism Nine": {
+    "translation": "Prism Nine"
+  },
+  "Profile": {
+    "translation": "Profil"
+  },
+  "Profile of %(username)s": {
+    "translation": "%(username)s profili"
+  },
+  "Profile updated": {
+    "translation": "Profil yangilandi"
+  },
+  "Progress you can": {
+    "translation": "Taraqqiyotni"
+  },
+  "Project": {
+    "translation": "Loyiha"
+  },
+  "Project Atlas": {
+    "translation": "Loyihalar atlası"
+  },
+  "Project atlas": {
+    "translation": "Atlas loyihasi"
+  },
+  "Project catalog": {
+    "translation": "Loyihalar katalogi"
+  },
+  "Project details": {
+    "translation": "Loyiha tafsilotlari"
+  },
+  "Project pages": {
+    "translation": "Loyiha sahifalari"
+  },
+  "Project published to the NOVA catalog.": {
+    "translation": "Loyiha NOVA katalogida nashr etildi."
+  },
+  "Project title": {
+    "translation": "Loyiha nomi"
+  },
+  "Project updated.": {
+    "translation": "Loyiha yangilandi."
+  },
+  "Projects": {
+    "translation": "Loyihalar"
+  },
+  "Projects indexed": {
+    "translation": "Indekslangan loyihalar"
+  },
+  "Prompt suggestions": "Taklif etilgan savollar",
+  "Provided the only close-up observations of Uranus and Neptune and confirmed active Neptune winds.": {
+    "translation": "Uran va Neptunning yagona yaqin masofadagi kuzatuvlarini taqdim etdi va Neptun faol shamollarini tasdiqladi."
+  },
+  "Public profile information changed": {
+    "translation": "Ommaviy profil ma’lumotlari o‘zgartirildi"
+  },
+  "Publication status": "Nashr holati",
+  "Publish a project": {
+    "translation": "Loyiha nashr etish"
+  },
+  "Publish five projects.": {
+    "translation": "Besh loyiha nashr eting."
+  },
+  "Publish immediately (uncheck to save as draft)": {
+    "translation": "Darhol nashr etish (qoralamaga saqlash uchun belgini olib tashlang)"
+  },
+  "Publish project": {
+    "translation": "Loyihani nashr etish"
+  },
+  "Publish projects, explore the 3D world, earn badges and climb a leaderboard that rewards real work.": {
+    "translation": "Loyihalarni nashr eting, 3D dunyosini o‘rganing, yutuqlar qo‘lga kiritng va haqiqiy ishni mukofotlaydigan yetakchilar jadvalida yuqoriga ko‘tariling."
+  },
+  "Publish your first project.": {
+    "translation": "Birinchi loyihangizni nashr eting."
+  },
+  "Publish your work": {
+    "translation": "Ishingizni nashr eting"
+  },
+  "Published": {
+    "translation": "Nashr qilingan"
+  },
+  "Published %(date)s": {
+    "translation": "%(date)s sanada nashr etilgan"
+  },
+  "Published projects": {
+    "translation": "Nashr etilgan loyihalar"
+  },
+  "Published “%(title)s”": {
+    "translation": "“%(title)s” nashr etildi"
+  },
+  "QUALITY": {
+    "translation": "SIFAT"
+  },
+  "QUESTION": {
+    "translation": "SAVOL"
+  },
+  "Quiz": {
+    "translation": "Test"
+  },
+  "Quiz Champion": {
+    "translation": "Viktorina chempioni"
+  },
+  "Quiz attempts": {
+    "translation": "Viktorina urinishlari"
+  },
+  "Quiz results": {
+    "translation": "Viktorina natijalari"
+  },
+  "REFRACTION": {
+    "translation": "REFRACTION"
+  },
+  "RELATED OBJECTS": {
+    "translation": "BOG‘LIQ OBYEKTLAR"
+  },
+  "REQUIREMENT": {
+    "translation": "TALAB"
+  },
+  "ROCKY PLANET": {
+    "translation": "TOSHLI SAYYORA"
+  },
+  "Radioactive decay": {
+    "translation": "Radioaktiv parchalanish"
+  },
+  "Radiometric dating of meteorites places the Solar System's age at about 4.6 billion years.": {
+    "translation": "Meteoritlarning radiometrik yoshi Quyosh tizimini taxminan 4.6 milliard yil deb belgilaydi."
+  },
+  "Rank": {
+    "translation": "O‘rin"
+  },
+  "Ranks reflect real activity — published work, sustained streaks, earned badges and XP from meaningful actions.": {
+    "translation": "Reytinglar haqiqiy faoliyatni aks ettiradi — nashr etilgan ishlar, uzluksiz seriyalar, qo‘lga kiritilgan yutuqlar va mazmunli harakatlardan olingan XP."
+  },
+  "Reach 1,000 XP.": {
+    "translation": "1 000 XP ga erishing."
+  },
+  "Read article": {
+    "translation": "Maqolani o‘qish"
+  },
+  "Read at NASA": {
+    "translation": "NASA saytida o‘qish"
+  },
+  "Read encyclopedia article": {
+    "translation": "Entsiklopediya maqolasini o‘qish"
+  },
+  "Read today's verified fact and log it.": {
+    "translation": "Bugungi tasdiqlangan faktni o‘qing va qayd eting."
+  },
+  "Real AI, not theatre": {
+    "translation": "Haqiqiy AI, ko‘zbo‘yamachilik emas"
+  },
+  "Real conversations, persisted locally and powered by your own provider key. No simulated intelligence, ever.": {
+    "translation": "Haqiqiy suhbatlar mahalliy ravishda saqlanadi va o‘z provayder kalitingiz tomonidan quvvatlanadi. Soxtalashtirilgan aql umuman yo‘q."
+  },
+  "Recent activity": {
+    "translation": "So‘nggi faoliyat"
+  },
+  "Record completion": {
+    "translation": "Yakunni qayd etish"
+  },
+  "Refine your profile": {
+    "translation": "Profilingizni takomillashtiring"
+  },
+  "Refined a project brief": {
+    "translation": "Loyiha tavsifini takomillashtirdi"
+  },
+  "Regions where gravity is so strong that nothing can escape once it crosses the event horizon.": {
+    "translation": "Tortishish kuchi shunchalik kuchli bo‘lgan mintaqalarki, voqea gorizontidan o‘tib ketgan hech narsa qochib chiqa olmaydi."
+  },
+  "Relative scale and scientific values": {
+    "translation": "Nisbiy masshtab va ilmiy qiymatlar"
+  },
+  "Remove": {
+    "translation": "O‘chirish"
+  },
+  "Removed": {
+    "translation": "O‘chirildi"
+  },
+  "Removed from your library": {
+    "translation": "Kutubxonangizdan o‘chirildi"
+  },
+  "Rename %(title)s": "%(title)s nomini o‘zgartirish",
+  "Rename conversation": "Suhbat nomini o‘zgartirish",
+  "Render": {
+    "translation": "Render"
+  },
+  "Render quality": {
+    "translation": "Render sifati"
+  },
+  "Repository URL (optional)": {
+    "translation": "Repozitoriy URL (ixtiyoriy)"
+  },
+  "Request a new link": "Yangi havola so‘rash",
+  "Required only when changing your email address.": "Faqat elektron pochta manzilini o‘zgartirganda talab qilinadi.",
+  "Reset links are single-use and expire after one hour. Request a new one to continue.": "Tiklash havolalari bir marta ishlatiladi va bir soatdan keyin amal qilmaydi. Davom etish uchun yangisini so‘rang.",
+  "Reset password": "Parolni tiklash",
+  "Reset view": {
+    "translation": "Ko‘rinishni tiklash"
+  },
+  "Reset your password": "Parolingizni tiklang",
+  "Restart tour": {
+    "translation": "Ekskursiyani qayta boshlash"
+  },
+  "Resume": {
+    "translation": "Davom ettirish"
+  },
+  "Retrieved": {
+    "translation": "Olingan vaqt"
+  },
+  "Retry saving": {
+    "translation": "Saqlashni qayta urinish"
+  },
+  "Return to overview": {
+    "translation": "Umumiy ko‘rinishga qaytish"
+  },
+  "Returned lunar rocks and proved that humans could work on another world.": {
+    "translation": "Oy jinslarini Yerga olib keldi va odam boshqa dunyoda ishlay olishini isbotladi."
+  },
+  "Revealed Pluto's mountains, nitrogen glaciers and the surprisingly complex shape of Arrokoth.": {
+    "translation": "Pluton tog‘lari, azot muzliklari va Arrokotning kutilmagan murakkab shaklini ko‘rsatdi."
+  },
+  "Revealed detailed images of Jupiter and Saturn and became the first spacecraft to enter interstellar space.": {
+    "translation": "Yupiter va Saturnning batafsil tasvirlarini taqdim etdi va yulduzlararo fazoga kirgan birinchi apparat bo‘ldi."
+  },
+  "Rocky remnants of early planet formation, mostly orbiting between Mars and Jupiter.": {
+    "translation": "Sayyora shakllanishining dastlabki toshli qoldiqlari, asosan Mars va Yupiter orasida aylanadi."
+  },
+  "Rotate a planet, zoom in and reveal the layers beneath its surface.": {
+    "translation": "Sayyorani aylantiring, yaqinlashtiring va uning sirti ostidagi qavatlarni oching."
+  },
+  "Rotate object": {
+    "translation": "Obyektni aylantirish"
+  },
+  "Rotate selected object": {
+    "translation": "Tanlangan obyektni aylantirish"
+  },
+  "Rotate viewpoint": {
+    "translation": "Nuqtai nazarni aylantirish"
+  },
+  "Rotation period": {
+    "translation": "Aylanish davri"
+  },
+  "SCIENTIFIC CONTEXT": {
+    "translation": "ILMIY MA’LUMOT"
+  },
+  "SCIENTIFIC EXPLANATION": {
+    "translation": "ILMIY TUSHUNTIRISH"
+  },
+  "SCORE": {
+    "translation": "BALL"
+  },
+  "SCROLL": {
+    "translation": "G‘ALTIRISH"
+  },
+  "SECURE SESSION": {
+    "translation": "XAVFSIZ SESSIYA"
+  },
+  "SELECTED BODIES": {
+    "translation": "TANLANGAN OBYEKTLAR"
+  },
+  "SIGNAL": {
+    "translation": "SIGNAL"
+  },
+  "SPACE": {
+    "translation": "BO‘SHLIQ"
+  },
+  "STAR": {
+    "translation": "YULDUZ"
+  },
+  "STATUS": {
+    "translation": "HOLAT"
+  },
+  "SUN INFORMATION": {
+    "translation": "QUYOSH HAQIDA MA’LUMOT"
+  },
+  "SYSTEM TELEMETRY": {
+    "translation": "TIZIM TELEMETRIYASI"
+  },
+  "Sagittarius A*": {
+    "translation": "Sagittarius A*"
+  },
+  "Saturn": {
+    "translation": "Saturn"
+  },
+  "Saturn's average density is lower than water; its rings span hundreds of thousands of kilometres.": {
+    "translation": "Saturnning o‘rtacha zichligi sudan past; uning halqalari yuz minglab kilometrga cho‘zilgan."
+  },
+  "Saturn's rings are made mostly of water ice particles ranging from dust to house-sized chunks.": {
+    "translation": "Saturn halqalari asosan changdan uy hajmidagi bo‘laklargacha bo‘lgan suv muzi zarralaridan tashkil topgan."
+  },
+  "Save changes": {
+    "translation": "O‘zgarishlarni saqlash"
+  },
+  "Save note": {
+    "translation": "Izohni saqlash"
+  },
+  "Saved": {
+    "translation": "Saqlangan"
+  },
+  "Saved Articles": {
+    "translation": "Saqlangan maqolalar"
+  },
+  "Saved Discoveries": {
+    "translation": "Saqlangan kashfiyotlar"
+  },
+  "Saved a real learning event in your NOVA space profile.": {
+    "translation": "NOVA kosmik profilingizga haqiqiy o‘rganish voqeasi saqlandi."
+  },
+  "Saved article": {
+    "translation": "Saqlangan maqola"
+  },
+  "Saved as studied": {
+    "translation": "O‘rganilgan deb saqlandi"
+  },
+  "Saved discovery": {
+    "translation": "Saqlangan kashfiyot"
+  },
+  "Saved draft “%(title)s”": {
+    "translation": "“%(title)s” qoralama sifatida saqlandi"
+  },
+  "Saved results could not be loaded.": {
+    "translation": "Saqlangan natijalar yuklanmadi."
+  },
+  "Saved to library": {
+    "translation": "Kutubxonaga saqlandi"
+  },
+  "Saved to your NOVA profile": {
+    "translation": "NOVA profilingizga saqlandi"
+  },
+  "Saved to your library": {
+    "translation": "Kutubxonangizga saqlandi"
+  },
+  "Saving result…": {
+    "translation": "Natija saqlanmoqda…"
+  },
+  "Science feed temporarily unavailable": {
+    "translation": "Ilmiy lenta vaqtincha mavjud emas"
+  },
+  "Scientific source": {
+    "translation": "Ilmiy manba"
+  },
+  "Score": {
+    "translation": "Ball"
+  },
+  "Score at least 80% in the Solar System Quiz today.": {
+    "translation": "Bugun Quyosh tizimi viktorinasida kamida 80% natija oling."
+  },
+  "Score at least 80% on all three quiz difficulties.": {
+    "translation": "Uchcha qiyinchilik darajasidagi viktorinada kamida 80% natija oling."
+  },
+  "Score at least 80% on any difficulty.": {
+    "translation": "Har qanday qiyinchilik darajasida kamida 80% natija oling."
+  },
+  "Score at least 80% on two quiz difficulties.": {
+    "translation": "Ikki qiyinchilik darajasidagi viktorinada kamida 80% natija oling."
+  },
+  "Scored %(score)s%% on %(difficulty)s": {
+    "translation": "%(difficulty)s darajasida %(score)s%% ball"
+  },
+  "Search articles, facts and objects": {
+    "translation": "Maqolalar, faktlar va obyektlarni qidirish"
+  },
+  "Search conversations": "Suhbatlarni qidirish",
+  "Search missions, targets or discoveries": {
+    "translation": "Missiya, obyekt yoki kashfiyot qidirish"
+  },
+  "Search projects": {
+    "translation": "Loyihalarni qidirish"
+  },
+  "Search projects or technologies": {
+    "translation": "Loyiha yoki texnologiyalarni qidirish"
+  },
+  "Search your library": {
+    "translation": "Kutubxonangizni qidirish"
+  },
+  "Secure by design": {
+    "translation": "Dizayn darajasida xavfsiz"
+  },
+  "See rankings": {
+    "translation": "Reytinglarni ko‘rish"
+  },
+  "Select a planet": {
+    "translation": "Sayyorani tanlang"
+  },
+  "Select a planet or the Sun": {
+    "translation": "Sayyora yoki Quyoshni tanlang"
+  },
+  "Select at least two bodies to build a comparison.": {
+    "translation": "Solishtirish uchun kamida ikki obyekt tanlang."
+  },
+  "Selected work": {
+    "translation": "Tanlangan ishlar"
+  },
+  "Send": {
+    "translation": "Yuborish"
+  },
+  "Send reset link": "Tiklash havolasini yuborish",
+  "Sent a message in “%(title)s”": {
+    "translation": "“%(title)s” da xabar yuborildi"
+  },
+  "Sent a message via the API in “%(title)s”": {
+    "translation": "“%(title)s” da API orqali xabar yuborildi"
+  },
+  "Server-side & honest": {
+    "translation": "Server tomonida va halol"
+  },
+  "Session expired. Please sign in again.": {
+    "translation": "Sessiya muddati tugadi. Iltimos, qayta kiring."
+  },
+  "Session started successfully": {
+    "translation": "Sessiya muvaffaqiyatli boshlandi"
+  },
+  "Settings": {
+    "translation": "Sozlamalar"
+  },
+  "Seven": {
+    "translation": "Yetti"
+  },
+  "Seven Earth-sized worlds orbiting a cool dwarf star, several of them in the habitable zone.": {
+    "translation": "Sovuq karlik yulduz atrofida aylanadigan yetti Yer kattaligidagi olam; bir nechtasi yashash zonasida."
+  },
+  "Seven explorer milestones that unlock through real actions.": {
+    "translation": "Haqiqiy harakatlar bilan ochiladigan yetti tadqiqotchi bosqichi."
+  },
+  "Several TRAPPIST-1 planets lie in the star's habitable zone and are targets for atmosphere studies.": {
+    "translation": "TRAPPIST-1 sayyoralarining bir nechtasi yulduzning yashash zonasida joylashgan va atmosfera tadqiqotlari uchun nishon hisoblanadi."
+  },
+  "Share constructive feedback, questions and ideas with the creator.": "Muallifga foydali fikr-mulohaza, savollar va g‘oyalar bilan ulashing.",
+  "Share something you built": {
+    "translation": "Yaratgan ishingizni ulashing"
+  },
+  "Share what you built, how you approached it and what makes it interesting. Published projects appear in the public catalog.": {
+    "translation": "Nima yaratganingiz, qanday yondashganingiz va uni qiziqarli qilgan jihatlarni ulashing. Nashr etilgan loyihalar ommaviy katalogda paydo bo‘ladi."
+  },
+  "Show result": {
+    "translation": "Natijani ko‘rsatish"
+  },
+  "Sign in": {
+    "translation": "Kirish"
+  },
+  "Sign in to appreciate": {
+    "translation": "Yoqtirish uchun tizimga kiring"
+  },
+  "Sign in to bookmark articles.": {
+    "translation": "Maqolalarni xatcho‘p qo‘yish uchun tizimga kiring."
+  },
+  "Sign in to complete daily challenges.": {
+    "translation": "Kundalik vazifalarni bajarish uchun tizimga kiring."
+  },
+  "Sign in to continue.": {
+    "translation": "Davom etish uchun tizimga kiring."
+  },
+  "Sign in to join the discussion": "Muhokamaga qo‘shilish uchun kiring",
+  "Sign in to open your space profile": {
+    "translation": "Kosmik profilingizni ochish uchun tizimga kiring"
+  },
+  "Sign in to return to your dashboard, conversations and projects.": {
+    "translation": "Boshqaruv panelingiz, suhbatlaringiz va loyihalaringizga qaytish uchun kiring."
+  },
+  "Sign in to save deep-space discoveries.": {
+    "translation": "Chuqur kosmik kashfiyotlarni saqlash uchun tizimga kiring."
+  },
+  "Sign in to save items to your library.": {
+    "translation": "Kutubxonaga elementlarni saqlash uchun tizimga kiring."
+  },
+  "Sign in to save results": {
+    "translation": "Natijalarni saqlash uchun kiring"
+  },
+  "Sign in to see your badge progress.": {
+    "translation": "Nishon jarayonini ko‘rish uchun tizimga kiring."
+  },
+  "Sign in to see your learning analytics.": {
+    "translation": "O‘rganish tahlilini ko‘rish uchun tizimga kiring."
+  },
+  "Sign in to see your personal space data.": {
+    "translation": "Shaxsiy kosmik ma’lumotlaringizni ko‘rish uchun tizimga kiring."
+  },
+  "Sign out": {
+    "translation": "Tizimdan chiqish"
+  },
+  "Signed in": {
+    "translation": "Kirish amalga oshirildi"
+  },
+  "Signed in to NOVA": {
+    "translation": "NOVA ga kirildi"
+  },
+  "Silver": {
+    "translation": "Kumush"
+  },
+  "Simulation speed": {
+    "translation": "Simulyatsiya tezligi"
+  },
+  "Sirius": {
+    "translation": "Sirius"
+  },
+  "Sitemap": {
+    "translation": "Sahifa xaritasi"
+  },
+  "Skip to content": {
+    "translation": "Tarkibga o‘tish"
+  },
+  "Slow down a moment — message limit reached.": {
+    "translation": "Biroz sekinlashing — xabar chegarasiga yetildi."
+  },
+  "Solar Quiz Rookie": {
+    "translation": "Quyosh viktorinasi boshlovchisi"
+  },
+  "Solar System": {
+    "translation": "Quyosh tizimi"
+  },
+  "Solar System Master": {
+    "translation": "Quyosh tizimi ustasi"
+  },
+  "Solar System Quiz": {
+    "translation": "Quyosh tizimi testi"
+  },
+  "Solar System quiz completed": {
+    "translation": "Quyosh tizimi testi yakunlandi"
+  },
+  "Solar flares": {
+    "translation": "Quyosh chaqnashlari"
+  },
+  "Something went wrong": {
+    "translation": "Nimadir noto‘g‘ri ketti"
+  },
+  "Something went wrong on our side. The incident has been logged — please try again in a moment.": {
+    "translation": "Biz tomonda nimadir noto‘g‘ri ketdi. Hodisa qayd etildi — birozdan keyin qayta urining."
+  },
+  "Sort by XP": {
+    "translation": "XP bo‘yicha saralash"
+  },
+  "Sort by badges": {
+    "translation": "Yutuqlar bo‘yicha saralash"
+  },
+  "Sort by name": {
+    "translation": "Nom bo‘yicha saralash"
+  },
+  "Sort by projects": {
+    "translation": "Loyihalar bo‘yicha saralash"
+  },
+  "Sort by streak": {
+    "translation": "Seriya bo‘yicha saralash"
+  },
+  "Sort leaderboard": {
+    "translation": "Yetakchilar jadvalini saralash"
+  },
+  "Sort projects": {
+    "translation": "Loyihalarni saralash"
+  },
+  "Source code": {
+    "translation": "Manba kodi"
+  },
+  "Source: %(source)s": {
+    "translation": "Manba: %(source)s"
+  },
+  "Space Encyclopedia": {
+    "translation": "Kosmos entsiklopediyasi"
+  },
+  "Space Exploration": {
+    "translation": "Kosmos tadqiqoti"
+  },
+  "Space Hub": {
+    "translation": "Kosmos markazi"
+  },
+  "Space Library": {
+    "translation": "Kosmos kutubxonasi"
+  },
+  "Space Missions": {
+    "translation": "Kosmik missiyalar"
+  },
+  "Space Traveler": {
+    "translation": "Kosmos sayyohi"
+  },
+  "Space learning": {
+    "translation": "Kosmik o‘rganish"
+  },
+  "Space learning mastery": {
+    "translation": "Kosmik o‘rganish mahorati"
+  },
+  "Space missions": {
+    "translation": "Kosmik missiyalar"
+  },
+  "Space quiz mastery": {
+    "translation": "Kosmik test mahorati"
+  },
+  "Spatial Worlds": {
+    "translation": "Makoniy dunyolar"
+  },
+  "Spatial experience": {
+    "translation": "Makoniy tajriba"
+  },
+  "Speed": {
+    "translation": "Tezlik"
+  },
+  "Standby": {
+    "translation": "Kutish holati"
+  },
+  "Star": {
+    "translation": "Yulduz"
+  },
+  "Star Field": {
+    "translation": "Yulduzlar maydoni"
+  },
+  "Stars": {
+    "translation": "Yulduzlar"
+  },
+  "Stars are born in gas clouds, burn hydrogen for most of their lives and end as dwarfs, neutron stars or black holes.": {
+    "translation": "Yulduzlar gaz bulutlarida tug‘iladi, hayotining ko‘p qismini vodorod yoqib o‘tkazadi va karlik, neytron yulduz yoki qora tuynuk sifatida tugaydi."
+  },
+  "Stars near Sagittarius A* orbit at extraordinary speeds, revealing the black hole's mass.": {
+    "translation": "Sagittarius A* yaqinidagi yulduzlar juda yuqori tezlikda aylanadi, bu qora tuynuk massasini ochib beradi."
+  },
+  "Start an AI Studio conversation.": {
+    "translation": "AI Studioda suhbat boshlang."
+  },
+  "Start building": {
+    "translation": "Yaratishni boshlang"
+  },
+  "Start quiz": {
+    "translation": "Testni boshlash"
+  },
+  "Started an AI Studio session": {
+    "translation": "AI Studio sessiyasini boshladi"
+  },
+  "Stop rotation": {
+    "translation": "Aylantirishni to‘xtatish"
+  },
+  "Stored securely server-side": {
+    "translation": "Serverda xavfsiz saqlanadi"
+  },
+  "Streak": {
+    "translation": "Seriya"
+  },
+  "Strong performance, explorer.": {
+    "translation": "Yaxshi natija, tadqiqotchi."
+  },
+  "Structure": {
+    "translation": "Tuzilishi"
+  },
+  "Studied %(name)s": {
+    "translation": "%(name)s o‘rganildi"
+  },
+  "Studied bodies": {
+    "translation": "O‘rganilgan jismlar"
+  },
+  "Studied celestial body": {
+    "translation": "O‘rganilgan osmon jismi"
+  },
+  "Studied deep-space object": {
+    "translation": "O‘rganilgan chuqur kosmik obyekt"
+  },
+  "Studio": {
+    "translation": "Studiya"
+  },
+  "Study Saturn, its rings and its moons, with a dedicated landing on Titan by Huygens.": {
+    "translation": "Saturn, uning halqalari va oylarini o‘rganish, Huygensning Titonga qo‘nishi."
+  },
+  "Study all eight major planets.": {
+    "translation": "Sakkiz asosiy sayyorani o‘rganing."
+  },
+  "Study five deep-space objects in the Galaxy Explorer.": {
+    "translation": "Galaktika tadqiqotchisida besh chuqur kosmik obyektni o‘rganing."
+  },
+  "Study the outer planets and then explore the boundary where the solar wind meets interstellar space.": {
+    "translation": "Tashqi sayyoralarni o‘rganish, so‘ng quyosh shamoli yulduzlararo muhit bilan uchrashadigan chegarani tadqiq etish."
+  },
+  "Study your first celestial body.": {
+    "translation": "Ilk osmon jismingizni o‘rganing."
+  },
+  "Sun": {
+    "translation": "Quyosh"
+  },
+  "Sun Information": {
+    "translation": "Quyosh haqida ma’lumot"
+  },
+  "Surface": {
+    "translation": "Sirt"
+  },
+  "Surface gravity": {
+    "translation": "Yuzaki gravitatsiya"
+  },
+  "Survey Jupiter, Saturn, Uranus and Neptune in one grand tour of the outer planets.": {
+    "translation": "Yupiter, Saturn, Uran va Neptunni yagona buyuk sayohat doirasida o‘rganish."
+  },
+  "Switch to dark theme": {
+    "translation": "Qorong‘u mavzuga o‘tish"
+  },
+  "Switch to light theme": {
+    "translation": "Yorug‘ mavzuga o‘tish"
+  },
+  "System": {
+    "translation": "Tizim"
+  },
+  "Systems nominal": {
+    "translation": "Tizimlar normal holatda"
+  },
+  "TIME": {
+    "translation": "VAQT"
+  },
+  "TODAY": {
+    "translation": "BUGUN"
+  },
+  "TOTAL XP": {
+    "translation": "JAMI XP"
+  },
+  "TOUR STOPS": {
+    "translation": "EKSKURSIYA BEKATLARI"
+  },
+  "TRAPPIST-1": {
+    "translation": "TRAPPIST-1"
+  },
+  "TRUSTED SOURCES": {
+    "translation": "ISHONCHLI MANBALAR"
+  },
+  "TYPE": {
+    "translation": "TURI"
+  },
+  "Take a break in another space": {
+    "translation": "Boshqa makonda dam oling"
+  },
+  "Take a look around": {
+    "translation": "Atrofga nazar tashlang"
+  },
+  "Technologies (comma separated)": {
+    "translation": "Texnologiyalar (vergul bilan ajratilgan)"
+  },
+  "Ten": {
+    "translation": "O‘n"
+  },
+  "Ten categories of verified knowledge with bookmarks and related objects.": {
+    "translation": "Xatcho‘plar va bog‘liq obyektlar bilan tasdiqlangan bilimlarning o‘n toifasi."
+  },
+  "Thanks for exploring with us,": "Biz bilan tadqiqot qilganingiz uchun rahmat,",
+  "That action could not be completed.": {
+    "translation": "Bu harakatni bajarib bo‘lmadi."
+  },
+  "That explorer could not be found.": {
+    "translation": "Bu kashshof topilmadi."
+  },
+  "The 1969 mission that landed the first humans on the Moon and returned scientific samples.": {
+    "translation": "1969-yildagi ushbu missiya odamlarni Oyga birinchi marta qondirib, ilmiy namunalar olib qaytdi."
+  },
+  "The 3D World camera follows each stop automatically.": {
+    "translation": "3D World kameras har bir bekatni avtomatik kuzatadi."
+  },
+  "The AI provider is temporarily unavailable.": {
+    "translation": "AI provayderi vaqtincha mavjud emas."
+  },
+  "The AI provider rate limit was reached. Try again shortly.": {
+    "translation": "AI provayderining so‘rov chegarasiga yetildi. Birozdan keyin qayta urining."
+  },
+  "The AI provider returned HTTP %(status)s.": {
+    "translation": "AI provayderi HTTP %(status)s javobini qaytardi."
+  },
+  "The AI provider returned an empty response.": {
+    "translation": "AI provayderi bo‘sh javob qaytardi."
+  },
+  "The AI provider returned an unexpected response.": {
+    "translation": "AI provayderi kutilmagan javob qaytardi."
+  },
+  "The AI provider timed out. Please try again.": {
+    "translation": "AI provayderi javob berish vaqti tugadi. Iltimos, qayta urining."
+  },
+  "The Great Red Spot is a giant storm in Jupiter's atmosphere observed for centuries.": {
+    "translation": "Buyuk qizil dog‘ — Yupiter atmosferasida asrlar davomida kuzatilgan ulkan bo‘ron."
+  },
+  "The Great Red Spot is a storm that has been observed for centuries.": {
+    "translation": "Buyuk qizil dog‘ — asrlar davomida kuzatilgan bo‘ron."
+  },
+  "The Life of a Star": {
+    "translation": "Yulduz hayoti"
+  },
+  "The Milky Way": {
+    "translation": "Somon yo‘li"
+  },
+  "The Moon": {
+    "translation": "Oy"
+  },
+  "The Moon is drifting away from Earth at roughly 3.8 centimetres per year.": {
+    "translation": "Oy Yerdan yiliga taxminan 3,8 santimetr uzoqlashib bormoqda."
+  },
+  "The NOVA World": {
+    "translation": "NOVA dunyosi"
+  },
+  "The NOVA team": "NOVA jamoasi",
+  "The Nexus": {
+    "translation": "Nexus"
+  },
+  "The Solar System": {
+    "translation": "Quyosh tizimi"
+  },
+  "The Solar System has eight major planets, from Mercury to Neptune.": {
+    "translation": "Quyosh tizimida Merkuriydan Neptungacha sakkizta asosiy sayyora bor."
+  },
+  "The Sun": {
+    "translation": "Quyosh"
+  },
+  "The Sun completes one orbit around the galactic centre roughly every 230 million years.": {
+    "translation": "Quyosh galaktika markazi atrofida taxminan har 230 million yilda bir aylanishni amalga oshiradi."
+  },
+  "The Sun contains about 99.86% of the Solar System's mass. Its magnetic field produces sunspots, solar flares and coronal mass ejections on a roughly 11-year cycle.": {
+    "translation": "Quyosh Quyosh tizimi massasining taxminan 99.86 foizini tashkil qiladi. Uning magnit maydoni taxminan 11 yillik siklda quyosh dog‘lari, chaqnashlar va koronal massa chiqishlarini hosil qiladi."
+  },
+  "The Sun is a G-type main-sequence star that produces energy by nuclear fusion.": {
+    "translation": "Quyosh yadro sintezi orqali energiya ishlab chiqaradigan G-tipdagi asosiy ketma-ketlik yulduzidir."
+  },
+  "The Sun is the centre of this system, so it has no orbital period around it.": {
+    "translation": "Quyosh ushbu tizimning markazi bo‘lganligi sababli uning atrofida aylanish davri yo‘q."
+  },
+  "The Sun is the star at the centre of the Solar System. Its gravity holds the planets in orbit and its light powers Earth's climate and life.": {
+    "translation": "Quyosh Quyosh tizimining markazidagi yulduzdir. Uning tortishishi sayyoralarni orbitada ushlab turadi, nuri esa Yer iqlimi va hayotini ta’minlaydi."
+  },
+  "The Sun supplies almost all of Earth's energy. It drives weather, ocean currents, photosynthesis and the temperature range that makes liquid water possible.": {
+    "translation": "Quyosh Yerning deyarli barcha energiyasini ta’minlaydi. U ob-havo, okean oqimlari, fotosintez va suyuq suv mavjud bo‘lishi uchun zarur haroratni boshqaradi."
+  },
+  "The Sun, eight planets, their moons and smaller bodies bound together by gravity about 4.6 billion years ago.": {
+    "translation": "Quyosh, sakkiz sayyora, ularning yo‘ldoshlari va kichik jismlar taxminan 4,6 milliard yil oldin tortishish bilan bog‘langan."
+  },
+  "The Trapezium cluster at its centre illuminates the surrounding gas and dust.": {
+    "translation": "Markazidagi Trapezium klasteri atrofdagi gaz va changni yoritadi."
+  },
+  "The atlas is waiting": {
+    "translation": "Atlas sizni kutmoqda"
+  },
+  "The brightest star in Earth's night sky is a binary system about 8.6 light-years away.": {
+    "translation": "Yer osmonidagi eng yorqin yulduz Yerdan taxminan 8,6 yorug‘lik yili uzoqlikdagi qo‘sh tizimdir."
+  },
+  "The configured AI API key was rejected.": {
+    "translation": "Sozlangan AI API kaliti rad etildi."
+  },
+  "The core reaches about 15 million °C, hot enough for hydrogen fusion.": {
+    "translation": "Yadro taxminan 15 million °C ga yetadi — vodorod sintezi uchun yetarlicha issiq."
+  },
+  "The dense central region. It may be metallic or rocky and helps generate magnetic fields on some planets.": {
+    "translation": "Zich markaziy soha. U metallik yoki toshli bo‘lishi mumkin va ba’zi sayyoralarda magnit maydon hosil bo‘lishiga yordam beradi."
+  },
+  "The expanding wreckage of a supernova recorded by astronomers in the year 1054.": {
+    "translation": "1054-yilda astronomlar qayd etgan o‘ta yangi yulduzning kengayib borayotgan qoldiqlari."
+  },
+  "The exploration modules could not be loaded.": {
+    "translation": "Tadqiqot modullari yuklanmadi."
+  },
+  "The first object rendered in NOVA. Kept here as a reminder of where the world began.": {
+    "translation": "NOVA da render qilingan birinchi obyekt. Dunyo qayerdan boshlanganini eslatish uchun saqlanadi."
+  },
+  "The four inner planets are rocky; the four outer planets are giants of gas and ice.": {
+    "translation": "To‘rtta ichki sayyora toshli; to‘rtta tashqi sayyora gaz va muz gigantlaridir."
+  },
+  "The future rewards": {
+    "translation": "Kelajak mukofotlaydi"
+  },
+  "The largest asteroid, Ceres, is also classified as a dwarf planet.": {
+    "translation": "Eng katta asteroid Ceres shuningdek mitti sayyora sifatida ham tasniflanadi."
+  },
+  "The largest planet, a gas giant with banded clouds and the Great Red Spot, a storm larger than Earth.": {
+    "translation": "Eng katta sayyora: chiziqli bulutlar va Yerdan kattaroq bo‘lgan Buyuk Qizil Nuqta bo‘roni bilan gaz giganti."
+  },
+  "The most distant planet, a deep-blue ice giant with the fastest winds measured in the solar system.": {
+    "translation": "Eng uzoq sayyora: chuqur ko‘k muz giganti, Quyosh tizimidagi eng tez shamollar kuzatilgan."
+  },
+  "The nearest known exoplanet to Earth, orbiting the red dwarf Proxima Centauri.": {
+    "translation": "Yerga eng yaqin ma’lum ekzosayyora qizil karlik Proxima Centauri atrofida aylanadi."
+  },
+  "The nearest large spiral galaxy lies about 2.5 million light-years away and is approaching the Milky Way.": {
+    "translation": "Eng yaqin yirik spiral galaktika taxminan 2,5 million yorug‘lik yili uzoqlikda va Somon yo‘liga yaqinlashmoqda."
+  },
+  "The page you're looking for has moved, never existed, or is outside the mapped universe.": {
+    "translation": "Qidirayotgan sahifangiz ko‘chgan, hech qachon mavjud bo‘lmagan yoki xaritada yo‘q olamdan tashqarida."
+  },
+  "The phases of the Moon": {
+    "translation": "Oy fazalari"
+  },
+  "The planet surface could not be loaded. Check your connection and try again.": {
+    "translation": "Sayyora yuzasi yuklanmadi. Internet aloqasini tekshirib, qayta urinib ko‘ring."
+  },
+  "The platform": {
+    "translation": "Platforma"
+  },
+  "The red planet, home to ancient riverbeds, polar ice and the tallest volcano in the solar system.": {
+    "translation": "Qizil sayyora: qadimiy daryo o‘zanlari, qutb muzlari va Quyosh tizimidagi eng baland vulqon joylashgan."
+  },
+  "The remains of a supernova whose central neutron star pulses across the electromagnetic spectrum.": {
+    "translation": "Markazidagi neytron yulduz elektromagnit spektr bo‘ylab impuls beradigan o‘ta yangi yulduz qoldiqlari."
+  },
+  "The request failed.": {
+    "translation": "So‘rov bajarilmadi."
+  },
+  "The science feed could not be loaded right now.": {
+    "translation": "Ilmiy lentani hozir yuklab bo‘lmadi."
+  },
+  "The smallest planet and the closest to the Sun, with a cratered surface and almost no atmosphere.": {
+    "translation": "Eng kichik va Quyoshga eng yaqin sayyora; kraterlar bilan qoplangan, atmosferasi deyarli yo‘q."
+  },
+  "The supermassive black hole at the centre of our galaxy, about four million solar masses.": {
+    "translation": "Bizning galaktikamiz markazidagi o‘ta massiv qora tuynuk taxminan to‘rt million Quyosh massasiga ega."
+  },
+  "The supermassive black hole at the centre of the Milky Way has a mass of about four million Suns.": {
+    "translation": "Somon yo‘li markazidagi o‘ta massiv qora tuynuk massasi taxminan to‘rt million Quyoshga teng."
+  },
+  "The visible outer shell. Rocky planets have solid crust, while giant planets fade gradually into deeper atmospheric layers.": {
+    "translation": "Ko‘rinadigan tashqi qobiq. Toshli sayyoralarda qattiq qobiq bor, gigant sayyoralarda esa u asta-sekin chuqur atmosfera qavatlariga o‘tadi."
+  },
+  "Thin carbon dioxide atmosphere over iron-oxide-rich basaltic crust": {
+    "translation": "Temir oksidiga boy bazalt qobiq ustidagi yupqa karbonat angidrid atmosferasi"
+  },
+  "Think with NOVA": {
+    "translation": "NOVA bilan fikrlang"
+  },
+  "This conversation belongs to another user.": {
+    "translation": "Bu suhbat boshqa foydalanuvchiga tegishli."
+  },
+  "This coordinate doesn't exist.": {
+    "translation": "Bu koordinata mavjud emas."
+  },
+  "This email is already in use.": {
+    "translation": "Bu elektron pochta manzili allaqachon ishlatilmoqda."
+  },
+  "This explorer is still writing their story.": {
+    "translation": "Bu tadqiqotchi hali oʻz hikoyasini yozmoqda."
+  },
+  "This information is visible to other explorers across NOVA.": {
+    "translation": "Bu ma’lumot NOVA dagi boshqa kashshoflarga ko‘rinadi."
+  },
+  "This link has expired": "Bu havolaning amal qilish muddati tugagan",
+  "This result is shown on this device only. Sign in to save it and earn XP.": {
+    "translation": "Bu natija faqat ushbu qurilmada ko‘rsatiladi. Saqlash va XP olish uchun kiring."
+  },
+  "Titan": {
+    "translation": "Titan"
+  },
+  "Titan, Enceladus, Rhea, Iapetus": {
+    "translation": "Titan, Enkelad, Reya, Yapet"
+  },
+  "Title A–Z": {
+    "translation": "Nom A–Z"
+  },
+  "Title must be between 1 and 140 characters.": "Nom 1 dan 140 gacha belgidan iborat bo‘lishi kerak.",
+  "Today's exploration task is finished.": {
+    "translation": "Bugungi tadqiqot vazifasi yakunlandi."
+  },
+  "Toggle labels": {
+    "translation": "Yorliqlarni yoqish/o‘chirish"
+  },
+  "Toggle menu": {
+    "translation": "Menyu ochish/yopish"
+  },
+  "Too many comments. Try again shortly.": "Izohlar juda ko‘p. Birozdan keyin qayta urining.",
+  "Too many sign-in attempts. Try again in a few minutes.": "Kirish urinishlari juda ko‘p. Bir necha daqiqadan keyin qayta urining.",
+  "Topics studied": {
+    "translation": "O‘rganilgan mavzular"
+  },
+  "Total XP": {
+    "translation": "Jami XP"
+  },
+  "Touch": {
+    "translation": "Tegish"
+  },
+  "Tour complete": {
+    "translation": "Ekskursiya tugallandi"
+  },
+  "Tour completions": {
+    "translation": "Sayohat yakunlari"
+  },
+  "Tour paused": {
+    "translation": "Ekskursiya to‘xtatildi"
+  },
+  "Track real learning progress, save discoveries, complete daily challenges and explore the galaxy in the NOVA Space Hub.": {
+    "translation": "Haqiqiy o‘rganish jarayonini kuzating, kashfiyotlarni saqlang, kundalik vazifalarni bajaring va NOVA Kosmos markazida galaktikani tadqiq qiling."
+  },
+  "Track real progress, save discoveries, practise daily and travel beyond the planets.": {
+    "translation": "Haqiqiy o‘rganish jarayonini kuzating, kashfiyotlarni saqlang, har kuni mashq qiling va sayyoralardan tashqariga sayohat qiling."
+  },
+  "Travel from the Sun to Neptune with a scientific guide at every stop.": {
+    "translation": "Quyoshdan Neptungacha sayohat qiling, har bir bekatda ilmiy qo‘llanma mavjud."
+  },
+  "Travel through the Sun's corona to investigate how the solar wind is heated and accelerated.": {
+    "translation": "Quyosh koronasi orqali o‘tib, quyosh shamolining qanday qizib va tezlashishini o‘rganish."
+  },
+  "Triton": {
+    "translation": "Triton"
+  },
+  "Triton, Nereid": {
+    "translation": "Triton, Nereida"
+  },
+  "Try a different search term or category — or be the first to publish something in this space.": {
+    "translation": "Boshqa qidiruv soʻzi yoki kategoriyani sinab koʻring — yoki ushbu sohada birinchi boʻlib biror narsa nashr eting."
+  },
+  "Try again": {
+    "translation": "Qayta urinish"
+  },
+  "Try another object or search term.": {
+    "translation": "Boshqa obyekt yoki qidiruv so‘zini sinang."
+  },
+  "Try demo": "Demo rejimini sinab ko‘rish",
+  "Type": {
+    "translation": "Turi"
+  },
+  "Update password": "Parolni yangilash",
+  "Updated public profile": {
+    "translation": "Ommaviy profilini yangiladi"
+  },
+  "Upload a valid PNG, JPEG, WebP or GIF image.": "To‘g‘ri PNG, JPEG, WebP yoki GIF rasm yuklang.",
+  "Uranus": {
+    "translation": "Uran"
+  },
+  "Use AI Studio with your own API key. Conversations are saved, searchable and never faked.": {
+    "translation": "AI Studio ni o‘z API kalitingiz bilan ishlating. Suhbatlar saqlanadi, qidiriladi va hech qachon soxtalashtirilmaydi."
+  },
+  "Use a strong password you have not used before.": "Ilgari ishlatmagan mustahkam paroldan foydalaning.",
+  "Used for account recovery.": {
+    "translation": "Hisobni tiklash uchun ishlatiladi."
+  },
+  "Used for secure password recovery.": "Xavfsiz parol tiklash uchun ishlatiladi.",
+  "User": {
+    "translation": "Foydalanuvchi"
+  },
+  "User activities": {
+    "translation": "Foydalanuvchi faoliyati"
+  },
+  "Username": {
+    "translation": "Foydalanuvchi nomi"
+  },
+  "Venera 7 · Magellan · Akatsuki": {
+    "translation": "Venera 7 · Magellan · Akatsuki"
+  },
+  "Venus": {
+    "translation": "Venera"
+  },
+  "Venus rotates once in about 243 Earth days, slower than it orbits the Sun.": {
+    "translation": "Venera o‘z o‘qi atrofida taxminan 243 Yer kunida bir marta aylanadi — Quyosh atrofidan ham sekinroq."
+  },
+  "Venus spins backwards so slowly that its day is longer than its year.": {
+    "translation": "Venera teskari yo‘nalishda juda sekin aylanadi, shuning uchun uning kuni yilidan uzunroq."
+  },
+  "Verified missions that transformed our understanding of the Solar System and beyond.": {
+    "translation": "Quyosh tizimi va undan tashqaridagi tushunchamizni o‘zgartirgan tasdiqlangan missiyalar."
+  },
+  "Verified source": {
+    "translation": "Tasdiqlangan manba"
+  },
+  "View all": {
+    "translation": "Hammasini ko‘rish"
+  },
+  "View dashboard": {
+    "translation": "Boshqaruv panelini ko‘rish"
+  },
+  "View profile": {
+    "translation": "Profilni ko‘rish"
+  },
+  "Views": {
+    "translation": "Ko‘rilishlar"
+  },
+  "Viking 1 · Curiosity · Perseverance": {
+    "translation": "Viking 1 · Curiosity · Perseverance"
+  },
+  "Voyager 1": {
+    "translation": "Voyager 1"
+  },
+  "Voyager 1 · Galileo · Juno · Europa Clipper": {
+    "translation": "Voyager 1 · Galileo · Juno · Europa Clipper"
+  },
+  "Voyager 2": {
+    "translation": "Voyager 2"
+  },
+  "Voyager 2 (flyby)": {
+    "translation": "Voyager 2 (uchib o‘tish)"
+  },
+  "Voyager 2 is the only spacecraft to have visited all four giant planets.": {
+    "translation": "Voyager 2 to‘rtta gigant sayyoraga ham tashrif buyurgan yagona apparatdir."
+  },
+  "Voyager 2 · Cassini–Huygens": {
+    "translation": "Voyager 2 · Cassini–Huygens"
+  },
+  "WHY": {
+    "translation": "NEGA"
+  },
+  "We are inside the Milky Way; its centre lies about 26,000 light-years away.": {
+    "translation": "Biz Somon yo‘li ichidamiz; uning markazi taxminan 26 000 yorug‘lik yili uzoqlikda."
+  },
+  "We could not load this section.": {
+    "translation": "Bu bo‘limni yuklab bo‘lmadi."
+  },
+  "We could not save this attempt.": {
+    "translation": "Ushbu urinishni saqlab bo‘lmadi."
+  },
+  "We could not save this attempt. Your score is shown, but no result or XP was recorded.": {
+    "translation": "Ushbu urinishni saqlab bo‘lmadi. Ball ko‘rsatildi, lekin natija yoki XP yozilmadi."
+  },
+  "Website": {
+    "translation": "Veb-sayt"
+  },
+  "Weekly activity": {
+    "translation": "Haftalik faoliyat"
+  },
+  "Welcome back": {
+    "translation": "Xush kelibsiz"
+  },
+  "Welcome back,": {
+    "translation": "Xush kelibsiz,"
+  },
+  "Welcome back, %(name)s.": {
+    "translation": "Xush kelibsiz, %(name)s."
+  },
+  "Welcome to NOVA. Your account is ready.": {
+    "translation": "NOVA ga xush kelibsiz. Hisobingiz tayyor."
+  },
+  "What is the approximate age of the Solar System?": {
+    "translation": "Quyosh tizimining taxminiy yoshi qancha?"
+  },
+  "What is the approximate temperature of the Sun's core?": {
+    "translation": "Quyosh yadrosining taxminiy harorati qancha?"
+  },
+  "What is the main element in the Sun?": {
+    "translation": "Quyoshdagi asosiy element nima?"
+  },
+  "What is the main energy source of a star like the Sun?": {
+    "translation": "Quyosh kabi yulduzning asosiy energiya manbai nima?"
+  },
+  "What kind of object is the Sun?": {
+    "translation": "Quyosh qanday obyekt?"
+  },
+  "What mainly causes seasons on Earth?": {
+    "translation": "Yer fasllarining asosiy sababi nima?"
+  },
+  "Which is the largest moon in the Solar System?": {
+    "translation": "Quyosh tizimidagi eng katta oy qaysi?"
+  },
+  "Which is the largest planet in the Solar System?": {
+    "translation": "Quyosh tizimidagi eng katta sayyora qaysi?"
+  },
+  "Which mission first landed humans on the Moon?": {
+    "translation": "Oyga odamlarni birinchi bo‘lib qondirgan missiya qaysi?"
+  },
+  "Which moon emits plumes of water vapour from an icy ocean?": {
+    "translation": "Muzli okeanidan suv bug‘i plyumalarini chiqaradigan oy qaysi?"
+  },
+  "Which planet has the Great Red Spot?": {
+    "translation": "Buyuk qizil dog‘ qaysi sayyorada?"
+  },
+  "Which planet has the fastest measured winds?": {
+    "translation": "O‘lchangan eng tez shamollar qaysi sayyorada?"
+  },
+  "Which planet has the slowest rotation around its axis?": {
+    "translation": "O‘qi atrofida eng sekin aylanadigan sayyora qaysi?"
+  },
+  "Which planet is best known for its bright ring system?": {
+    "translation": "Yorqin halqalari bilan eng mashhur sayyora qaysi?"
+  },
+  "Which planet is closest to the Sun?": {
+    "translation": "Quyoshga eng yaqin sayyora qaysi?"
+  },
+  "Which planet is known as the Red Planet?": {
+    "translation": "Qizil sayyora deb qaysi sayyora ataladi?"
+  },
+  "Which spacecraft first flew by both Uranus and Neptune?": {
+    "translation": "Uran va Neptun yonidan birinchi bo‘lib uchib o‘tgan apparat qaysi?"
+  },
+  "Winds on Neptune can exceed 2,000 km/h despite its great distance from the Sun.": {
+    "translation": "Neptun Quyoshdan uzoq bo‘lishiga qaramay, shamollari 2,000 km/soatdan oshishi mumkin."
+  },
+  "Winds on Neptune can exceed 2,000 km/h, the fastest in the solar system.": {
+    "translation": "Neptunda shamollar 2 000 km/soatdan oshishi mumkin — bu Quyosh tizimidagi eng tez shamol."
+  },
+  "Work worth": {
+    "translation": "Intilishga arziydigan"
+  },
+  "Write a comment first.": "Avval izoh yozing.",
+  "XP": {
+    "translation": "XP"
+  },
+  "XP earned": {
+    "translation": "Olingan XP"
+  },
+  "You": {
+    "translation": "Siz"
+  },
+  "You are receiving this email because you requested a password reset for your NOVA account.": "Bu xabarni NOVA hisobingiz uchun parol tiklashni so‘raganligingiz sababli oldingiz.",
+  "You can compare up to three bodies at once.": {
+    "translation": "Bir vaqtning o‘zida uchtagacha obyektni solishtirishingiz mumkin."
+  },
+  "You don't have permission to delete this project.": "Bu loyihani o‘chirish huquqingiz yo‘q.",
+  "You don't have permission to edit this project.": {
+    "translation": "Bu loyihani tahrirlash huquqingiz yo‘q."
+  },
+  "You have been signed out.": {
+    "translation": "Siz tizimdan chiqarildingiz."
+  },
+  "You reached the end of the Sun-to-Neptune route.": {
+    "translation": "Siz Quyoshdan Neptungacha bo‘lgan marshrut oxiriga yetdingiz."
+  },
+  "You travelled from the Sun to Neptune and revisited the eight planets. The camera is now at the edge of the planetary system.": {
+    "translation": "Siz Quyoshdan Neptungacha sayohat qildingiz va sakkizta sayyorani qayta ko‘rdingiz. Kamera hozir sayyora tizimi chegarasida."
+  },
+  "Your activity will appear here once you start exploring.": {
+    "translation": "Tadqiqotni boshlaganingizdan soʻng faoliyatingiz bu yerda paydo boʻladi."
+  },
+  "Your browser or device doesn't support WebGL. The rest of NOVA — including AI Studio and the project catalog — is fully available.": {
+    "translation": "Brauzeringiz yoki qurilmangiz WebGL ni qo‘llab-quvvatlamaydi. NOVA ning qolgan qismi — AI Studio va loyihalar katalogi ham — to‘liq mavjud."
+  },
+  "Your collection": {
+    "translation": "Toʻplamingiz"
+  },
+  "Your comment": "Izohingiz",
+  "Your comment was added.": "Izohingiz qo‘shildi.",
+  "Your journey starts with one observation. Open the Encyclopedia or Galaxy Explorer to record your first discovery.": {
+    "translation": "Sayohat bir kuzatish bilan boshlanadi. Birinchi kashfiyotingizni qayd etish uchun Entsiklopediya yoki Galaktika tadqiqotchisini oching."
+  },
+  "Your mission control for learning space": {
+    "translation": "Kosmosni o‘rganish uchun boshqaruv markazingiz"
+  },
+  "Your next move": {
+    "translation": "Keyingi qadamingiz"
+  },
+  "Your note": {
+    "translation": "Izohingiz"
+  },
+  "Your password has been reset. Sign in with your new credentials to continue.": "Parolingiz tiklandi. Davom etish uchun yangi ma’lumotlar bilan kiring.",
+  "Your password was changed successfully.": "Parolingiz muvaffaqiyatli o‘zgartirildi.",
+  "Your profile has been updated.": {
+    "translation": "Profilingiz yangilandi."
+  },
+  "Your profile, library, challenges and learning analytics are saved to your NOVA account.": {
+    "translation": "Profil, kutubxona, vazifalar va o‘rganish tahlilingiz NOVA hisobingizga saqlanadi."
+  },
+  "Your projects": {
+    "translation": "Loyihalaringiz"
+  },
+  "Your saved results": {
+    "translation": "Saqlangan natijalaringiz"
+  },
+  "Your score is shown, but no result or XP was recorded.": {
+    "translation": "Ballingiz ko‘rsatildi, lekin natija yoki XP yozilmadi."
+  },
+  "Your timeline": {
+    "translation": "Xronologiyangiz"
+  },
+  "Your username, in case you've forgotten:": "Foydalanuvchi nomingiz, agar unutgan bo‘lsangiz:",
+  "Zoom": {
+    "translation": "Masshtab"
+  },
+  "Zoom in & out": {
+    "translation": "Yaqinlashtirish va uzoqlashtirish"
+  },
+  "actually measure.": {
+    "translation": "haqiqatan o‘lchay olasiz."
+  },
+  "approximately 15 million°C": {
+    "translation": "taxminan 15 million°C"
+  },
+  "approximately 4.6 billion years": {
+    "translation": "taxminan 4.6 milliard yil"
+  },
+  "approximately 5,500°C": {
+    "translation": "taxminan 5,500°C"
+  },
+  "approximately 8 minutes 20 seconds": {
+    "translation": "taxminan 8 daqiqa 20 soniya"
+  },
+  "best %(days)s days": {
+    "translation": "eng yaxshi %(days)s kun"
+  },
+  "billion km": {
+    "translation": "milliard km"
+  },
+  "by": {
+    "translation": "tomonidan"
+  },
+  "by %(owner)s": {
+    "translation": "%(owner)s tomonidan"
+  },
+  "chase.": {
+    "translation": "ish."
+  },
+  "chosen": {
+    "translation": "tanlangan"
+  },
+  "correct answers": {
+    "translation": "to‘g‘ri javob"
+  },
+  "creation.": {
+    "translation": "yaratishgacha."
+  },
+  "days": {
+    "translation": "kun"
+  },
+  "email": {
+    "translation": "elektron pochta"
+  },
+  "email address": {
+    "translation": "elektron pochta manzili"
+  },
+  "first name": {
+    "translation": "ism"
+  },
+  "h": {
+    "translation": "soat"
+  },
+  "hours": {
+    "translation": "soat"
+  },
+  "kg": {
+    "translation": "kg"
+  },
+  "kind of thinking.": {
+    "translation": "yagona makon."
+  },
+  "km": {
+    "translation": "km"
+  },
+  "last name": {
+    "translation": "familiya"
+  },
+  "light-years": {
+    "translation": "yorug‘lik yillari"
+  },
+  "looking at.": {
+    "translation": "ko‘rib turgan."
+  },
+  "m/s²": {
+    "translation": "m/s²"
+  },
+  "mainly hydrogen and helium": {
+    "translation": "asosan vodorod va geliy"
+  },
+  "million km": {
+    "translation": "million km"
+  },
+  "missions shown": {
+    "translation": "missiya ko‘rsatildi"
+  },
+  "not configured": {
+    "translation": "sozlanmagan"
+  },
+  "password": {
+    "translation": "parol"
+  },
+  "password confirmation": {
+    "translation": "parolni tasdiqlash"
+  },
+  "rendered.": {
+    "translation": "tasvirlangan."
+  },
+  "retrograde": {
+    "translation": "teskarisiga"
+  },
+  "the curious.": {
+    "translation": "qiziquvchilarni."
+  },
+  "username": {
+    "translation": "foydalanuvchi nomi"
+  },
+  "what's next.": {
+    "translation": "keyingi qadam."
+  },
+  "years": {
+    "translation": "yil"
+  },
+  "you left off.": {
+    "translation": "davom eting."
+  },
+  "°C": {
+    "translation": "°C"
+  },
+  "— NOVA MANIFESTO, 01": {
+    "translation": "— NOVA MANIFESTI, 01"
+  },
+  "— NOVA MANIFESTO, 02": {
+    "translation": "— NOVA MANIFESTI, 02"
+  },
+  "“%(title)s” was deleted.": "“%(title)s” o‘chirildi.",
+  "“Intelligence is not a destination. It's a workspace.”": {
+    "translation": "“Aql manzil emas. U ish maydoni.”"
+  },
+  "“The best way to predict the future is to build a place for it.”": {
+    "translation": "“Kelajakni bashorat qilishning eng yaxshi usuli — unga joy yaratishdir.”"
+  },
+  "A structured CEFR English curriculum with grammar, vocabulary, daily practice, IELTS and exam preparation inside NOVA.": {
+    "translation": "NOVA ichida grammatika, lug‘at, kundalik mashq, IELTS va imtihon tayyorgarligini o‘z ichiga olgan to‘liq CEFR ingliz tili o‘quv dasturi."
+  },
+  "Accuracy": {
+    "translation": "To‘g‘rilik"
+  },
+  "Active recall practice": {
+    "translation": "Faol eslab qolish mashqi"
+  },
+  "All words": {
+    "translation": "Barcha so‘zlar"
+  },
+  "Answer saved.": {
+    "translation": "Javob saqlandi."
+  },
+  "Avoid these mistakes": {
+    "translation": "Bu xatolardan saqlaning"
+  },
+  "Best recent results": {
+    "translation": "So‘nggi eng yaxshi natijalar"
+  },
+  "Breadcrumb": {
+    "translation": "Yo‘l ko‘rsatkichi"
+  },
+  "Browse word collections": {
+    "translation": "So‘z to‘plamlarini ko‘rib chiqing"
+  },
+  "Build real English ability, one measured lesson at a time.": {
+    "translation": "Har bir o‘lchanadigan dars bilan haqiqiy ingliz tili ko‘nikmasini shakllantiring."
+  },
+  "CEFR Preparation": {
+    "translation": "CEFR tayyorgarligi"
+  },
+  "CEFR levels": {
+    "translation": "CEFR darajalari"
+  },
+  "CEFR mock tests": {
+    "translation": "CEFR sinov testlari"
+  },
+  "Check all answers": {
+    "translation": "Barcha javoblarni tekshirish"
+  },
+  "Check answer": {
+    "translation": "Javobni tekshirish"
+  },
+  "Choose a preparation area": {
+    "translation": "Tayyorgarlik yo‘nalishini tanlang"
+  },
+  "Choose a score from 1 to 5.": {
+    "translation": "1 dan 5 gacha baho tanlang."
+  },
+  "Choose a self-assessment score from 1 to 5.": {
+    "translation": "O‘z-o‘zini baholash uchun 1 dan 5 gacha baho tanlang."
+  },
+  "Choose...": {
+    "translation": "Tanlang..."
+  },
+  "Common mistakes": {
+    "translation": "Keng tarqalgan xatolar"
+  },
+  "Complete": {
+    "translation": "Bajarildi"
+  },
+  "Complete CEFR curriculum": {
+    "translation": "To‘liq CEFR o‘quv dasturi"
+  },
+  "Complete a lesson to start earning English badges.": {
+    "translation": "Ingliz tili nishonlarini olishni boshlash uchun bir darsni tugating."
+  },
+  "Complete all sixty NOVA English Academy lessons.": {
+    "translation": "NOVA English Academy ning barcha oltmish darsini tugating."
+  },
+  "Complete five English grammar lessons.": {
+    "translation": "Beshta ingliz tili grammatika darsini tugating."
+  },
+  "Complete five English reading lessons.": {
+    "translation": "Beshta ingliz tili o‘qish darsini tugating."
+  },
+  "Complete lesson": {
+    "translation": "Darsni tugatish"
+  },
+  "Complete your first NOVA English Academy lesson.": {
+    "translation": "NOVA English Academy dagi ilk darsingizni tugating."
+  },
+  "Completed an English daily task": {
+    "translation": "Ingliz tili kundalik vazifasi bajarildi"
+  },
+  "Completed an English exercise": {
+    "translation": "Ingliz tili mashqi bajarildi"
+  },
+  "Completed an English lesson": {
+    "translation": "Ingliz tili darsi bajarildi"
+  },
+  "Continue Learning": {
+    "translation": "O‘qishni davom ettirish"
+  },
+  "Correct": {
+    "translation": "To‘g‘ri"
+  },
+  "Correct answers today": {
+    "translation": "Bugungi to‘g‘ri javoblar"
+  },
+  "Correct so far": {
+    "translation": "Hozirgacha to‘g‘ri"
+  },
+  "Could not check this answer.": {
+    "translation": "Bu javobni tekshirib bo‘lmadi."
+  },
+  "Could not complete this lesson.": {
+    "translation": "Bu darsni tugatib bo‘lmadi."
+  },
+  "Could not save your answer. Please try again.": {
+    "translation": "Javobingiz saqlanmadi. Iltimos, qayta urining."
+  },
+  "Course progress": {
+    "translation": "Kurs bo‘yicha natija"
+  },
+  "Courses": {
+    "translation": "Kurslar"
+  },
+  "Current level": {
+    "translation": "Joriy daraja"
+  },
+  "Current streak": {
+    "translation": "Joriy seriya"
+  },
+  "Curriculum": {
+    "translation": "O‘quv dasturi"
+  },
+  "Curriculum lessons": {
+    "translation": "Darslar soni"
+  },
+  "Daily English Practice": {
+    "translation": "Kundalik ingliz tili mashqi"
+  },
+  "Daily Practice": {
+    "translation": "Kundalik mashq"
+  },
+  "Daily XP": {
+    "translation": "Kundalik XP"
+  },
+  "Daily XP earned": {
+    "translation": "Bugun olingan XP"
+  },
+  "Daily accuracy": {
+    "translation": "Kundalik to‘g‘rilik"
+  },
+  "Daily goal": {
+    "translation": "Kundalik maqsad"
+  },
+  "Daily plan": {
+    "translation": "Kundalik reja"
+  },
+  "Difficult": {
+    "translation": "Qiyin"
+  },
+  "Done": {
+    "translation": "Bajarildi"
+  },
+  "Due": {
+    "translation": "Navbat"
+  },
+  "Due today": {
+    "translation": "Bugun navbat"
+  },
+  "Each lesson includes an introduction, Uzbek explanation, English rules, structures, examples, common mistakes, practice exercises and homework.": {
+    "translation": "Har bir darsda kirish, o‘zbekcha tushuntirish, inglizcha qoidalar, tuzilmalar, misollar, keng tarqalgan xatolar, mashqlar va uy vazifasi mavjud."
+  },
+  "Each mock test contains ten server-validated objective exercises. Answers are never sent to the browser before submission.": {
+    "translation": "Har bir sinov testi server tomonidan tekshiriladigan o‘nta obyektiv mashqdan iborat. Javoblar yuborilishdan oldin brauzerga yuborilmaydi."
+  },
+  "English Academy": {
+    "translation": "Ingliz tili akademiyasi"
+  },
+  "English Academy Graduate": {
+    "translation": "Ingliz tili akademiyasi bitiruvchisi"
+  },
+  "English Academy navigation": {
+    "translation": "Ingliz tili akademiyasi navigatsiyasi"
+  },
+  "English Curriculum": {
+    "translation": "Ingliz tili o‘quv dasturi"
+  },
+  "English Dashboard": {
+    "translation": "Ingliz tili boshqaruv paneli"
+  },
+  "English Level": {
+    "translation": "Ingliz tili darajasi"
+  },
+  "English Mock Tests": {
+    "translation": "Ingliz tili sinov testlari"
+  },
+  "English Vocabulary": {
+    "translation": "Ingliz tili lug‘ati"
+  },
+  "English grammar lessons completed": {
+    "translation": "Tugatilgan ingliz tili grammatika darslari"
+  },
+  "English lessons completed": {
+    "translation": "Tugatilgan ingliz tili darslari"
+  },
+  "English lessons completed for graduation": {
+    "translation": "Bitirish uchun tugatilgan ingliz tili darslari"
+  },
+  "English reading lessons completed": {
+    "translation": "Tugatilgan ingliz tili o‘qish darslari"
+  },
+  "English rules and formulas": {
+    "translation": "Ingliz tili qoidalari va formulalari"
+  },
+  "English words learned": {
+    "translation": "O‘rganilgan inglizcha so‘zlar"
+  },
+  "English writing reflections": {
+    "translation": "Ingliz tili yozish mulohazalari"
+  },
+  "Every lesson is complete. Amazing work!": {
+    "translation": "Barcha darslar tugatildi. Ajoyib ish!"
+  },
+  "Every part of English, in one path": {
+    "translation": "Ingliz tilining barcha qismlari — bitta yo‘lda"
+  },
+  "Example": {
+    "translation": "Misol"
+  },
+  "Examples": {
+    "translation": "Misollar"
+  },
+  "Examples with Uzbek translations": {
+    "translation": "O‘zbekcha tarjimali misollar"
+  },
+  "Excellent": {
+    "translation": "Ajoyib"
+  },
+  "Exercise": {
+    "translation": "Mashq"
+  },
+  "Exercises": {
+    "translation": "Mashqlar"
+  },
+  "False": {
+    "translation": "Noto‘g‘ri"
+  },
+  "Finish five focused tasks today to protect your streak.": {
+    "translation": "Seriya saqlash uchun bugun beshta diqqat talab qiladigan vazifani tugating."
+  },
+  "First English Lesson": {
+    "translation": "Birinchi ingliz tili darsi"
+  },
+  "Five levels, fifteen courses, thirty units and sixty substantive lessons from A1 to C1.": {
+    "translation": "A1 dan C1 gacha besh daraja, o‘n besh kurs, o‘ttiz bo‘lim va oltmish mazmunga ega dars."
+  },
+  "Flashcards": {
+    "translation": "Kartochkalar"
+  },
+  "Flip card": {
+    "translation": "Kartochkani aylantirish"
+  },
+  "Formulas": {
+    "translation": "Formulalar"
+  },
+  "Full curriculum": {
+    "translation": "To‘liq o‘quv dasturi"
+  },
+  "Gapirish vazifasi": {
+    "translation": "Gapirish vazifasi"
+  },
+  "Good": {
+    "translation": "Yaxshi"
+  },
+  "Grammar Explorer": {
+    "translation": "Grammatika tadqiqotchisi"
+  },
+  "Grammar exercise %(index)s": {
+    "translation": "Grammatika mashqi %(index)s"
+  },
+  "Grammatika mashqi %(index)s": {
+    "translation": "Grammatika mashqi %(index)s"
+  },
+  "Hide transcript": {
+    "translation": "Transkriptni yashirish"
+  },
+  "Homework": {
+    "translation": "Uy vazifasi"
+  },
+  "Honest assessment": {
+    "translation": "Halol baholash"
+  },
+  "How mock tests work": {
+    "translation": "Sinov testlari qanday ishlaydi"
+  },
+  "I need more practice": {
+    "translation": "Men ko‘proq mashq qilishim kerak"
+  },
+  "I remembered it": {
+    "translation": "Eslab qoldim"
+  },
+  "IELTS Preparation": {
+    "translation": "IELTS tayyorgarligi"
+  },
+  "Introduction": {
+    "translation": "Kirish"
+  },
+  "Invalid JSON payload.": {
+    "translation": "Noto‘g‘ri JSON ma‘lumotlari."
+  },
+  "Invalid lesson submission.": {
+    "translation": "Noto‘g‘ri dars yuborish."
+  },
+  "Keep a seven-day English learning streak.": {
+    "translation": "Yetti kunlik ingliz tili o‘qish seriyasini saqlang."
+  },
+  "Last seven days": {
+    "translation": "So‘nggi yetti kun"
+  },
+  "Learn English with a complete A1 to C1 academy, server-validated exercises and honest progress tracking.": {
+    "translation": "A1 dan C1 gacha to‘liq akademiya, serverda tekshiriladigan mashqlar va halol natija kuzatuvi bilan ingliz tili o‘rganing."
+  },
+  "Learn words by category, hear their pronunciation in the browser, review them with spaced repetition and track learned, learning and difficult states.": {
+    "translation": "So‘zlarni toifa bo‘yicha o‘rganing, brauzerda talaffuzini tinglang, interval takrorlash bilan mashq qiling va holatni kuzating."
+  },
+  "Learned": {
+    "translation": "O‘rganildi"
+  },
+  "Learning": {
+    "translation": "O‘rganilmoqda"
+  },
+  "Learning language": {
+    "translation": "O‘qitish tili"
+  },
+  "Lesson": {
+    "translation": "Dars"
+  },
+  "Lesson complete! %(xp)s XP added.": {
+    "translation": "Dars tugatildi! %(xp)s XP qo‘shildi."
+  },
+  "Lesson exercises": {
+    "translation": "Dars mashqlari"
+  },
+  "Lesson map": {
+    "translation": "Dars xaritasi"
+  },
+  "Lessons": {
+    "translation": "Darslar"
+  },
+  "Level progress": {
+    "translation": "Daraja bo‘yicha natija"
+  },
+  "Level-based reading, listening, writing and speaking practice from A1 to C1, with original mock tests for every level.": {
+    "translation": "A1 dan C1 gacha darajaga asoslangan o‘qish, tinglash, yozish va gapirish mashqlari, har bir daraja uchun sinov testlari."
+  },
+  "Listening practice": {
+    "translation": "Tinglash amaliyoti"
+  },
+  "Listening script": {
+    "translation": "Tinglash matni"
+  },
+  "Longest streak": {
+    "translation": "Eng uzoq seriya"
+  },
+  "Lugat %(index)s: %(word)s": {
+    "translation": "Lugat %(index)s: %(word)s"
+  },
+  "Marked for more practice.": {
+    "translation": "Qo‘shimcha mashq uchun belgilandi."
+  },
+  "Mock Tests": {
+    "translation": "Sinov testlari"
+  },
+  "Mock test": {
+    "translation": "Sinov testi"
+  },
+  "Model answer": {
+    "translation": "Namuna javob"
+  },
+  "Model answer and checklist": {
+    "translation": "Namuna javob va tekshirish ro‘yxati"
+  },
+  "Move twenty English words to the learned status.": {
+    "translation": "Yigirma inglizcha so‘zni o‘rganildi holatiga o‘tkazing."
+  },
+  "My honest score": {
+    "translation": "Halol bahoyim"
+  },
+  "NOVA English Academy": {
+    "translation": "NOVA ingliz tili akademiyasi"
+  },
+  "Needs work": {
+    "translation": "Ishlash kerak"
+  },
+  "Negative": {
+    "translation": "Inkor"
+  },
+  "Network error. Please try again.": {
+    "translation": "Tarmoq xatosi. Iltimos, qayta urining."
+  },
+  "Next": {
+    "translation": "Keyingi"
+  },
+  "No scored exercises yet. Your best results will appear here.": {
+    "translation": "Hali baholangan mashqlar yo‘q. Eng yaxshi natijalaringiz bu yerda paydo bo‘ladi."
+  },
+  "Not started": {
+    "translation": "Boshlanmagan"
+  },
+  "Not yet": {
+    "translation": "Hali emas"
+  },
+  "O'qishni tushunish": {
+    "translation": "O‘qishni tushunish"
+  },
+  "O'zbekcha tushuntirish": {
+    "translation": "O‘zbekcha tushuntirish"
+  },
+  "Objective answers are validated by NOVA's server. Writing and speaking tasks show a model answer and checklist for your own review; there is no automated AI scoring.": {
+    "translation": "Obyektiv javoblar NOVA serveri tomonidan tekshiriladi. Yozish va gapirish vazifalarida namuna javob va o‘zingiz tekshirish uchun ro‘yxat ko‘rsatiladi; sun’iy intellekt tomonidan avtomatik baholash yo‘q."
+  },
+  "One timed, mixed-skill test for each CEFR level. Every answer is checked by the NOVA server before it counts.": {
+    "translation": "Har bir CEFR darajasi uchun vaqtga ega aralash ko‘nikma testi. Har bir javob hisoblanishdan oldin NOVA serveri tomonidan tekshiriladi."
+  },
+  "Open course": {
+    "translation": "Kursni ochish"
+  },
+  "Open daily practice": {
+    "translation": "Kundalik mashqni ochish"
+  },
+  "Open lesson": {
+    "translation": "Darsni ochish"
+  },
+  "Open section": {
+    "translation": "Bo‘limni ochish"
+  },
+  "Open test": {
+    "translation": "Testni ochish"
+  },
+  "Open unit": {
+    "translation": "Mavzuni ochish"
+  },
+  "Original practice tasks for all four IELTS skill areas. Objective answers are checked on the server; writing and speaking use model answers and structured self-assessment.": {
+    "translation": "IELTS ning to‘rtta ko‘nikma sohasi uchun original mashqlar. Obyektiv javoblar serverda tekshiriladi; yozish va gapirish uchun namuna javoblar va tuzilgan o‘z-o‘zini baholash ishlatiladi."
+  },
+  "Overall curriculum progress": {
+    "translation": "Umumiy o‘quv dasturi natijasi"
+  },
+  "Play audio": {
+    "translation": "Ovozni ijro etish"
+  },
+  "Positive": {
+    "translation": "Ijobiy"
+  },
+  "Positive, negative and question forms": {
+    "translation": "Ijobiy, inkor va so‘roq shakllari"
+  },
+  "Practice": {
+    "translation": "Amaliyot"
+  },
+  "Practice after the lesson": {
+    "translation": "Darsdan keyingi mashq"
+  },
+  "Practice task": {
+    "translation": "Amaliy vazifa"
+  },
+  "Pronounce": {
+    "translation": "Talaffuz qilish"
+  },
+  "Question": {
+    "translation": "So‘roq"
+  },
+  "Questions": {
+    "translation": "Savollar"
+  },
+  "Quiz scores": {
+    "translation": "Test natijalari"
+  },
+  "Reading Master": {
+    "translation": "O‘qish ustasi"
+  },
+  "Reading comprehension": {
+    "translation": "O‘qishni tushunish"
+  },
+  "Reading passage": {
+    "translation": "O‘qish matni"
+  },
+  "Recent achievements": {
+    "translation": "So‘nggi yutuqlar"
+  },
+  "Remembered": {
+    "translation": "Eslab qoldim"
+  },
+  "Reset order": {
+    "translation": "Tartibni tiklash"
+  },
+  "Review accuracy": {
+    "translation": "Takrorlash to‘g‘riligi"
+  },
+  "Review again": {
+    "translation": "Qayta ko‘rib chiqish"
+  },
+  "Review vocabulary": {
+    "translation": "Lug‘atni takrorlash"
+  },
+  "Reviewed correctly.": {
+    "translation": "To‘g‘ri takrorlandi."
+  },
+  "Right": {
+    "translation": "To‘g‘ri"
+  },
+  "Rules": {
+    "translation": "Qoidalar"
+  },
+  "Rules and formulas": {
+    "translation": "Qoidalar va formulalar"
+  },
+  "Satisfactory": {
+    "translation": "Qoniqarli"
+  },
+  "Save five English writing self-assessments.": {
+    "translation": "Beshta ingliz tili yozish o‘z-o‘zini baholashini saqlang."
+  },
+  "Save self-assessment": {
+    "translation": "O‘z-o‘zini baholashni saqlash"
+  },
+  "Saved previously.": {
+    "translation": "Oldin saqlangan."
+  },
+  "See all mock tests": {
+    "translation": "Barcha sinov testlarini ko‘rish"
+  },
+  "See exactly where you are, what you finished today and which lesson comes next.": {
+    "translation": "Joriy darajangizni, bugun tugatgan ishlaringizni va keyingi darsingizni aniq ko‘ring."
+  },
+  "Select an answer before checking.": {
+    "translation": "Tekshirishdan oldin javob tanlang."
+  },
+  "Self-assessment saved.": {
+    "translation": "O‘z-o‘zini baholash saqlandi."
+  },
+  "Self-check: tick what you completed": {
+    "translation": "O‘zini tekshirish: bajarganlaringizni belgilang"
+  },
+  "Seven-Day Streak": {
+    "translation": "Yetti kunlik seriya"
+  },
+  "Show transcript": {
+    "translation": "Transkriptni ko‘rsatish"
+  },
+  "Skill balance": {
+    "translation": "Ko‘nikma muvozanati"
+  },
+  "Skill coverage": {
+    "translation": "Ko‘nikmalar qamrovi"
+  },
+  "Speaking": {
+    "translation": "Gapirish"
+  },
+  "Speaking prompt": {
+    "translation": "Gapirish vazifasi"
+  },
+  "Speaking task": {
+    "translation": "Gapirish vazifasi"
+  },
+  "Start test": {
+    "translation": "Testni boshlash"
+  },
+  "Stop audio": {
+    "translation": "Ovozni to‘xtatish"
+  },
+  "Structures": {
+    "translation": "Tuzilmalar"
+  },
+  "Suggested time": {
+    "translation": "Tavsiya etilgan vaqt"
+  },
+  "Tap a card to reveal the translation. Then mark how well you remembered it.": {
+    "translation": "Tarjimani ko‘rish uchun kartochkaga bosing. Keyin qanchalik yaxshi eslaganingizni belgilang."
+  },
+  "Tap the words in the correct order": {
+    "translation": "So‘zlarni to‘g‘ri tartibda bosing"
+  },
+  "Task saved.": {
+    "translation": "Vazifa saqlandi."
+  },
+  "Ten vocabulary words, five grammar exercises, reading, listening, three writing tasks and one speaking prompt. Each task saves independently.": {
+    "translation": "O‘n lug‘at so‘zi, besh grammatika mashqi, o‘qish, tinglash, uch yozish va bitta gapirish vazifasi. Har bir vazifa alohida saqlanadi."
+  },
+  "The course language is English. Uzbek explanations are provided to help you understand each rule.": {
+    "translation": "Kurs tili ingliz tili. Har bir qoidani tushunishingiz uchun o‘zbekcha tushuntirishlar berilgan."
+  },
+  "This lesson was already completed.": {
+    "translation": "Bu dars oldin tugatilgan."
+  },
+  "This task is not part of today's plan.": {
+    "translation": "Bu vazifa bugungi rejaga kirmaydi."
+  },
+  "This week": {
+    "translation": "Bu hafta"
+  },
+  "Tinglash amaliyoti": {
+    "translation": "Tinglash amaliyoti"
+  },
+  "Today's English plan": {
+    "translation": "Bugungi ingliz tili rejasi"
+  },
+  "Today's vocabulary quiz": {
+    "translation": "Bugungi lug‘at testi"
+  },
+  "Topic introduction": {
+    "translation": "Mavzu bilan tanishish"
+  },
+  "Tracked words": {
+    "translation": "Kuzatilayotgan so‘zlar"
+  },
+  "True": {
+    "translation": "To‘g‘ri"
+  },
+  "Try again.": {
+    "translation": "Qayta urining."
+  },
+  "Unit": {
+    "translation": "Bo‘lim"
+  },
+  "Units": {
+    "translation": "Bo‘limlar"
+  },
+  "Unknown English course.": {
+    "translation": "Noma’lum ingliz tili kursi."
+  },
+  "Unknown English lesson.": {
+    "translation": "Noma’lum ingliz tili darsi."
+  },
+  "Unknown English level.": {
+    "translation": "Noma’lum ingliz tili darajasi."
+  },
+  "Unknown English unit.": {
+    "translation": "Noma’lum ingliz tili bo‘limi."
+  },
+  "Unknown lesson.": {
+    "translation": "Noma’lum dars."
+  },
+  "Unknown mock test.": {
+    "translation": "Noma’lum sinov testi."
+  },
+  "Unknown objective exercise.": {
+    "translation": "Noma’lum obyektiv mashq."
+  },
+  "Unknown preparation area.": {
+    "translation": "Noma’lum tayyorgarlik sohasi."
+  },
+  "Unknown preparation section.": {
+    "translation": "Noma’lum tayyorgarlik bo‘limi."
+  },
+  "Unknown prompt.": {
+    "translation": "Noma’lum vazifa."
+  },
+  "Unknown reflection type.": {
+    "translation": "Noma’lum mulohaza turi."
+  },
+  "Unknown vocabulary status.": {
+    "translation": "Noma’lum lug‘at holati."
+  },
+  "Unknown vocabulary word.": {
+    "translation": "Noma’lum lug‘at so‘zi."
+  },
+  "Uzbek": {
+    "translation": "O‘zbekcha"
+  },
+  "Uzbek guidance": {
+    "translation": "O‘zbekcha yo‘riqnoma"
+  },
+  "View level": {
+    "translation": "Darajani ko‘rish"
+  },
+  "Vocabulary": {
+    "translation": "Lug‘at"
+  },
+  "Vocabulary %(index)s: %(word)s": {
+    "translation": "Lug‘at %(index)s: %(word)s"
+  },
+  "Vocabulary Builder": {
+    "translation": "Lug‘at yaratuvchisi"
+  },
+  "Vocabulary progress": {
+    "translation": "Lug‘at bo‘yicha natija"
+  },
+  "Vocabulary trainer": {
+    "translation": "Lug‘at mashqlari"
+  },
+  "Weekly learning statistics": {
+    "translation": "Haftalik o‘qish statistikasi"
+  },
+  "What you said": {
+    "translation": "Aytganlaringiz"
+  },
+  "Why": {
+    "translation": "Sababi"
+  },
+  "Write or describe your response here...": {
+    "translation": "Javobingizni bu yerga yozing yoki tasvirlang..."
+  },
+  "Write the answers in order, separated by commas": {
+    "translation": "Javoblarni tartib bo‘yicha, vergul bilan ajratib yozing"
+  },
+  "Write your response before saving.": {
+    "translation": "Saqlashdan oldin javobingizni yozing."
+  },
+  "Writing": {
+    "translation": "Yozish"
+  },
+  "Writing Progress": {
+    "translation": "Yozish bo‘yicha taraqqiyot"
+  },
+  "Writing task": {
+    "translation": "Yozish vazifasi"
+  },
+  "Writing task %(index)s": {
+    "translation": "Yozish vazifasi %(index)s"
+  },
+  "Wrong": {
+    "translation": "Noto‘g‘ri"
+  },
+  "Your English learning dashboard": {
+    "translation": "Ingliz tili o‘qish boshqaruv panelingiz"
+  },
+  "Your answer": {
+    "translation": "Javobingiz"
+  },
+  "Your response was saved.": {
+    "translation": "Javobingiz saqlandi."
+  },
+  "Your written answer": {
+    "translation": "Yozgan javobingiz"
+  },
+  "Yozish vazifasi %(index)s": {
+    "translation": "Yozish vazifasi %(index)s"
+  },
+  "cards": {
+    "translation": "kartochka"
+  },
+  "catalog words": {
+    "translation": "katalog so‘zlari"
+  },
+  "consecutive days": {
+    "translation": "ketma-ket kun"
+  },
+  "consecutive study days": {
+    "translation": "ketma-ket o‘qish kunlari"
+  },
+  "earned from today's tasks": {
+    "translation": "bugungi vazifalardan olingan"
+  },
+  "exercises": {
+    "translation": "mashqlar"
+  },
+  "in catalog": {
+    "translation": "katalogda"
+  },
+  "lessons": {
+    "translation": "darslar"
+  },
+  "lessons completed": {
+    "translation": "dars tugatildi"
+  },
+  "min": {
+    "translation": "min"
+  },
+  "of": {
+    "translation": "dan"
+  },
+  "pts": {
+    "translation": "ball"
+  },
+  "tasks completed today": {
+    "translation": "bugun tugatilgan vazifalar"
+  },
+  "words": {
+    "translation": "so‘z"
+  },
+  "words due for review": {
+    "translation": "takrorlash navbati kelgan so‘zlar"
+  },
+  "words learned": {
+    "translation": "so‘z o‘rganildi"
+  },
+  "A snapshot of your adaptive placement result based on server-checked answers.": {
+    "translation": "Server tomonidan tekshirilgan javoblarga asoslangan moslashuvchan joylashtirish natijangizning qisqacha ko‘rinishi."
+  },
+  "Academy progress": {
+    "translation": "Ingliz tili akademiyasidagi taraqqiyot"
+  },
+  "Access": {
+    "translation": "Kirish"
+  },
+  "Adaptive Placement": {
+    "translation": "Moslashuvchan joylashtirish"
+  },
+  "Adaptive scoring": {
+    "translation": "Moslashuvchan baholash"
+  },
+  "After practice": {
+    "translation": "Mashqdan keyin"
+  },
+  "All grammar topics": {
+    "translation": "Barcha grammatika mavzulari"
+  },
+  "Also accepted": {
+    "translation": "Ham qabul qilinadi"
+  },
+  "An original adaptive estimate of your current level, built from the NOVA question bank.": {
+    "translation": "NOVA savollar banki asosida tuzilgan, joriy darajangizning original moslashuvchan bahosi."
+  },
+  "Answer": {
+    "translation": "Javob"
+  },
+  "Answer explanations": {
+    "translation": "Javob izohlari"
+  },
+  "Answer guidance": {
+    "translation": "Javob bo‘yicha yo‘riqnoma"
+  },
+  "Answer the remaining objective exercises first.": {
+    "translation": "Avval qolgan obyektiv mashqlarga javob bering."
+  },
+  "Answer this lesson's objective exercises before completing it.": {
+    "translation": "Darsni yakunlashdan oldin uning obyektiv mashqlariga javob bering."
+  },
+  "Answer-key-free practice": {
+    "translation": "Javob kaliti berilmagan mashq"
+  },
+  "Any listening playback in this test is synthesized browser speech generated from a transcript; there is no real audio recording.": {
+    "translation": "Ushbu testdagi tinglash ijrosi transkriptdan yaratilgan brauzer sintezli nutqidir; haqiqiy audio yozuv mavjud emas."
+  },
+  "Any microphone recording you make in the speaking lab stays in this browser and is discarded when you leave the page. It is never uploaded.": {
+    "translation": "Gapirish laboratoriyasida mikrofon yordamida yozgan yozuvingiz faqat ushbu brauzerda qoladi va sahifadan chiqqaningizda o‘chiriladi. U hech qachon yuklanmaydi."
+  },
+  "Attempts": {
+    "translation": "Urinishlar"
+  },
+  "Audio notice": {
+    "translation": "Audio haqida ogohlantirish"
+  },
+  "Back to dashboard": {
+    "translation": "Boshqaruv paneliga qaytish"
+  },
+  "Back to placement": {
+    "translation": "Joylashtirishga qaytish"
+  },
+  "Band 6": {
+    "translation": "6-diapazon"
+  },
+  "Band 7": {
+    "translation": "7-diapazon"
+  },
+  "Band 8": {
+    "translation": "8-diapazon"
+  },
+  "Band descriptors": {
+    "translation": "Diapazon tavsiflari"
+  },
+  "Breakdown": {
+    "translation": "Tafsilotlar"
+  },
+  "CEFR level": {
+    "translation": "CEFR darajasi"
+  },
+  "Case": {
+    "translation": "Kelishik"
+  },
+  "Check": {
+    "translation": "Tekshirish"
+  },
+  "Check answers only": {
+    "translation": "Faqat javoblarni tekshirish"
+  },
+  "Choose an answer before reviewing this word.": {
+    "translation": "Bu so‘zni ko‘rib chiqishdan oldin javob tanlang."
+  },
+  "Choose the Uzbek meaning of “%(word)s”.": {
+    "translation": "“%(word)s” so‘zining o‘zbekcha ma’nosini tanlang."
+  },
+  "Correct answers": {
+    "translation": "To‘g‘ri javoblar"
+  },
+  "Correct retries": {
+    "translation": "To‘g‘ri qayta urinishlar"
+  },
+  "Criterion": {
+    "translation": "Mezon"
+  },
+  "Deep dive": {
+    "translation": "Chuqur o‘rganish"
+  },
+  "Description": {
+    "translation": "Tavsif"
+  },
+  "Detailed explanation in Uzbek": {
+    "translation": "O‘zbek tilida batafsil tushuntirish"
+  },
+  "Difficult word": {
+    "translation": "Qiyin so‘z"
+  },
+  "Difficulty range": {
+    "translation": "Qiyinlik oralig‘i"
+  },
+  "Each task gives you original prompts, model answers, vocabulary, a paragraph plan and a transparent rubric. Your submission is an honest self-assessment; NOVA does not claim AI essay grading.": {
+    "translation": "Har bir vazifada original topshiriqlar, namuna javoblar, lug‘at, abzats rejasi va shaffof baholash mezonlari berilgan. Siz topshirgan ish halol o‘z-o‘zini baholashdir; NOVA AI tomonidan insho baholanganligini da’vo qilmaydi."
+  },
+  "English Analytics": {
+    "translation": "Ingliz tili analitikasi"
+  },
+  "English placement estimate": {
+    "translation": "Ingliz tili bo‘yicha daraja bahosi"
+  },
+  "English rules": {
+    "translation": "Ingliz tili qoidalari"
+  },
+  "Essay editor": {
+    "translation": "Insho muharriri"
+  },
+  "Estimated level": {
+    "translation": "Taxminiy daraja"
+  },
+  "Every item below comes from a real, server-checked incorrect answer. Review the explanation and retry the lesson.": {
+    "translation": "Quyidagi har bir band haqiqiy, server tomonidan tekshirilgan noto‘g‘ri javobdan olingan. Tushuntirishni ko‘rib chiqing va darsni qaytadan bajaring."
+  },
+  "Every metric below is calculated from your recorded attempts, reviews and submissions.": {
+    "translation": "Quyidagi barcha ko‘rsatkichlar qayd etilgan urinishlaringiz, takrorlashlaringiz va topshirishlaringiz asosida hisoblanadi."
+  },
+  "Exam task": {
+    "translation": "Imtihon vazifasi"
+  },
+  "Exceptions": {
+    "translation": "Istisnolar"
+  },
+  "Exceptions and special cases": {
+    "translation": "Istisnolar va alohida hollar"
+  },
+  "Explanation": {
+    "translation": "Tushuntirish"
+  },
+  "Extended homework": {
+    "translation": "Kengaytirilgan uy vazifasi"
+  },
+  "Focus": {
+    "translation": "Diqqat markazi"
+  },
+  "Follow-up questions": {
+    "translation": "Qo‘shimcha savollar"
+  },
+  "Follow-ups": {
+    "translation": "Qo‘shimchalar"
+  },
+  "Form": {
+    "translation": "Shakl"
+  },
+  "Formula reference": {
+    "translation": "Formula ma’lumotnomasi"
+  },
+  "Formula table": {
+    "translation": "Formulalar jadvali"
+  },
+  "Full result": {
+    "translation": "To‘liq natija"
+  },
+  "Grammar": {
+    "translation": "Grammatika"
+  },
+  "Grammar Master": {
+    "translation": "Grammatika ustasi"
+  },
+  "Grammar mastery": {
+    "translation": "Grammatikani o‘zlashtirish"
+  },
+  "Grammar mastery progress": {
+    "translation": "Grammatikani o‘zlashtirish taraqqiyoti"
+  },
+  "Grammar topic": {
+    "translation": "Grammatika mavzusi"
+  },
+  "History": {
+    "translation": "Tarix"
+  },
+  "How this lab works": {
+    "translation": "Bu laboratoriya qanday ishlaydi"
+  },
+  "How to read this result": {
+    "translation": "Bu natijani qanday o‘qish kerak"
+  },
+  "I focused on the task prompt": {
+    "translation": "Vazifa topshirig‘iga diqqat qaratdim"
+  },
+  "I reviewed the model and feedback": {
+    "translation": "Namunaviy javob va fikr-mulohazalarni ko‘rib chiqdim"
+  },
+  "Important": {
+    "translation": "Muhim"
+  },
+  "Improvement summary": {
+    "translation": "Yaxshilanishlar xulosasi"
+  },
+  "In progress": {
+    "translation": "Jarayonda"
+  },
+  "Incorrect": {
+    "translation": "Noto‘g‘ri"
+  },
+  "Instructions": {
+    "translation": "Ko‘rsatmalar"
+  },
+  "Invalid daily task target.": {
+    "translation": "Kundalik vazifa maqsadi noto‘g‘ri."
+  },
+  "Invalid daily task.": {
+    "translation": "Kundalik vazifa noto‘g‘ri."
+  },
+  "Invalid placement session.": {
+    "translation": "Joylashtirish seansi noto‘g‘ri."
+  },
+  "Last practiced": {
+    "translation": "Oxirgi mashq qilingan"
+  },
+  "Learn from your mistakes": {
+    "translation": "Xatolaringizdan o‘rganing"
+  },
+  "Learning streak": {
+    "translation": "O‘rganish seriyasi"
+  },
+  "Lessons completed": {
+    "translation": "Tugatilgan darslar"
+  },
+  "Limits": {
+    "translation": "Cheklovlar"
+  },
+  "Listening": {
+    "translation": "Tinglash"
+  },
+  "Listening focus": {
+    "translation": "Tinglashga e’tibor"
+  },
+  "Listening playback here is synthesized browser speech from a transcript, not a real recording.": {
+    "translation": "Bu yerda tinglash ijrosi transkriptdan yaratilgan brauzer sintezli nutqidir, haqiqiy yozuv emas."
+  },
+  "Listening practice uses browser-generated (synthesized) speech built from a transcript, clearly labelled": {
+    "translation": "Tinglash amaliyotida transkriptdan yaratilgan, aniq belgilangan brauzer sintezli nutqi ishlatiladi"
+  },
+  "Listening tasks": {
+    "translation": "Tinglash vazifalari"
+  },
+  "Local recording practice": {
+    "translation": "Mahalliy yozib olish mashqi"
+  },
+  "Local recording, synthesized listening": {
+    "translation": "Mahalliy yozuv, sintezlangan tinglash"
+  },
+  "Master every grammar topic with level-based practice, transparent mastery rules and prerequisite tracking.": {
+    "translation": "Darajaga asoslangan mashqlar, shaffof o‘zlashtirish qoidalari va old shartlarni kuzatish orqali har bir grammatika mavzusini o‘zlashtiring."
+  },
+  "Mastered": {
+    "translation": "O‘zlashtirilgan"
+  },
+  "Mastery is calculated only from correct, server-checked practice attempts.": {
+    "translation": "O‘zlashtirish faqat server tomonidan tekshirilgan to‘g‘ri mashq urinishlaridan hisoblanadi."
+  },
+  "Mastery score": {
+    "translation": "O‘zlashtirish balli"
+  },
+  "Maximum score": {
+    "translation": "Eng yuqori ball"
+  },
+  "Minimum practice levels": {
+    "translation": "Minimal mashq darajalari"
+  },
+  "Mistake Review": {
+    "translation": "Xatolarni ko‘rib chiqish"
+  },
+  "Mistake review": {
+    "translation": "Xatolarni ko‘rib chiqish"
+  },
+  "Mistakes": {
+    "translation": "Xatolar"
+  },
+  "Model answer, rubric and checks": {
+    "translation": "Namuna javob, baholash mezonlari va tekshiruvlar"
+  },
+  "Model response": {
+    "translation": "Namuna javob"
+  },
+  "Next steps": {
+    "translation": "Keyingi qadamlar"
+  },
+  "No grammar attempts recorded yet.": {
+    "translation": "Hali grammatika bo‘yicha urinishlar qayd etilmagan."
+  },
+  "No grammar topics are available yet.": {
+    "translation": "Hali grammatika mavzulari mavjud emas."
+  },
+  "No listening tasks are available yet.": {
+    "translation": "Hali tinglash vazifalari mavjud emas."
+  },
+  "No mistakes recorded yet. Your reviewed errors will appear here.": {
+    "translation": "Hali xatolar qayd etilmagan. Ko‘rib chiqilgan xatolaringiz bu yerda paydo bo‘ladi."
+  },
+  "No paragraph plan for this task.": {
+    "translation": "Bu vazifa uchun abzats rejasi yo‘q."
+  },
+  "No placement estimate yet.": {
+    "translation": "Hali daraja bahosi yo‘q."
+  },
+  "No retries recorded yet.": {
+    "translation": "Hali qayta urinishlar qayd etilmagan."
+  },
+  "No revision areas flagged yet. Keep practising to reveal them.": {
+    "translation": "Hali takrorlash kerak bo‘lgan sohalar belgilanmagan. Ularni aniqlash uchun mashq qilishda davom eting."
+  },
+  "No skill breakdown was recorded for this session.": {
+    "translation": "Bu seans uchun ko‘nikmalar bo‘yicha tafsilotlar qayd etilmagan."
+  },
+  "No speaking tasks are available yet.": {
+    "translation": "Hali gapirish vazifalari mavjud emas."
+  },
+  "No vocabulary suggestions for this task.": {
+    "translation": "Bu vazifa uchun lug‘at takliflari yo‘q."
+  },
+  "No writing self-assessments saved yet.": {
+    "translation": "Hali yozish bo‘yicha o‘z-o‘zini baholashlar saqlanmagan."
+  },
+  "No writing tasks are available yet.": {
+    "translation": "Hali yozish vazifalari mavjud emas."
+  },
+  "Not yet mastered": {
+    "translation": "Hali o‘zlashtirilmagan"
+  },
+  "Open": {
+    "translation": "Ochish"
+  },
+  "Open mistakes": {
+    "translation": "Xatolarni ochish"
+  },
+  "Open task": {
+    "translation": "Vazifani ochish"
+  },
+  "Open these notes only after you have attempted the exercises.": {
+    "translation": "Bu izohlarni faqat mashqlarni bajarganingizdan keyin oching."
+  },
+  "Open these notes only after you have tried the exercises above.": {
+    "translation": "Bu izohlarni faqat yuqoridagi mashqlarni sinab ko‘rganingizdan keyin oching."
+  },
+  "Open topic": {
+    "translation": "Mavzuni ochish"
+  },
+  "Overall mastery": {
+    "translation": "Umumiy o‘zlashtirish"
+  },
+  "Paragraph plan": {
+    "translation": "Abzats rejasi"
+  },
+  "Part": {
+    "translation": "Qism"
+  },
+  "Pattern": {
+    "translation": "Tuzilma"
+  },
+  "Placement": {
+    "translation": "Joylashtirish"
+  },
+  "Placement Result": {
+    "translation": "Joylashtirish natijasi"
+  },
+  "Placement estimate": {
+    "translation": "Daraja bahosi"
+  },
+  "Placement score": {
+    "translation": "Joylashtirish balli"
+  },
+  "Plan, draft and review original writing tasks with model answers and transparent rubrics. NOVA does not pretend to grade essays with AI.": {
+    "translation": "Original yozish vazifalarini rejalashtiring, qoralama yozing va namuna javoblar hamda shaffof mezonlar bilan ko‘rib chiqing. NOVA insholarni AI bilan baholayotgandek ko‘rsatmaydi."
+  },
+  "Plan, draft, review": {
+    "translation": "Rejalashtir, yoz, tekshir"
+  },
+  "Play synthesized speech": {
+    "translation": "Sintezlangan nutqni ijro etish"
+  },
+  "Playback is synthesized browser speech from a transcript, not a real recording.": {
+    "translation": "Ijro transkriptdan olingan brauzer sintezli nutqidir, haqiqiy yozuv emas."
+  },
+  "Practice after this topic": {
+    "translation": "Bu mavzudan keyingi mashq"
+  },
+  "Practice with original prompts and model responses. Listening uses clearly labelled browser-generated speech from transcripts; recording stays local to your browser.": {
+    "translation": "Original topshiriqlar va namuna javoblar bilan mashq qiling. Tinglashda aniq belgilangan, transkriptlardan yaratilgan brauzer nutqi ishlatiladi; yozuv faqat brauzeringizda qoladi."
+  },
+  "Prerequisites": {
+    "translation": "Old shartlar"
+  },
+  "Previous attempts": {
+    "translation": "Oldingi urinishlar"
+  },
+  "Previous placement estimates": {
+    "translation": "Oldingi daraja baholari"
+  },
+  "Privacy and audio": {
+    "translation": "Maxfiylik va audio"
+  },
+  "Progress": {
+    "translation": "Taraqqiyot"
+  },
+  "Prompt": {
+    "translation": "Topshiriq"
+  },
+  "Quiz accuracy": {
+    "translation": "Viktorina to‘g‘riligi"
+  },
+  "Read the transcript": {
+    "translation": "Transkriptni o‘qing"
+  },
+  "Real progress": {
+    "translation": "Haqiqiy taraqqiyot"
+  },
+  "Recent writing history": {
+    "translation": "So‘nggi yozish tarixi"
+  },
+  "Recorder": {
+    "translation": "Yozib oluvchi"
+  },
+  "Recorder is ready.": {
+    "translation": "Yozib oluvchi tayyor."
+  },
+  "Recording stays in this browser and is discarded when you leave.": {
+    "translation": "Yozuv ushbu brauzerda qoladi va siz chiqib ketganingizda o‘chiriladi."
+  },
+  "Reference": {
+    "translation": "Ma‘lumotnoma"
+  },
+  "Required accuracy": {
+    "translation": "Talab qilinadigan to‘g‘rilik"
+  },
+  "Required correct attempts": {
+    "translation": "Talab qilinadigan to‘g‘ri urinishlar"
+  },
+  "Resolved": {
+    "translation": "Hal qilingan"
+  },
+  "Response": {
+    "translation": "Javob"
+  },
+  "Result": {
+    "translation": "Natija"
+  },
+  "Retention split": {
+    "translation": "Eslab qolish taqsimoti"
+  },
+  "Retries": {
+    "translation": "Qayta urinishlar"
+  },
+  "Retry": {
+    "translation": "Qayta urinish"
+  },
+  "Retry history": {
+    "translation": "Qayta urinishlar tarixi"
+  },
+  "Retry this lesson": {
+    "translation": "Bu darsni qayta bajaring"
+  },
+  "Reveal": {
+    "translation": "Ko‘rsatish"
+  },
+  "Review mistakes": {
+    "translation": "Xatolarni ko‘rib chiqish"
+  },
+  "Review queue": {
+    "translation": "Ko‘rib chiqish navbati"
+  },
+  "Revision areas": {
+    "translation": "Takrorlash sohalari"
+  },
+  "Rubric": {
+    "translation": "Baholash mezonlari"
+  },
+  "Save your reflection": {
+    "translation": "Mulohazangizni saqlang"
+  },
+  "Score bands": {
+    "translation": "Ball diapazonlari"
+  },
+  "Script": {
+    "translation": "Matn"
+  },
+  "Section": {
+    "translation": "Bo‘lim"
+  },
+  "Self reported": {
+    "translation": "O‘zi xabar bergan"
+  },
+  "Self-assessment": {
+    "translation": "O‘z-o‘zini baholash"
+  },
+  "Server checked": {
+    "translation": "Server tekshirgan"
+  },
+  "Session": {
+    "translation": "Seans"
+  },
+  "Show model answer": {
+    "translation": "Namuna javobni ko‘rsatish"
+  },
+  "Skill scores": {
+    "translation": "Ko‘nikma ballari"
+  },
+  "Skills measured": {
+    "translation": "O‘lchanadigan ko‘nikmalar"
+  },
+  "Speaking & Listening Lab": {
+    "translation": "Gapirish va tinglash laboratoriyasi"
+  },
+  "Speaking Lab": {
+    "translation": "Gapirish laboratoriyasi"
+  },
+  "Speaking tasks": {
+    "translation": "Gapirish vazifalari"
+  },
+  "Start placement estimate": {
+    "translation": "Daraja bahosini boshlash"
+  },
+  "Start recording": {
+    "translation": "Yozib olishni boshlash"
+  },
+  "Started": {
+    "translation": "Boshlandi"
+  },
+  "Status": {
+    "translation": "Holat"
+  },
+  "Still open": {
+    "translation": "Hali ochiq"
+  },
+  "Stop recording": {
+    "translation": "Yozib olishni to‘xtatish"
+  },
+  "Strong": {
+    "translation": "Kuchli"
+  },
+  "Submit test": {
+    "translation": "Testni topshirish"
+  },
+  "Summary": {
+    "translation": "Xulosa"
+  },
+  "Synthesized browser speech": {
+    "translation": "Brauzerda sintezlangan nutq"
+  },
+  "Take placement": {
+    "translation": "Darajani aniqlash testini topshirish"
+  },
+  "Task instructions": {
+    "translation": "Vazifa ko‘rsatmalari"
+  },
+  "Tasks": {
+    "translation": "Vazifalar"
+  },
+  "There is no real audio file or human recording.": {
+    "translation": "Haqiqiy audio fayl yoki inson yozuvi mavjud emas."
+  },
+  "There is no real audio recording. Playback is generated in your browser from the transcript shown below.": {
+    "translation": "Haqiqiy audio yozuv yo‘q. Ijro quyida ko‘rsatilgan transkriptdan brauzeringizda yaratiladi."
+  },
+  "There is no real audio recording; playback is generated in your browser from a transcript.": {
+    "translation": "Haqiqiy audio yozuv yo‘q; ijro transkriptdan brauzeringizda yaratiladi."
+  },
+  "This is an honest self-assessment. NOVA does not claim AI grading for writing or speaking.": {
+    "translation": "Bu halol o‘z-o‘zini baholash. NOVA yozish yoki gapirish uchun AI baholashini da’vo qilmaydi."
+  },
+  "This is an original NOVA estimate, not an official CEFR certificate.": {
+    "translation": "Bu NOVAning original bahosi, rasmiy CEFR sertifikati emas."
+  },
+  "This is not an official certificate": {
+    "translation": "Bu rasmiy sertifikat emas"
+  },
+  "This lab is not available.": {
+    "translation": "Bu laboratoriya mavjud emas."
+  },
+  "This placement session is not available.": {
+    "translation": "Bu joylashtirish seansi mavjud emas."
+  },
+  "This placement test is an original adaptive estimate created by NOVA. It is not an official CEFR certificate, not an internationally recognised score, and not a substitute for a teacher's assessment.": {
+    "translation": "Ushbu joylashtirish testi NOVA tomonidan yaratilgan original moslashuvchan bahodir. U rasmiy CEFR sertifikati, xalqaro e’tirof etilgan ball yoki o‘qituvchi bahosining o‘rnini bosuvchi vosita emas."
+  },
+  "This reward does not match the submitted exercise.": {
+    "translation": "Bu mukofot topshirilgan mashqqa mos kelmaydi."
+  },
+  "This reward does not match the submitted task.": {
+    "translation": "Bu mukofot topshirilgan vazifaga mos kelmaydi."
+  },
+  "This reward does not match the submitted word.": {
+    "translation": "Bu mukofot topshirilgan so‘zga mos kelmaydi."
+  },
+  "This topic has no prerequisites.": {
+    "translation": "Bu mavzuning old shartlari yo‘q."
+  },
+  "Time remaining": {
+    "translation": "Qolgan vaqt"
+  },
+  "Time spent": {
+    "translation": "Sarflangan vaqt"
+  },
+  "Topic details": {
+    "translation": "Mavzu tafsilotlari"
+  },
+  "Topic mastery": {
+    "translation": "Mavzuni o‘zlashtirish"
+  },
+  "Topic mastery score": {
+    "translation": "Mavzu bo‘yicha o‘zlashtirish balli"
+  },
+  "Topic summary": {
+    "translation": "Mavzu xulosasi"
+  },
+  "Topic vocabulary": {
+    "translation": "Mavzu lug‘ati"
+  },
+  "Topics mastered": {
+    "translation": "O‘zlashtirilgan mavzular"
+  },
+  "Total recorded": {
+    "translation": "Jami qayd etilgan"
+  },
+  "Tracked retries": {
+    "translation": "Kuzatilgan qayta urinishlar"
+  },
+  "Transcript": {
+    "translation": "Transkript"
+  },
+  "Translation": {
+    "translation": "Tarjima"
+  },
+  "Unknown exam task.": {
+    "translation": "Noma’lum imtihon vazifasi."
+  },
+  "Unknown grammar topic.": {
+    "translation": "Noma’lum grammatika mavzusi."
+  },
+  "Unknown lab task.": {
+    "translation": "Noma’lum laboratoriya vazifasi."
+  },
+  "Unknown lab type.": {
+    "translation": "Noma’lum laboratoriya turi."
+  },
+  "Unknown placement question.": {
+    "translation": "Noma’lum joylashtirish savoli."
+  },
+  "Unknown placement result.": {
+    "translation": "Noma’lum joylashtirish natijasi."
+  },
+  "Unknown writing task.": {
+    "translation": "Noma’lum yozish vazifasi."
+  },
+  "Usage notes": {
+    "translation": "Foydalanish bo‘yicha izohlar"
+  },
+  "View result": {
+    "translation": "Natijani ko‘rish"
+  },
+  "Weak": {
+    "translation": "Zaif"
+  },
+  "What did you do well and what will you improve?": {
+    "translation": "Nimani yaxshi qildingiz va nimani yaxshilaysiz?"
+  },
+  "What this estimate cannot tell you": {
+    "translation": "Bu baho sizga nima deya olmaydi"
+  },
+  "What went well and what will you improve?": {
+    "translation": "Nima yaxshi bo‘ldi va nimani yaxshilaysiz?"
+  },
+  "Word": {
+    "translation": "So‘z"
+  },
+  "Write your draft in your own words. This editor is a local drafting aid; nothing here is graded by AI.": {
+    "translation": "Qoralamani o‘z so‘zlaringiz bilan yozing. Bu muharrir faqat mahalliy yordamchi vosita; bu yerda hech narsa AI tomonidan baholanmaydi."
+  },
+  "Write your essay here...": {
+    "translation": "Inshoingizni bu yerga yozing..."
+  },
+  "Writing Lab": {
+    "translation": "Yozish laboratoriyasi"
+  },
+  "Writing scores shown here are your own honest self-assessments, not AI grading.": {
+    "translation": "Bu yerda ko‘rsatilgan yozish ballari sizning halol o‘z-o‘zini baholashlaringizdir, AI bahosi emas."
+  },
+  "Writing tasks": {
+    "translation": "Yozish vazifalari"
+  },
+  "You have not practiced this topic yet.": {
+    "translation": "Bu mavzu bo‘yicha hali mashq qilmadingiz."
+  },
+  "You have not taken a placement estimate yet.": {
+    "translation": "Hali daraja bahosini olmadingiz."
+  },
+  "Your essay": {
+    "translation": "Inshoingiz"
+  },
+  "Your level is estimated from server-checked answers only. Listening questions use clearly labelled browser-synthesized speech from transcripts; there are no real audio recordings.": {
+    "translation": "Darajangiz faqat server tomonidan tekshirilgan javoblar asosida baholanadi. Tinglash savollarida aniq belgilangan, transkriptlardan brauzerda sintezlangan nutq ishlatiladi; haqiqiy audio yozuvlar yo‘q."
+  },
+  "Your mastery": {
+    "translation": "O‘zlashtirishingiz"
+  },
+  "Your mistakes": {
+    "translation": "Xatolaringiz"
+  },
+  "Your placement estimate": {
+    "translation": "Daraja bahongiz"
+  },
+  "Your previous submissions": {
+    "translation": "Oldingi topshirishlaringiz"
+  },
+  "Your progress, from real data": {
+    "translation": "Taraqqiyotingiz — haqiqiy ma’lumotlardan"
+  },
+  "Your reflection": {
+    "translation": "Mulohazangiz"
+  },
+  "Your score is a private self-assessment. NOVA does not claim AI grading for these labs.": {
+    "translation": "Balli shaxsiy o‘z-o‘zini baholashdir. NOVA bu laboratoriyalar uchun AI baholashini da’vo qilmaydi."
+  },
+  "Your self-assessments": {
+    "translation": "O‘z-o‘zini baholashlaringiz"
+  },
+  "adaptive estimate": {
+    "translation": "moslashuvchan baho"
+  },
+  "assessed exercises": {
+    "translation": "baholangan mashqlar"
+  },
+  "correct": {
+    "translation": "to‘g‘ri"
+  },
+  "correct attempts": {
+    "translation": "to‘g‘ri urinishlar"
+  },
+  "correct practice attempts": {
+    "translation": "to‘g‘ri mashq urinishlari"
+  },
+  "corrected in a later attempt": {
+    "translation": "keyingi urinishda tuzatilgan"
+  },
+  "finished lessons in the curriculum": {
+    "translation": "o‘quv dasturidagi tugatilgan darslar"
+  },
+  "left": {
+    "translation": "qoldi"
+  },
+  "linked lessons": {
+    "translation": "bog‘langan darslar"
+  },
+  "mastered": {
+    "translation": "o‘zlashtirilgan"
+  },
+  "mastery": {
+    "translation": "o‘zlashtirish"
+  },
+  "mistake entries in your account": {
+    "translation": "hisobingizdagi xato yozuvlari"
+  },
+  "mistakes with a retry history": {
+    "translation": "qayta urinish tarixi bo‘lgan xatolar"
+  },
+  "not yet mastered": {
+    "translation": "hali o‘zlashtirilmagan"
+  },
+  "open": {
+    "translation": "ochiq"
+  },
+  "out of": {
+    "translation": "dan"
+  },
+  "recorded exercise attempts": {
+    "translation": "qayd etilgan mashq urinishlari"
+  },
+  "resolved": {
+    "translation": "hal qilingan"
+  },
+  "sec": {
+    "translation": "sek"
+  },
+  "still need a correct retry": {
+    "translation": "to‘g‘ri qayta urinish talab qilinadi"
+  },
+  "topics mastered": {
+    "translation": "mavzular o‘zlashtirildi"
+  },
+  "words tracked": {
+    "translation": "kuzatilgan so‘zlar"
+  },
+  "“%(word)s” so'zining o'zbekcha ma'nosini tanlang.": {
+    "translation": "“%(word)s” so‘zining o‘zbekcha ma’nosini tanlang."
+  },
+  "AI STUDIO": {
+    "translation": "AI STUDIYA"
+  },
+  "ENGLISH ACADEMY": {
+    "translation": "INGLIZ TILI AKADEMIYASI"
+  },
+  "3D WORLD": {
+    "translation": "3D DUNYOSI"
+  },
+  "SPACE HUB": {
+    "translation": "KOSMOS MARKAZI"
+  },
+  "PROJECTS": {
+    "translation": "LOYIHALAR"
+  },
+  "CONTROLS": {
+    "translation": "BOSHQARUV"
+  },
+  "LIVE": {
+    "translation": "JONLI"
+  },
+  "CROSS-SECTION": {
+    "translation": "KESMA"
+  },
+  "SURFACE VIEW": {
+    "translation": "YUZA KO‘RINISHI"
+  },
+  "Planet type": {
+    "translation": "Sayyora turi"
+  },
+  "Approximate model.": {
+    "translation": "Taxminiy model."
+  },
+  "Solid iron core": {
+    "translation": "Qattiq temir yadro"
+  },
+  "Liquid iron core": {
+    "translation": "Suyuq temir yadro"
+  },
+  "Silicate mantle": {
+    "translation": "Silikat mantiyasi"
+  },
+  "Rocky crust": {
+    "translation": "Tosh qobiq"
+  },
+  "Basaltic crust": {
+    "translation": "Bazalt qobiq"
+  },
+  "Iron-sulfide core": {
+    "translation": "Temir-sulfid yadro"
+  },
+  "Diluted core": {
+    "translation": "Aralash yadro"
+  },
+  "Metallic hydrogen": {
+    "translation": "Metallik vodorod"
+  },
+  "Molecular hydrogen": {
+    "translation": "Molekulyar vodorod"
+  },
+  "Cloud layers": {
+    "translation": "Bulut qatlamlari"
+  },
+  "Rocky core": {
+    "translation": "Tosh yadro"
+  },
+  "Ionic water mantle": {
+    "translation": "Ionli suv mantiyasi"
+  },
+  "Gas envelope": {
+    "translation": "Gaz qobig‘i"
+  },
+  "A solid iron inner core beneath a deep liquid metal layer. Mercury's core fills most of the planet's radius.": {
+    "translation": "Chuqur suyuq metall qatlami ostidagi qattiq temir ichki yadro. Merkuriy yadrosi sayyora radiusining katta qismini egallaydi."
+  },
+  "A liquid iron shell around the inner core. Its circulation still drives Mercury's weak global magnetic field.": {
+    "translation": "Ichki yadro atrofidagi suyuq temir qobig‘i. Uning aylanishi Merkuriyning zaif global magnit maydonini hosil qiladi."
+  },
+  "A relatively thin silicate mantle separating the metallic core from the cratered surface.": {
+    "translation": "Metall yadroni kraterli yuzadan ajratib turadigan nisbatan yupqa silikat mantiyasi."
+  },
+  "A heavily cratered crust shaped by early volcanic plains and billions of years of impacts.": {
+    "translation": "Dastlabki vulqon tekisliklari va milliardlab yillik zarba kraterlari shakllantirgan qattiq qobiq."
+  },
+  "A large iron core. Venus has no strong global magnetic field, so the state and circulation of its core remain modeled.": {
+    "translation": "Katta temir yadro. Venerada kuchli global magnit maydoni yo‘q, shuning uchun yadroning holati va aylanishi modellar asosida baholanadi."
+  },
+  "A thick silicate mantle linked to widespread volcanism and possible rising mantle plumes.": {
+    "translation": "Keng tarqalgan vulqon faoliyati va ehtimoliy mantiya ko‘tarilishlari bilan bog‘liq qalin silikat mantiyasi."
+  },
+  "A basaltic crust beneath a dense carbon-dioxide atmosphere and an extremely hot surface.": {
+    "translation": "Zich karbonat angidrid atmosferasi va juda issiq yuz ostidagi bazalt qobiq."
+  },
+  "A core rich in iron and sulfur, probably partly molten. Seismic data still leave its exact structure uncertain.": {
+    "translation": "Temir va oltingugurtga boy, ehtimol qisman suyuq yadro. Seysmik ma’lumotlar uning aniq tuzilishini hali to‘liq aniqlamagan."
+  },
+  "A silicate mantle that fed ancient volcanism and may still host limited slow convection.": {
+    "translation": "Qadimgi vulqonlarni oziqlantirgan va hozir ham sekin konveksiyaga ega bo‘lishi mumkin bo‘lgan silikat mantiyasi."
+  },
+  "A basaltic crust thicker than Earth's, forming highlands, giant volcanoes and deep canyon systems.": {
+    "translation": "Yernikidan qalinroq bazalt qobiq; u tog‘li hududlar, yirik vulqonlar va chuqur kanyonlarni tashkil qiladi."
+  },
+  "A central blend of heavy elements and hydrogen rather than a sharply bounded rock core.": {
+    "translation": "Aniq chegaralangan tosh yadro emas, balki og‘ir elementlar va vodorod aralashgan markaziy hudud."
+  },
+  "A deep electrically conducting hydrogen layer that generates Jupiter's powerful magnetic field.": {
+    "translation": "Yupiterning kuchli magnit maydonini hosil qiladigan chuqur elektr o‘tkazuvchan vodorod qatlami."
+  },
+  "A thick molecular-hydrogen envelope that gradually changes into metallic hydrogen at depth.": {
+    "translation": "Chuqurda metallik vodorodga asta-sekin o‘tadigan qalin molekulyar vodorod qobig‘i."
+  },
+  "Ammonia and ammonium-sulfide cloud bands above the deeper hydrogen atmosphere.": {
+    "translation": "Chuqur vodorod atmosferasi ustidagi ammiak va ammiak-sulfid bulut qatlamlari."
+  },
+  "A central heavy-element core mixed with hydrogen and helium; its exact mass is model dependent.": {
+    "translation": "Vodorod va geliy bilan aralashgan markaziy og‘ir element yadrosi; uning aniq massasi modelga bog‘liq."
+  },
+  "A conducting metallic-hydrogen layer where helium droplets rain downward and release heat.": {
+    "translation": "Geliy tomchilari pastga yog‘ib, issiqlik chiqaradigan o‘tkazuvchan metallik-vodorod qatlami."
+  },
+  "A molecular-hydrogen and helium envelope surrounding the metallic interior.": {
+    "translation": "Metallik ichki qismni o‘rab turgan molekulyar vodorod va geliy qobig‘i."
+  },
+  "Pale ammonia-cloud bands high above Saturn's deep, slowly layered atmosphere.": {
+    "translation": "Saturnning chuqur, asta-sekin qatlamlangan atmosferasi ustidagi och ammiak bulutlari."
+  },
+  "A rock-rich central core. Ice-giant models differ on its size and composition.": {
+    "translation": "Toshga boy markaziy yadro. Muz gigantlari modellarida uning hajmi va tarkibi farq qiladi."
+  },
+  "A hot water–ammonia–methane layer, likely ionic or superionic, surrounding the core.": {
+    "translation": "Yadroni o‘rab turgan issiq suv–ammiak–metan qatlami, ehtimol ionli yoki superionli holatda."
+  },
+  "A hydrogen–helium envelope that gradually blends into the deep ionic mantle.": {
+    "translation": "Chuqur ionli mantiyaga asta-sekin qo‘shilib ketadigan vodorod-geliy qobig‘i."
+  },
+  "A methane-rich atmosphere that absorbs red light and gives Uranus its pale cyan color.": {
+    "translation": "Qizil yorug‘likni yutuvchi metan bilan boy atmosfera Uranusga och ko‘k rang beradi."
+  },
+  "A rock-rich central core. Its mass and depth are not tightly constrained by observations.": {
+    "translation": "Toshga boy markaziy yadro. Kuzatishlar uning massasi va chuqurligini aniq cheklamaydi."
+  },
+  "A hot ionic water–ammonia–methane layer that helps explain Neptune's strong internal heat flow.": {
+    "translation": "Neptunning kuchli ichki issiqlik oqimini tushuntirishga yordam beradigan issiq ionli suv–ammiak–metan qatlami."
+  },
+  "A hydrogen–helium envelope over the deep ionic mantle, feeding the planet's fast winds.": {
+    "translation": "Chuqur ionli mantiya ustidagi vodorod-geliy qobig‘i sayyoraning tez shamollarini ta’minlaydi."
+  },
+  "A methane-rich atmosphere with dark storms and the fastest winds measured in the Solar System.": {
+    "translation": "Qorong‘u bo‘ronlar va Quyosh tizimidagi eng tez shamollar bilan ajralib turadigan metan bilan boy atmosfera."
+  },
+  "Five levels, fifteen courses, thirty units and eighty-four substantive lessons from A1 to C1.": {
+    "translation": "A1 dan C1 gacha besh daraja, o‘n besh kurs, o‘ttiz bo‘lim va sakson to‘rt mazmunga ega dars."
+  }
+}

@@ -1,0 +1,34 @@
+{% extends "english/base.html" %}
+{% load i18n %}
+
+{% block english_title %}{{ title }}{% endblock %}
+{% block english_heading %}{{ title }}{% endblock %}
+{% block english_lede %}{{ intro }}{% endblock %}
+
+{% block english_content %}
+  <div class="english-section__head">
+    <div>
+      <span class="english-label">{% if area == 'ielts' %}IELTS{% else %}CEFR{% endif %}</span>
+      <h2>{% trans "Choose a preparation area" %}</h2>
+    </div>
+  </div>
+
+  <div class="english-card-grid">
+    {% for section in sections %}
+      <a class="english-card english-exam-card" href="{% url 'english:exam_section' kind=area section_id=section.id %}">
+        <span class="english-pill">{{ forloop.counter }}</span>
+        <h2>{{ section.title_display }}</h2>
+        <p class="english-muted">{{ section.description_display }}</p>
+        <span class="english-text-link">{% trans "Open section" %} →</span>
+      </a>
+    {% endfor %}
+  </div>
+
+  {% if area == 'cefr' %}
+    <section class="english-card english-note-card">
+      <h3>{% trans "How mock tests work" %}</h3>
+      <p>{% trans "Each mock test contains ten server-validated objective exercises. Answers are never sent to the browser before submission." %}</p>
+      <a class="english-text-link" href="{% url 'english:mock_tests' %}">{% trans "See all mock tests" %} →</a>
+    </section>
+  {% endif %}
+{% endblock %}

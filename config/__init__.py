@@ -1,0 +1,1 @@
+"""NOVA project configuration package."""

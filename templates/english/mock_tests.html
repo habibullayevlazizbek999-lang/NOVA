@@ -1,0 +1,27 @@
+{% extends "english/base.html" %}
+{% load i18n %}
+
+{% block english_title %}{% trans "English Mock Tests" %}{% endblock %}
+{% block english_heading %}{% trans "CEFR mock tests" %}{% endblock %}
+{% block english_lede %}{% trans "One timed, mixed-skill test for each CEFR level. Every answer is checked by the NOVA server before it counts." %}{% endblock %}
+
+{% block english_content %}
+  <div class="english-card-grid">
+    {% for test in tests %}
+      <article class="english-card english-mock-card">
+        <div class="english-card__top">
+          <span class="english-level-badge">{{ test.level }}</span>
+          <span class="english-pill">{{ test.duration_minutes }} {% trans "min" %}</span>
+        </div>
+        <h2>{{ test.title_display }}</h2>
+        <p class="english-muted">{{ test.description_display }}</p>
+        <p class="english-stat-caption">
+          {% trans "Correct so far" %}: {{ test.correct_count }} / {{ test.exercise_ids|length }}
+        </p>
+        <a class="btn btn--ghost btn--sm" href="{% url 'english:mock_test_detail' mock_id=test.id %}">
+          {% trans "Start test" %} →
+        </a>
+      </article>
+    {% endfor %}
+  </div>
+{% endblock %}

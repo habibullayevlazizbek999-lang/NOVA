@@ -1,0 +1,126 @@
+{% extends "base.html" %}
+{% load static i18n %}
+{% block title %}{% trans "AI Studio" %} — NOVA{% endblock %}
+{% block meta_description %}{% trans "Explore the NOVA AI Studio workspace with saved conversations and clearly labelled demo interactions. External AI calls are disabled until integration is enabled later." %}{% endblock %}
+{% block body_class %}page-studio{% endblock %}
+{% block nav_studio %}is-active{% endblock %}
+
+{% block content %}
+<div class="studio-page"
+     data-new-url="{% url 'ai_assistant:new_conversation' %}"
+     data-message-url="{% url 'ai_assistant:send' %}"
+     data-studio-url="{% url 'ai_assistant:studio' %}"
+     data-provider-enabled="{% if ai_configured %}true{% else %}false{% endif %}">
+  <div class="studio-shell">
+    <aside class="studio-sidebar">
+      <div class="sidebar-head">
+        <h2>{% trans "Conversations" %}</h2>
+        <p>{% blocktrans count count=conversations|length %}{{ count }} saved session{% plural %}{{ count }} saved sessions{% endblocktrans %}</p>
+      </div>
+      <form class="conversation-search" method="get" action="{% url 'ai_assistant:studio' %}" role="search">
+        <input type="search" name="q" value="{{ query }}" maxlength="100" placeholder="{% trans 'Search conversations' %}" aria-label="{% trans 'Search conversations' %}">
+      </form>
+      <div class="sidebar-new">
+        <button class="btn btn--ghost btn--sm btn--block" id="newConversation" type="button">+ {% trans "New conversation" %}</button>
+      </div>
+      <div class="conversation-list" id="conversationList">
+        {% for conversation in conversations %}
+          <div class="conversation-item {% if active and conversation.id == active.id %}is-active{% endif %}" data-id="{{ conversation.id }}">
+            <a href="{% url 'ai_assistant:studio' %}?c={{ conversation.id }}">
+              <strong>{{ conversation.title }}</strong>
+              <span>{{ conversation.updated_at|date:"M d, H:i" }} · {% blocktrans count count=conversation.message_count %}{{ count }} message{% plural %}{{ count }} messages{% endblocktrans %}</span>
+            </a>
+            <div class="conversation-actions">
+              <button class="conversation-rename" type="button"
+                      data-rename="{{ conversation.id }}"
+                      data-rename-url="{% url 'ai_assistant:rename_conversation' pk=conversation.id %}"
+                      title="{% trans 'Rename conversation' %}"
+                      aria-label="{% blocktrans with title=conversation.title %}Rename {{ title }}{% endblocktrans %}">✎</button>
+              <button class="conversation-delete" type="button"
+                      data-delete="{{ conversation.id }}"
+                      data-delete-url="{% url 'ai_assistant:delete_conversation' pk=conversation.id %}"
+                      title="{% trans 'Delete conversation' %}"
+                      aria-label="{% blocktrans with title=conversation.title %}Delete {{ title }}{% endblocktrans %}">×</button>
+            </div>
+          </div>
+        {% empty %}
+          <p class="dim" style="padding:12px;font-size:.78rem">{% trans "No conversations yet. Start one below." %}</p>
+        {% endfor %}
+      </div>
+      <div class="sidebar-foot">
+        {% trans "MODEL" %}<br><strong>{% if ai_model %}{{ ai_model }}{% else %}{% trans "not configured" %}{% endif %}</strong><br>
+        {% trans "HISTORY" %}<br><strong>{% trans "Stored securely server-side" %}</strong>
+      </div>
+    </aside>
+
+    <section class="chat-main">
+      <header class="chat-header">
+        <div>
+          <h1 id="chatTitle">{% if active.title %}{{ active.title }}{% else %}{% trans "New conversation" %}{% endif %}</h1>
+          <div class="chat-model">{% if ai_configured %}{% blocktrans with model=ai_model %}POWERED BY {{ model }}{% endblocktrans %}{% else %}{% trans "PROVIDER DISABLED" %}{% endif %}</div>
+        </div>
+        <div class="chat-status">
+          <button class="demo-toggle" id="demoToggle" type="button" aria-pressed="false">{% trans "Try demo" %}</button>
+          <span class="pill pill--amber" id="statusPill">
+            <span class="status-pulse" hidden></span>
+            <span id="statusText">{% trans "Standby" %}</span>
+          </span>
+        </div>
+      </header>
+
+      <div class="chat-messages" id="chatMessages" data-conversation-id="{{ active.id|default:'' }}" aria-live="polite" aria-relevant="additions">
+        {% if not ai_configured %}
+          <div class="ai-notice">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3 2 20h20L12 3Z"/><path d="M12 9v5M12 17h.01"/></svg>
+            <span>
+              {% blocktrans %}<strong>External AI calls are disabled in this build.</strong> Demo mode uses scripted local replies and is labelled everywhere. Nothing in demo mode is saved as an AI response. A real provider can be connected later without changing your conversations.{% endblocktrans %}
+            </span>
+          </div>
+        {% endif %}
+
+        {% if messages %}
+          <div class="chat-thread" id="chatThread">
+            {% for message in messages %}
+              <article class="msg msg--{{ message.role }}">
+                <div class="msg-avatar">{% if message.role == 'assistant' %}N{% else %}{{ request.user.profile.initials }}{% endif %}</div>
+                <div class="msg-body">{{ message.content|linebreaksbr }}<span class="msg-time">{{ message.created_at|date:"M d, H:i" }}</span></div>
+              </article>
+            {% endfor %}
+          </div>
+        {% else %}
+          <div class="chat-empty" id="chatEmpty">
+            <div class="chat-empty-inner">
+              <svg class="nova-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true"><defs><linearGradient id="emptyGrad" x1="4" y1="4" x2="44" y2="44"><stop stop-color="#7DE8FF"/><stop offset=".5" stop-color="#6D8CFF"/><stop offset="1" stop-color="#B26BFF"/></linearGradient></defs><path d="M24 2.8 43.2 13.7v20.6L24 45.2 4.8 34.3V13.7L24 2.8Z" stroke="url(#emptyGrad)" stroke-width="1.4" opacity=".5"/><path d="M14.5 33.2V14.8L33.5 33.2V14.8" stroke="url(#emptyGrad)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <h2>{% trans "Begin a thought." %}</h2>
+              <p>{% trans "Ask a question, explore an idea or bring a problem. Your conversation is saved to your account." %}</p>
+              <div class="chat-suggestions">
+                <button class="chat-suggestion" type="button" data-prompt="explain">{% trans "Explain a concept simply" %}</button>
+                <button class="chat-suggestion" type="button" data-prompt="plan">{% trans "Help me plan a project" %}</button>
+                <button class="chat-suggestion" type="button" data-prompt="critique">{% trans "Critique my approach" %}</button>
+              </div>
+            </div>
+          </div>
+        {% endif %}
+      </div>
+
+      <div class="chat-composer">
+        <div class="chat-suggestions chat-suggestions--persistent" id="suggestionBar" aria-label="{% trans 'Prompt suggestions' %}">
+          <button class="chat-suggestion" type="button" data-prompt="explain">{% trans "Explain a concept simply" %}</button>
+          <button class="chat-suggestion" type="button" data-prompt="plan">{% trans "Help me plan a project" %}</button>
+          <button class="chat-suggestion" type="button" data-prompt="critique">{% trans "Critique my approach" %}</button>
+        </div>
+        <form class="composer-form" id="chatForm" autocomplete="off">
+          {% csrf_token %}
+          <textarea id="chatInput" name="message" rows="1" maxlength="4000" placeholder="{% trans 'Message NOVA…' %}" aria-label="{% trans 'Message NOVA' %}" disabled></textarea>
+          <button class="btn btn--primary btn--sm" type="submit" id="chatSend" disabled>{% trans "Send" %} <span aria-hidden="true">↑</span></button>
+        </form>
+        <div class="composer-hint" id="composerHint">{% if ai_configured %}{% trans "Enter to send · Shift + Enter for a new line · Messages are sent to your configured provider" %}{% else %}{% trans "Enter to send · Shift + Enter for a new line · Demo replies are scripted locally and are never saved as AI responses" %}{% endif %}</div>
+      </div>
+    </section>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{% static 'js/studio.js' %}?v=20261117c"></script>
+{% endblock %}

@@ -1,0 +1,103 @@
+{% extends "base.html" %}
+{% load static i18n %}
+{% block title %}{% trans "Leaderboard" %} — NOVA{% endblock %}
+{% block head %}<link rel="stylesheet" href="{% static 'css/achievement-cards.css' %}?v=20261118a">{% endblock %}
+{% block meta_description %}{% trans "Explore NOVA community rankings based on published work, streaks, badges and XP." %}{% endblock %}
+{% block nav_leaderboard %}is-active{% endblock %}
+
+{% block content %}
+<section class="section section--top-nav">
+  <div class="container container--wide">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">{% trans "Community rankings" %}</span>
+      <h1>{% trans "Progress you can" %} <span class="text-gradient">{% trans "actually measure." %}</span></h1>
+      <p>{% trans "Ranks reflect real activity — published work, sustained streaks, earned badges and XP from meaningful actions." %}</p>
+    </div>
+
+    {% if top_three %}
+    <div class="podium">
+      {% for entry in top_three %}
+        <a href="{% url 'accounts:profile' username=entry.user.username %}" class="card podium-card {% if entry.rank == 1 %}podium-card--first{% endif %} tier-{% if entry.rank == 1 %}gold{% elif entry.rank == 2 %}silver{% else %}bronze{% endif %}" data-reveal style="--reveal-delay: {{ forloop.counter0 }}0ms">
+          {% if entry.rank == 1 %}<span class="podium-crown">✦</span>{% endif %}
+          <span class="podium-rank">#{{ entry.rank }}</span>
+          <span class="podium-avatar">{{ entry.profile.initials }}</span>
+          <h2>{{ entry.profile.display_name }}</h2>
+          <span class="podium-handle">@{{ entry.user.username }}</span>
+          <div class="podium-score">{{ entry.score }} <small>{% trans "XP" %}</small></div>
+          <div class="muted" style="font-size:.7rem;margin-top:6px">{% blocktrans with level=entry.profile.level badges=entry.badges %}Level {{ level }} · {{ badges }} badges{% endblocktrans %}</div>
+        </a>
+      {% endfor %}
+    </div>
+    {% endif %}
+
+    <div class="card panel leaderboard-panel" style="margin-top:30px">
+      <div class="panel-head">
+        <h2>{% trans "Full rankings" %}</h2>
+        <form class="leaderboard-sort" method="get" action="{% url 'achievements:leaderboard' %}" style="display:flex;gap:8px">
+          <select class="form-control" name="sort" aria-label="{% trans 'Sort leaderboard' %}" style="min-height:38px;padding:7px 32px 7px 12px;font-size:.78rem">
+            <option value="score" {% if sort == 'score' %}selected{% endif %}>{% trans "Sort by XP" %}</option>
+            <option value="projects" {% if sort == 'projects' %}selected{% endif %}>{% trans "Sort by projects" %}</option>
+            <option value="badges" {% if sort == 'badges' %}selected{% endif %}>{% trans "Sort by badges" %}</option>
+            <option value="streak" {% if sort == 'streak' %}selected{% endif %}>{% trans "Sort by streak" %}</option>
+            <option value="name" {% if sort == 'name' %}selected{% endif %}>{% trans "Sort by name" %}</option>
+          </select>
+          <button class="btn btn--primary btn--sm" type="submit">{% trans "Apply" %}</button>
+        </form>
+      </div>
+
+      <div style="overflow-x:auto">
+        <table class="data-table leaderboard-table">
+          <thead><tr><th>{% trans "Rank" %}</th><th>{% trans "Explorer" %}</th><th>{% trans "Score" %}</th><th>{% trans "Level" %}</th><th>{% trans "Projects" %}</th><th>{% trans "Badges" %}</th><th>{% trans "Streak" %}</th></tr></thead>
+          <tbody>
+            {% for entry in entries %}
+              <tr {% if request.user.id == entry.user.id %}style="background:rgba(109,140,255,.07)"{% endif %}>
+                <td data-label=""><span class="rank-pill {% if entry.rank <= 3 %}rank-pill--top{% endif %}">{{ entry.rank }}</span></td>
+                <td data-label="{% trans 'Explorer' %}"><a class="leader-user" href="{% url 'accounts:profile' username=entry.user.username %}"><span class="nav-avatar">{{ entry.profile.initials }}</span><span><strong>{{ entry.profile.display_name }}{% if request.user.id == entry.user.id %} <span class="pill pill--blue">{% trans "You" %}</span>{% endif %}</strong><small>@{{ entry.user.username }}</small></span></a></td>
+                <td data-label="{% trans 'Score' %}" class="mono" style="color:var(--cyan)">{{ entry.score }}</td>
+                <td data-label="{% trans 'Level' %}">{{ entry.profile.level }}</td>
+                <td data-label="{% trans 'Projects' %}">{{ entry.projects }}</td>
+                <td data-label="{% trans 'Badges' %}">{{ entry.badges }}</td>
+                <td data-label="{% trans 'Streak' %}">{% blocktrans count count=entry.streak %}{{ count }} day{% plural %}{{ count }} days{% endblocktrans %}</td>
+              </tr>
+            {% empty %}
+              <tr><td colspan="7" class="muted">{% trans "No explorers yet." %}</td></tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div style="margin-top:64px">
+      <div class="section-head" style="margin-bottom:26px">
+        <span class="eyebrow">{% trans "Achievements" %}</span>
+        <h2 style="font-size:1.8rem">{% trans "Badges to" %} <span class="text-gradient">{% trans "chase." %}</span></h2>
+      </div>
+      <div class="badge-grid">
+        {% for achievement in achievements %}
+          <div class="card badge-card tier-{{ achievement.tier }} {% if achievement.id in earned_ids %}is-earned{% else %}is-locked{% endif %}">
+            <div class="badge-icon" aria-hidden="true">✦</div>
+            <h3>{{ achievement.display_name }}</h3>
+            <p>{{ achievement.display_description }}</p>
+            <span class="pill {% if achievement.id in earned_ids %}pill--mint{% endif %}" style="margin-top:12px">{% if achievement.id in earned_ids %}{% trans "Earned" %}{% else %}+{{ achievement.xp_reward }} {% trans "XP" %}{% endif %}</span>
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+
+    {% if my_awards %}
+      <div style="margin-top:56px">
+        <div class="section-head" style="margin-bottom:22px"><h2 style="font-size:1.6rem">{% trans "Your collection" %}</h2></div>
+        <div class="badge-grid">
+          {% for award in my_awards %}
+            <div class="card badge-card tier-{{ award.achievement.tier }}">
+              <div class="badge-icon" aria-hidden="true">✦</div>
+              <h3>{{ award.achievement.display_name }}</h3>
+              <p>{% blocktrans with date=award.awarded_at|date:"M d, Y" %}Earned {{ date }}{% endblocktrans %}</p>
+            </div>
+          {% endfor %}
+        </div>
+      </div>
+    {% endif %}
+  </div>
+</section>
+{% endblock %}

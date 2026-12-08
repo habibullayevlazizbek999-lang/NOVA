@@ -1,0 +1,147 @@
+{% extends "english/base.html" %}
+{% load i18n %}
+{% load content_i18n %}
+
+{% block english_title %}{{ title }}{% endblock %}
+{% block english_heading %}{{ title }}{% endblock %}
+{% block english_lede %}{{ lede }}{% endblock %}
+
+{% block english_content %}
+  {% if lab_kind == 'writing' %}
+    <section class="english-card english-note-card">
+      <span class="english-label">{% trans "How this lab works" %}</span>
+      <h2>{% trans "Plan, draft, review" %}</h2>
+      <p>{% trans "Each task gives you original prompts, model answers, vocabulary, a paragraph plan and a transparent rubric. Your submission is an honest self-assessment; NOVA does not claim AI essay grading." %}</p>
+    </section>
+
+    <section class="english-section">
+      <div class="english-section__head">
+        <div>
+          <span class="english-label">{% trans "Tasks" %}</span>
+          <h2>{% trans "Writing tasks" %}</h2>
+        </div>
+        <span class="english-pill">{{ entries|length }}</span>
+      </div>
+      <div class="english-card-grid">
+        {% for entry in entries %}
+          <article class="english-card english-course-card">
+            <div class="english-card__top">
+              <span class="english-label">{{ entry.level }} · {{ entry.type }}</span>
+              <span class="english-pill">{{ entry.id }}</span>
+            </div>
+            <h2><a href="{% url 'english:writing_lab_detail' entry_id=entry.id %}">{{ entry.prompt|content_text|truncatechars:90  }}</a></h2>
+            <p class="english-muted">{{ entry|content_display:"prompt" }}</p>
+            <a class="btn btn--primary" href="{% url 'english:writing_lab_detail' entry_id=entry.id %}">{% trans "Open task" %} →</a>
+          </article>
+        {% empty %}
+          <div class="english-card"><p class="english-muted">{% trans "No writing tasks are available yet." %}</p></div>
+        {% endfor %}
+      </div>
+    </section>
+
+    {% if history %}
+      <section class="english-section">
+        <div class="english-section__head">
+          <div>
+            <span class="english-label">{% trans "History" %}</span>
+            <h2>{% trans "Your self-assessments" %}</h2>
+          </div>
+        </div>
+        <div class="english-card">
+          <ul class="english-score-list">
+            {% for item in history %}
+              <li>
+                <span>{{ item.title|default:item.item_id|truncatechars:80 }} <small>{{ item.created_at|date:"d M Y" }}</small></span>
+                <strong>{% if item.self_score %}{{ item.self_score }}/5{% else %}—{% endif %}</strong>
+              </li>
+            {% endfor %}
+          </ul>
+        </div>
+      </section>
+    {% endif %}
+
+  {% elif lab_kind == 'speaking' %}
+    <section class="english-card english-note-card">
+      <span class="english-label">{% trans "Privacy and audio" %}</span>
+      <h2>{% trans "Local recording, synthesized listening" %}</h2>
+      <p>{% trans "Any microphone recording you make in the speaking lab stays in this browser and is discarded when you leave the page. It is never uploaded." %}</p>
+      <p>{% trans "Listening practice uses browser-generated (synthesized) speech built from a transcript, clearly labelled" %} <span class="english-pill english-pill--amber">{{ audio_label_uz|content_text }}</span> {% trans "There is no real audio file or human recording." %}</p>
+    </section>
+
+    <section class="english-section">
+      <div class="english-section__head">
+        <div>
+          <span class="english-label">{% trans "Speaking" %}</span>
+          <h2>{% trans "Speaking tasks" %}</h2>
+        </div>
+        <span class="english-pill">{{ speaking_entries|length }}</span>
+      </div>
+      <div class="english-card-grid">
+        {% for entry in speaking_entries %}
+          <article class="english-card english-course-card">
+            <div class="english-card__top">
+              <span class="english-label">{{ entry.level }} · {% trans "Part" %} {{ entry.part }}</span>
+              <span class="english-pill">{{ entry.id }}</span>
+            </div>
+            <h2><a href="{% url 'english:lab_detail' kind='speaking' entry_id=entry.id %}">{{ entry.prompt|content_text|truncatechars:90  }}</a></h2>
+            <p class="english-muted">{{ entry|content_display:"prompt" }}</p>
+            <a class="btn btn--primary" href="{% url 'english:lab_detail' kind='speaking' entry_id=entry.id %}">{% trans "Open task" %} →</a>
+          </article>
+        {% empty %}
+          <div class="english-card"><p class="english-muted">{% trans "No speaking tasks are available yet." %}</p></div>
+        {% endfor %}
+      </div>
+    </section>
+
+    <section class="english-section">
+      <div class="english-section__head">
+        <div>
+          <span class="english-label">{% trans "Listening" %}</span>
+          <h2>{% trans "Listening tasks" %}</h2>
+        </div>
+        <span class="english-pill">{{ listening_entries|length }}</span>
+      </div>
+      <div class="english-card-grid">
+        {% for entry in listening_entries %}
+          <article class="english-card english-course-card">
+            <div class="english-card__top">
+              <span class="english-label">{{ entry.level }} · {{ entry.script_id }}</span>
+              <span class="english-pill english-pill--amber">{{ audio_label_uz|content_text }}</span>
+            </div>
+            <h2><a href="{% url 'english:lab_detail' kind='listening' entry_id=entry.id %}">{{ entry|content_display:"focus"|truncatechars:90  }}</a></h2>
+            <p class="english-muted">{{ entry|content_display:"strategy" }}</p>
+            <a class="btn btn--primary" href="{% url 'english:lab_detail' kind='listening' entry_id=entry.id %}">{% trans "Open task" %} →</a>
+          </article>
+        {% empty %}
+          <div class="english-card"><p class="english-muted">{% trans "No listening tasks are available yet." %}</p></div>
+        {% endfor %}
+      </div>
+    </section>
+
+    {% if history %}
+      <section class="english-section">
+        <div class="english-section__head">
+          <div>
+            <span class="english-label">{% trans "History" %}</span>
+            <h2>{% trans "Your self-assessments" %}</h2>
+          </div>
+        </div>
+        <div class="english-card">
+          <ul class="english-score-list">
+            {% for item in history %}
+              <li>
+                <span>{{ item.title|default:item.item_id|truncatechars:80 }} <small>{{ item.created_at|date:"d M Y" }}</small></span>
+                <strong>{% if item.self_score %}{{ item.self_score }}/5{% else %}—{% endif %}</strong>
+              </li>
+            {% endfor %}
+          </ul>
+        </div>
+      </section>
+    {% endif %}
+
+  {% else %}
+    <section class="english-card">
+      <p class="english-muted">{% trans "This lab is not available." %}</p>
+    </section>
+  {% endif %}
+{% endblock %}

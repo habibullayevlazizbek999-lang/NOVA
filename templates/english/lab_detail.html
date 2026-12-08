@@ -1,0 +1,353 @@
+{% extends "english/base.html" %}
+{% load i18n %}
+{% load content_i18n %}
+
+{% block english_title %}{% if entry.prompt %}{{ entry.prompt|content_text|truncatechars:80  }}{% else %}{{ entry|content_display:"focus"|truncatechars:80  }}{% endif %}{% endblock %}
+{% block english_heading %}{% if entry.prompt %}{{ entry.prompt|content_text|truncatechars:80  }}{% else %}{{ entry|content_display:"focus"|truncatechars:80  }}{% endif %}{% endblock %}
+{% block english_lede %}{{ entry.level }} · {{ lab_kind|title }} · {% if entry|content_display:"prompt" %}{{ entry|content_display:"prompt" }}{% else %}{{ entry|content_display:"strategy" }}{% endif %}{% endblock %}
+
+{% block english_content %}
+  <nav class="english-breadcrumb" aria-label="{% trans 'Breadcrumb' %}">
+    {% if lab_kind == 'writing' %}
+      <a href="{% url 'english:writing_lab' %}">{% trans "Writing Lab" %}</a>
+    {% else %}
+      <a href="{% url 'english:speaking_lab' %}">{% trans "Speaking & Listening Lab" %}</a>
+    {% endif %}
+    <span>/</span><span>{{ entry.level }}</span><span>/</span><span>{{ entry.id }}</span>
+  </nav>
+
+  <section class="english-card english-lesson-hero">
+    <div>
+      <span class="english-label">{{ entry.level }} · {{ lab_kind|title }}</span>
+      <h2>{% if entry.prompt %}{{ entry.prompt|content_text }}{% else %}{{ entry|content_display:"focus" }}{% endif %}</h2>
+      <p class="english-muted">{% if entry|content_display:"prompt" %}{{ entry|content_display:"prompt" }}{% else %}{{ entry|content_display:"strategy" }}{% endif %}</p>
+    </div>
+    <span class="english-pill">{{ entry.id }}</span>
+  </section>
+
+  {% if lab_kind == 'writing' %}
+    <section class="english-card english-prose" style="margin-top: 24px;">
+      <span class="english-label">01 / {% trans "Draft" %}</span>
+      <h2>{% trans "Essay editor" %}</h2>
+      <p class="english-muted">{% trans "Write your draft in your own words. This editor is a local drafting aid; nothing here is graded by AI." %}</p>
+      <label class="english-field">
+        <span>{% trans "Your essay" %}</span>
+        <textarea name="essay" data-essay-editor rows="12" maxlength="6000" placeholder="{% trans 'Write your essay here...' %}"></textarea>
+      </label>
+    </section>
+
+    <div class="english-two-col" style="margin-top: 24px;">
+      <section class="english-section">
+        <div class="english-section__head">
+          <div>
+            <span class="english-label">02 / {% trans "Vocabulary" %}</span>
+            <h2>{% trans "Topic vocabulary" %}</h2>
+          </div>
+        </div>
+        <div class="english-card">
+          {% if entry.topic_vocabulary %}
+            <div class="english-table-wrap">
+              <table class="english-table">
+                <thead>
+                  <tr>
+                    <th scope="col">{% trans "Word" %}</th>
+                    <th scope="col">{% trans "Translation" %}</th>
+                    <th scope="col">{% trans "Example" %}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {% for item in entry.topic_vocabulary %}
+                    <tr><td><strong>{{ item.word }}</strong></td><td>{{ item.translation }}</td><td>{{ item.example }}</td></tr>
+                  {% endfor %}
+                </tbody>
+              </table>
+            </div>
+          {% else %}
+            <p class="english-muted">{% trans "No vocabulary suggestions for this task." %}</p>
+          {% endif %}
+        </div>
+      </section>
+
+      <section class="english-section">
+        <div class="english-section__head">
+          <div>
+            <span class="english-label">03 / {% trans "Structure" %}</span>
+            <h2>{% trans "Paragraph plan" %}</h2>
+          </div>
+        </div>
+        <div class="english-card">
+          {% if entry.paragraph_plan %}
+            <ol class="english-homework-list">
+              {% for stage in entry.paragraph_plan %}
+                <li>
+                  <strong>{{ stage.stage }}</strong> · {{ stage|content_display:"stage" }}
+                  <p class="english-muted">{{ stage|content_display:"guidance" }}</p>
+                </li>
+              {% endfor %}
+            </ol>
+          {% else %}
+            <p class="english-muted">{% trans "No paragraph plan for this task." %}</p>
+          {% endif %}
+        </div>
+      </section>
+    </div>
+
+    <section class="english-section">
+      <div class="english-section__head">
+        <div>
+          <span class="english-label">04 / {% trans "Reference" %}</span>
+          <h2>{% trans "Model answer, rubric and checks" %}</h2>
+        </div>
+      </div>
+      <div class="english-card english-prose">
+        <div class="english-model-box">
+          <details>
+            <summary>{% trans "Show model answer" %}</summary>
+            <p>{{ entry.model_answer|content_text }}</p>
+          </details>
+        </div>
+        {% if entry|content_display:"band_descriptor" %}
+          <div class="english-uz-note"><p>{{ entry|content_display:"band_descriptor" }}</p></div>
+        {% endif %}
+      </div>
+      <div class="english-card" style="margin-top: 16px;">
+        <div class="english-table-wrap">
+          <table class="english-table">
+            <thead>
+              <tr>
+                <th scope="col">{% trans "Criterion" %}</th>
+                <th scope="col">{% trans "Uzbek" as uzbek_col %}{{ uzbek_col|content_text }}</th>
+                <th scope="col">{% trans "Weak" %}</th>
+                <th scope="col">{% trans "Good" %}</th>
+                <th scope="col">{% trans "Strong" %}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for row in entry.rubric %}
+                <tr>
+                  <td><strong>{{ row.criterion|content_text }}</strong></td>
+                  <td>{{ row|content_display:"criterion" }}</td>
+                  <td>{{ row.weak }}</td>
+                  <td>{{ row.good }}</td>
+                  <td>{{ row.strong }}</td>
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </div>
+      {% if entry.grammar_checks %}
+        <div class="english-card" style="margin-top: 16px;">
+          <div class="english-table-wrap">
+            <table class="english-table">
+              <thead>
+                <tr>
+                  <th scope="col">{% trans "Check" %}</th>
+                  <th scope="col">{% trans "Uzbek" as uzbek_col %}{{ uzbek_col|content_text }}</th>
+                  <th scope="col">{% trans "Answer" %}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {% for check in entry.grammar_checks %}
+                  <tr>
+                    <td>{{ check.prompt|content_text }}</td>
+                    <td>{{ check|content_display:"prompt" }}</td>
+                    <td>
+                      <details class="english-details">
+                        <summary>{% trans "Reveal" %}</summary>
+                        <p>{{ check.answer }}</p>
+                        <p class="english-muted">{{ check|content_display:"explanation" }}</p>
+                      </details>
+                    </td>
+                  </tr>
+                {% endfor %}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      {% endif %}
+    </section>
+
+  {% elif lab_kind == 'speaking' %}
+    <div class="english-two-col" style="margin-top: 24px;">
+      <section class="english-section">
+        <div class="english-section__head">
+          <div>
+            <span class="english-label">01 / {% trans "Response" %}</span>
+            <h2>{% trans "Model response" %}</h2>
+          </div>
+        </div>
+        <div class="english-card english-prose">
+          <p>{{ entry.model_response }}</p>
+          <div class="english-uz-note"><p>{{ entry|content_display:"pronunciation_guidance" }}</p></div>
+        </div>
+      </section>
+
+      <section class="english-section">
+        <div class="english-section__head">
+          <div>
+            <span class="english-label">02 / {% trans "Follow-ups" %}</span>
+            <h2>{% trans "Follow-up questions" %}</h2>
+          </div>
+        </div>
+        <div class="english-card">
+          <ul class="english-checklist">
+            {% for question in entry.follow_up_questions|content_list %}<li>{{ question }}</li>{% endfor %}
+          </ul>
+        </div>
+      </section>
+    </div>
+
+    <section class="english-section">
+      <div class="english-section__head">
+        <div>
+          <span class="english-label">03 / {% trans "Recorder" %}</span>
+          <h2>{% trans "Local recording practice" %}</h2>
+        </div>
+      </div>
+      <div class="english-card">
+        <div class="english-vocab-task__actions">
+          <button class="btn btn--primary" type="button" data-record-start>{% trans "Start recording" %}</button>
+          <button class="btn btn--ghost" type="button" data-record-stop disabled>{% trans "Stop recording" %}</button>
+        </div>
+        <p class="english-feedback" data-record-status aria-live="polite">{% trans "Recorder is ready." %}</p>
+        <audio data-record-playback controls hidden></audio>
+        <p class="english-success-note" role="note">{% trans "Recording stays in this browser and is discarded when you leave." %}</p>
+      </div>
+    </section>
+
+  {% elif lab_kind == 'listening' %}
+    <section class="english-card english-note-card" style="margin-top: 24px;">
+      <span class="english-label">{% trans "Audio notice" %}</span>
+      <h2>{% trans "Synthesized browser speech" %}</h2>
+      <p>{{ entry|content_display:"transcript_note" }}</p>
+      <p>
+        <span class="english-pill english-pill--amber">{{ audio_label_uz|content_text }}</span>
+        <button class="english-audio-btn" type="button" data-tts-target="lab-transcript">
+          <span aria-hidden="true">▶</span> {% trans "Play synthesized speech" %}
+        </button>
+      </p>
+      <p class="english-muted">{% trans "There is no real audio recording. Playback is generated in your browser from the transcript shown below." %}</p>
+      {{ transcript|json_script:"lab-transcript" }}
+    </section>
+
+    <div class="english-two-col" style="margin-top: 24px;">
+      <section class="english-section">
+        <div class="english-section__head">
+          <div>
+            <span class="english-label">01 / {% trans "Focus" %}</span>
+            <h2>{% trans "Listening focus" %}</h2>
+          </div>
+        </div>
+        <div class="english-card english-prose">
+          <p>{{ entry|content_display:"focus" }}</p>
+          <div class="english-uz-note"><p>{{ entry|content_display:"strategy" }}</p></div>
+          <p class="english-stat-caption">{% trans "Script" %}: {{ entry.script_id }}</p>
+        </div>
+      </section>
+
+      <section class="english-section">
+        <div class="english-section__head">
+          <div>
+            <span class="english-label">02 / {% trans "Transcript" %}</span>
+            <h2>{% trans "Read the transcript" %}</h2>
+          </div>
+        </div>
+        <div class="english-card">
+          <details class="english-details">
+            <summary>{% trans "Show transcript" %}</summary>
+            <p>{{ transcript }}</p>
+          </details>
+        </div>
+      </section>
+    </div>
+
+    {% if views %}
+      <section class="english-exam-items" style="margin-top: 24px;">
+        {% for item in views %}
+          <section class="english-card english-exam-item">
+            {% if item.listening %}
+              <p class="english-muted" role="note">{% trans "Playback is synthesized browser speech from a transcript, not a real recording." %}</p>
+            {% endif %}
+            {% include "english/partials/exercise.html" with exercise=item number=forloop.counter %}
+          </section>
+        {% endfor %}
+      </section>
+    {% endif %}
+  {% endif %}
+
+  <section class="english-section">
+    <div class="english-section__head">
+      <div>
+        <span class="english-label">{% trans "Self-assessment" %}</span>
+        <h2>{% trans "Save your reflection" %}</h2>
+      </div>
+    </div>
+    <div class="english-card">
+      <form class="english-self-task" data-lab-form data-submit-url="{% url 'english:lab_submit' kind=lab_kind entry_id=entry.id %}">
+        {% csrf_token %}
+        <label class="english-field">
+          <span>{% trans "Your reflection" %}</span>
+          <textarea name="reflection" data-self-reflection data-lab-reflection rows="4" maxlength="4000" placeholder="{% trans 'What did you do well and what will you improve?' %}"></textarea>
+        </label>
+
+        <fieldset class="english-check-fieldset">
+          <legend>{% trans "Self-check: tick what you completed" %}</legend>
+          {% if lab_kind == 'speaking' and entry.self_check %}
+            {% for item in entry.self_check %}
+              <label><input type="checkbox" name="checklist" value="{{ item }}" data-self-check data-lab-check> {{ item|content_text }}</label>
+            {% endfor %}
+          {% elif entry.checklist %}
+            {% for item in entry.checklist %}
+              <label><input type="checkbox" name="checklist" value="{{ item }}" data-self-check data-lab-check> {{ item|content_text }}</label>
+            {% endfor %}
+          {% elif entry.rubric %}
+            {% for row in entry.rubric %}
+              <label><input type="checkbox" name="checklist" value="{{ row.criterion }}" data-self-check data-lab-check> {{ row|content_display:"criterion" }}</label>
+            {% endfor %}
+          {% else %}
+            <label><input type="checkbox" name="checklist" value="focus" data-self-check data-lab-check> {% trans "I focused on the task prompt" %}</label>
+            <label><input type="checkbox" name="checklist" value="feedback" data-self-check data-lab-check> {% trans "I reviewed the model and feedback" %}</label>
+          {% endif %}
+        </fieldset>
+
+        <label class="english-field english-field--inline">
+          <span>{% trans "My honest score" %}</span>
+          <select name="score" data-self-score data-lab-score>
+            <option value="5">5 — {% trans "Excellent" %}</option>
+            <option value="4">4 — {% trans "Good" %}</option>
+            <option value="3" selected>3 — {% trans "Satisfactory" %}</option>
+            <option value="2">2 — {% trans "Needs work" %}</option>
+            <option value="1">1 — {% trans "Not yet" %}</option>
+          </select>
+        </label>
+
+        <input type="hidden" name="elapsed_seconds" data-elapsed value="0">
+        <button class="btn btn--primary" type="submit" data-lab-submit>{% trans "Save self-assessment" %}</button>
+        <p class="english-feedback" data-feedback data-lab-feedback aria-live="polite"></p>
+      </form>
+      <p class="english-muted">{% trans "Your score is a private self-assessment. NOVA does not claim AI grading for these labs." %}</p>
+    </div>
+  </section>
+
+  {% if history %}
+    <section class="english-section">
+      <div class="english-section__head">
+        <div>
+          <span class="english-label">{% trans "History" %}</span>
+          <h2>{% trans "Your previous submissions" %}</h2>
+        </div>
+      </div>
+      <div class="english-card">
+        <ul class="english-score-list">
+          {% for item in history %}
+            <li>
+              <span>{{ item.title|default:item.item_id|truncatechars:80 }} <small>{{ item.created_at|date:"d M Y H:i" }}</small></span>
+              <strong>{% if item.self_score %}{{ item.self_score }}/5{% else %}—{% endif %}</strong>
+            </li>
+          {% endfor %}
+        </ul>
+      </div>
+    </section>
+  {% endif %}
+{% endblock %}

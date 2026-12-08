@@ -1,0 +1,283 @@
+{% extends "base.html" %}
+{% load static i18n %}
+{% block title %}NOVA — {% trans "Intelligence, rendered." %}{% endblock %}
+{% block meta_description %}{% trans "A single environment for thinking, building and exploring with real AI, interactive worlds and ambitious builders." %}{% endblock %}
+{% block body_class %}page-home{% endblock %}
+{% block nav_home %}is-active{% endblock %}
+
+{% block vendor %}
+<script src="{% static 'vendor/three.min.js' %}"></script>
+<script src="{% static 'vendor/gsap.min.js' %}"></script>
+<script src="{% static 'vendor/ScrollTrigger.min.js' %}"></script>
+{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+  <div class="hero-core-fallback" aria-hidden="true">
+    <svg class="hero-universe-fallback" viewBox="0 0 700 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="uniNebulaBlue" cx="0" cy="0" r="1" gradientTransform="translate(300 280) rotate(90) scale(280 330)" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#2A4EBE" stop-opacity="0.28"/><stop offset="0.55" stop-color="#1C3284" stop-opacity="0.1"/><stop offset="1" stop-color="#8246D6" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="uniNebulaViolet" cx="0" cy="0" r="1" gradientTransform="translate(520 420) rotate(90) scale(230 260)" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#7440D2" stop-opacity="0.18"/><stop offset="0.6" stop-color="#303EA0" stop-opacity="0.07"/><stop offset="1" stop-color="#59D5FF" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="uniAtmoGlow" cx="0" cy="0" r="1" gradientTransform="translate(370 340) rotate(90) scale(245)" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#59D5FF" stop-opacity="0"/><stop offset="0.78" stop-color="#59D5FF" stop-opacity="0.03"/><stop offset="0.9" stop-color="#59D5FF" stop-opacity="0.20"/><stop offset="1" stop-color="#8246D6" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="uniPlanetGrad" cx="0" cy="0" r="1" gradientTransform="translate(300 240) rotate(62) scale(330)" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#1B5FBD"/><stop offset="0.42" stop-color="#0E3C8E"/><stop offset="0.78" stop-color="#061F57"/><stop offset="1" stop-color="#020B22"/>
+        </radialGradient>
+        <linearGradient id="uniRingGrad" x1="90" y1="200" x2="650" y2="470" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#62D9FF"/><stop offset="0.5" stop-color="#3F6FE6"/><stop offset="1" stop-color="#9A5CFF"/>
+        </linearGradient>
+        <clipPath id="uniPlanetClip"><circle cx="370" cy="340" r="184"/></clipPath>
+      </defs>
+
+      <ellipse class="uni-nebula" cx="300" cy="280" rx="300" ry="340" fill="url(#uniNebulaBlue)"/>
+      <ellipse class="uni-nebula" cx="530" cy="430" rx="240" ry="270" fill="url(#uniNebulaViolet)"/>
+      <g class="uni-stars">
+        <circle cx="42" cy="66" r="1.6"/><circle cx="118" cy="40" r="1.2"/><circle cx="196" cy="92" r="1.8"/><circle cx="268" cy="38" r="1.3"/>
+        <circle cx="346" cy="74" r="1.6"/><circle cx="430" cy="30" r="1.1"/><circle cx="512" cy="66" r="1.9"/><circle cx="596" cy="36" r="1.4"/>
+        <circle cx="666" cy="98" r="1.6"/><circle cx="30" cy="180" r="1.3"/><circle cx="638" cy="176" r="1.7"/><circle cx="92" cy="264" r="1.5"/>
+        <circle cx="612" cy="272" r="1.2"/><circle cx="24" cy="366" r="1.8"/><circle cx="670" cy="384" r="1.4"/><circle cx="60" cy="470" r="1.2"/>
+        <circle cx="652" cy="506" r="1.7"/><circle cx="120" cy="590" r="1.5"/><circle cx="290" cy="618" r="1.2"/><circle cx="470" cy="626" r="1.6"/>
+        <circle cx="600" cy="596" r="1.3"/><circle cx="158" cy="140" r="1.1"/><circle cx="558" cy="212" r="1.2"/><circle cx="222" cy="520" r="1.1"/>
+      </g>
+
+      <g class="uni-rings">
+        <ellipse class="uni-ring" cx="370" cy="340" rx="286" ry="78" transform="rotate(-20 370 340)"/>
+        <ellipse class="uni-ring uni-ring--violet" cx="370" cy="340" rx="320" ry="112" transform="rotate(24 370 340)"/>
+        <ellipse class="uni-ring uni-ring--blue" cx="370" cy="340" rx="348" ry="96" transform="rotate(7 370 340)"/>
+        <ellipse class="uni-ring uni-ring--thin" cx="370" cy="340" rx="370" ry="60" transform="rotate(56 370 340)"/>
+      </g>
+
+      <circle class="uni-atmo" cx="370" cy="340" r="212" fill="url(#uniAtmoGlow)"/>
+      <circle class="uni-planet" cx="370" cy="340" r="184" fill="url(#uniPlanetGrad)"/>
+      <g clip-path="url(#uniPlanetClip)">
+        <path class="uni-continent" d="M270 196c34-22 74-16 96 6 18 18 10 40-12 52-26 14-70 10-92-8-18-16-14-36 8-50Z"/>
+        <path class="uni-continent" d="M422 210c30-14 66-4 82 20 14 22-2 44-30 54-32 12-70 0-82-24-10-22 4-42 30-50Z"/>
+        <path class="uni-continent" d="M232 330c26-20 62-20 86-2 22 16 26 44 6 66-22 24-64 30-90 12-24-18-24-52-2-76Z"/>
+        <path class="uni-continent" d="M408 354c34-26 82-22 104 6 20 26 4 64-28 82-34 20-78 12-98-16-18-26-8-56 22-72Z"/>
+        <path class="uni-continent" d="M330 452c24-16 58-12 74 10 14 20 2 48-22 60-26 14-58 6-70-16-12-22-4-42 18-54Z"/>
+        <g class="uni-clouds">
+          <path d="M210 280c60-28 130-26 190-6 62 20 128 16 174-10v34c-56 30-124 32-186 12-58-18-124-18-178 6Z"/>
+          <path d="M200 410c58-20 112-14 164 8 52 22 116 22 172-4v30c-54 28-118 28-170 6-54-22-106-26-166-6Z"/>
+        </g>
+        <g class="uni-latitudes"><path d="M186 288h368M182 340h376M190 392h360"/></g>
+      </g>
+      <circle class="uni-rim" cx="370" cy="340" r="184"/>
+      <path class="uni-highlight" d="M238 250a184 184 0 0 1 190-86"/>
+
+      <g class="uni-particles"><circle cx="252" cy="196" r="2"/><circle cx="470" cy="170" r="1.7"/><circle cx="566" cy="330" r="2.2"/><circle cx="310" cy="500" r="1.8"/><circle cx="180" cy="400" r="1.6"/></g>
+
+      <g class="uni-panel">
+        <rect x="26" y="118" width="150" height="42" rx="10"/><text x="41" y="145">AI STUDIO</text><circle class="uni-node" cx="162" cy="139" r="3"/>
+      </g>
+      <g class="uni-panel uni-panel--violet">
+        <rect x="486" y="76" width="190" height="42" rx="10"/><text x="501" y="103">ENGLISH ACADEMY</text><circle class="uni-node" cx="662" cy="97" r="3"/>
+      </g>
+      <g class="uni-panel uni-panel--blue">
+        <rect x="22" y="358" width="150" height="42" rx="10"/><text x="37" y="385">3D WORLD</text><circle class="uni-node" cx="158" cy="379" r="3"/>
+      </g>
+      <g class="uni-panel uni-panel--violet">
+        <rect x="500" y="352" width="166" height="42" rx="10"/><text x="515" y="379">SPACE HUB</text><circle class="uni-node" cx="652" cy="373" r="3"/>
+      </g>
+      <g class="uni-panel">
+        <rect x="292" y="562" width="156" height="42" rx="10"/><text x="307" y="589">PROJECTS</text><circle class="uni-node" cx="434" cy="583" r="3"/>
+      </g>
+    </svg>
+  </div>
+  <div class="hero-vignette" aria-hidden="true"></div>
+  <div class="hero-noise" aria-hidden="true"></div>
+
+  <div class="container container--wide hero-inner">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="hero-badge"><span class="status-pulse"></span> {% trans "NOVA PLATFORM" %} <strong>/ 01</strong> — {% trans "ONLINE" %}</div>
+        <h1 class="hero-title">
+          <span>{% trans "Intelligence," %}</span>
+          <span class="title-muted">{% trans "rendered." %}</span>
+        </h1>
+        <p class="hero-subtitle">
+          {% trans "A single environment for thinking, building and exploring. Converse with real AI, step inside interactive worlds, and ship work that feels like the future." %}
+        </p>
+        <div class="hero-actions">
+          <a href="{% url 'ai_assistant:studio' %}" class="btn btn--primary btn--lg">{% trans "Enter AI Studio" %} <span aria-hidden="true">↗</span></a>
+          <a href="{% url 'core:world' %}" class="btn btn--ghost btn--lg">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.5 4 5.6 4 9s-1.4 6.5-4 9c-2.6-2.5-4-5.6-4-9s1.4-6.5 4-9Z"/></svg>
+            {% trans "Explore 3D World" %}
+          </a>
+        </div>
+        <div class="hero-meta">
+          <div class="hero-meta-item">
+            <span class="hero-meta-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m12 3 2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3Z"/></svg></span>
+            <span class="hero-meta-text"><strong>{% trans "Real AI, not theatre" %}</strong><span>{% trans "Server-side & honest" %}</span></span>
+          </div>
+          <div class="hero-meta-item">
+            <span class="hero-meta-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2 4 6v6c0 5 3.4 8.5 8 10 4.6-1.5 8-5 8-10V6l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <span class="hero-meta-text"><strong>{% trans "Secure by design" %}</strong><span>{% trans "Keys never reach the browser" %}</span></span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <div class="hero-scroll" aria-hidden="true"><span>{% trans "SCROLL" %}</span><div class="hero-scroll-line"></div></div>
+</section>
+
+<div class="trust-strip">
+  <div class="container trust-inner">
+    <span class="trust-label">{% trans "BUILT ON" %}</span>
+    <div class="trust-items">
+      <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m12 2 9 5-9 5-9-5 9-5Zm-9 10 9 5 9-5M3 17l9 5 9-5"/></svg> Django</span>
+      <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m12 2 9 5v10l-9 5-9-5V7l9-5Z"/><path d="m12 12 9-5M12 12v10M12 12 3 7"/></svg> Three.js</span>
+      <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 18 9 6l4 12 3-8 4 8"/><path d="M2 21h20"/></svg> GSAP</span>
+      <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M8 4v5"/></svg> REST API</span>
+      <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2a7 7 0 0 1 7 7c0 5-7 13-7 13S5 14 5 9a7 7 0 0 1 7-7Z"/><circle cx="12" cy="9" r="2.5"/></svg> {% trans "PostgreSQL ready" %}</span>
+    </div>
+  </div>
+</div>
+
+<section class="section" id="features">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">{% trans "The platform" %}</span>
+      <h2>{% trans "One space for every" %}<br><span class="text-gradient">{% trans "kind of thinking." %}</span></h2>
+      <p>{% trans "NOVA connects conversation, creation and exploration into a single coherent workflow — without the noise." %}</p>
+    </div>
+
+    <div class="feature-grid">
+      <article class="card feature-card" data-reveal>
+        <span class="feature-index">01</span>
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 12a8 8 0 0 1-8 8H8l-5 3 1.5-5A8 8 0 1 1 21 12Z"/><path d="M9 11h7M9 15h4"/></svg></div>
+        <h3>{% trans "AI Studio" %}</h3>
+        <p>{% trans "Real conversations, persisted locally and powered by your own provider key. No simulated intelligence, ever." %}</p>
+        <a class="feature-link" href="{% url 'ai_assistant:studio' %}">{% trans "Open studio" %} <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="card feature-card" data-reveal style="--reveal-delay: 80ms">
+        <span class="feature-index">02</span>
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m12 2 9 5v10l-9 5-9-5V7l9-5Z"/><path d="m12 12 9-5M12 12v10M12 12 3 7"/></svg></div>
+        <h3>{% trans "Spatial Worlds" %}</h3>
+        <p>{% trans "A real-time 3D environment with atmospheric lighting, particle fields and objects that respond to your cursor." %}</p>
+        <a class="feature-link" href="{% url 'core:world' %}">{% trans "Enter world" %} <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="card feature-card" data-reveal style="--reveal-delay: 160ms">
+        <span class="feature-index">03</span>
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11M14 13h4"/></svg></div>
+        <h3>{% trans "Project Atlas" %}</h3>
+        <p>{% trans "A curated catalog of ambitious work. Search, filter, publish and collect recognition from the community." %}</p>
+        <a class="feature-link" href="{% url 'projects:list' %}">{% trans "Browse projects" %} <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="card feature-card" data-reveal>
+        <span class="feature-index">04</span>
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2 4 6v6c0 5 3.4 8.5 8 10 4.6-1.5 8-5 8-10V6l-8-4Z"/><path d="M8 12h8M12 8v8"/></svg></div>
+        <h3>{% trans "Earned Progress" %}</h3>
+        <p>{% trans "Every meaningful action moves you forward. XP, levels, streaks and badges reflect real activity — not vanity metrics." %}</p>
+        <a class="feature-link" href="{% url 'achievements:leaderboard' %}">{% trans "See rankings" %} <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="card feature-card" data-reveal style="--reveal-delay: 80ms">
+        <span class="feature-index">05</span>
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M19 5l-3 3M8 16l-3 3"/></svg></div>
+        <h3>{% trans "Live Dashboard" %}</h3>
+        <p>{% trans "A calm, personal command centre with activity history, progress indicators and shortcuts to what matters next." %}</p>
+        <a class="feature-link" href="{% url 'dashboard:index' %}">{% trans "View dashboard" %} <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="card feature-card" data-reveal style="--reveal-delay: 160ms">
+        <span class="feature-index">06</span>
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 4l-4 16"/></svg></div>
+        <h3>{% trans "Developer API" %}</h3>
+        <p>{% trans "A documented REST API with session and token-friendly authentication, ready to power your own experiments." %}</p>
+        <a class="feature-link" href="{% url 'api:root' %}">{% trans "Explore API" %} <span aria-hidden="true">→</span></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="stats-band">
+  <div class="container">
+    <div class="stats-grid">
+      <div data-reveal><div class="stat-value" data-count="{{ stats.projects }}">0</div><div class="stat-label">{% trans "Projects indexed" %}</div></div>
+      <div class="stat-separator" aria-hidden="true"></div>
+      <div data-reveal><div class="stat-value" data-count="{{ stats.explorers }}">0</div><div class="stat-label">{% trans "Explorers" %}</div></div>
+      <div class="stat-separator" aria-hidden="true"></div>
+      <div data-reveal><div class="stat-value" data-count="{{ stats.badges }}">0</div><div class="stat-label">{% trans "Achievement types" %}</div></div>
+      <div class="stat-separator" aria-hidden="true"></div>
+      <div data-reveal><div class="stat-value" data-count="{{ stats.interactions }}">0</div><div class="stat-label">{% trans "Platform interactions" %}</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head section-head--center" data-reveal>
+      <span class="eyebrow">{% trans "Selected work" %}</span>
+      <h2>{% trans "Built by the" %} <span class="text-gradient">{% trans "NOVA community." %}</span></h2>
+      <p>{% trans "A glimpse of what happens when intelligent tools meet people with something to say." %}</p>
+    </div>
+    <div class="showcase-grid">
+      {% for project in featured %}
+      <a href="{{ project.get_absolute_url }}" class="card showcase-card" data-reveal style="--reveal-delay: {{ forloop.counter0 }}0ms">
+        <div class="showcase-cover">
+          {% if project.cover %}<img src="{{ project.cover.url }}" alt="{% blocktrans with title=project.title %}{{ title }} cover{% endblocktrans %}" loading="lazy" width="1200" height="675">{% endif %}
+          <span class="showcase-cat">{{ project.category.name }}</span>
+        </div>
+        <div class="showcase-body">
+          <h3>{{ project.title }}</h3>
+          <p>{{ project.summary }}</p>
+          <div class="showcase-foot"><span>{% blocktrans with owner=project.owner.username %}by {{ owner }}{% endblocktrans %}</span><span>↗ {% blocktrans with count=project.views %}{{ count }} views{% endblocktrans %}</span></div>
+        </div>
+      </a>
+      {% empty %}
+      <div class="empty-state" style="grid-column: 1/-1">
+        <h3>{% trans "The atlas is waiting" %}</h3>
+        <p>{% trans "No projects have been published yet. Be the first to put your work on the map." %}</p>
+        <a href="{% url 'projects:create' %}" class="btn btn--primary">{% trans "Publish a project" %}</a>
+      </div>
+      {% endfor %}
+    </div>
+    <div style="text-align:center;margin-top:36px" data-reveal>
+      <a href="{% url 'projects:list' %}" class="btn btn--ghost">{% trans "Explore the full catalog" %} <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">{% trans "How it works" %}</span>
+      <h2>{% trans "From curiosity to" %}<br><span class="text-gradient">{% trans "creation." %}</span></h2>
+    </div>
+    <div class="steps-grid">
+      <div class="step" data-reveal><h3>{% trans "Create your space" %}</h3><p>{% trans "Join in seconds. Your profile, XP and activity history become the home base for everything you do." %}</p></div>
+      <div class="step" data-reveal style="--reveal-delay: 80ms"><h3>{% trans "Think with NOVA" %}</h3><p>{% trans "Use AI Studio with your own API key. Conversations are saved, searchable and never faked." %}</p></div>
+      <div class="step" data-reveal style="--reveal-delay: 160ms"><h3>{% trans "Build & be seen" %}</h3><p>{% trans "Publish projects, explore the 3D world, earn badges and climb a leaderboard that rewards real work." %}</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container">
+    <div class="cta-panel" data-reveal>
+      <span class="eyebrow" style="justify-content:center">{% trans "Your next move" %}</span>
+      <h2>{% trans "The future rewards" %}<br><span class="text-gradient">{% trans "the curious." %}</span></h2>
+      <p>{% trans "Join a platform built for people who would rather make the next thing than talk about it." %}</p>
+      <div class="cta-actions">
+        {% if request.user.is_authenticated %}
+          <a href="{% url 'dashboard:index' %}" class="btn btn--primary btn--lg">{% trans "Open your dashboard" %} <span aria-hidden="true">↗</span></a>
+          <a href="{% url 'projects:create' %}" class="btn btn--ghost btn--lg">{% trans "Publish a project" %}</a>
+        {% else %}
+          <a href="{% url 'accounts:register' %}" class="btn btn--primary btn--lg">{% trans "Create your account" %} <span aria-hidden="true">↗</span></a>
+          <a href="{% url 'core:world' %}" class="btn btn--ghost btn--lg">{% trans "Take a look around" %}</a>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="{% static 'js/three-hero.js' %}?v=20261122f"></script>
+{% endblock %}

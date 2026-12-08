@@ -1,0 +1,186 @@
+{% extends "english/base.html" %}
+{% load i18n %}
+
+{% block english_title %}{% trans "English Analytics" %}{% endblock %}
+{% block english_heading %}{% trans "Your progress, from real data" %}{% endblock %}
+{% block english_lede %}{% trans "Every metric below is calculated from your recorded attempts, reviews and submissions." %}{% endblock %}
+
+{% block english_content %}
+  <div class="english-overview">
+    <article class="english-card english-level-card">
+      <div class="english-card__top">
+        <span class="english-label">{% trans "Current level" %}</span>
+        <span class="english-level-badge">{{ current_level }}</span>
+      </div>
+      <h2>{% trans "Learning streak" %}: {{ profile.streak }}</h2>
+      <p class="english-muted">{% trans "consecutive study days" %}</p>
+      <p class="english-stat-caption">{% trans "Longest streak" %}: {{ profile.longest_streak }}</p>
+      {% if placement %}
+        <p class="english-success-note">{% trans "Placement estimate" %}: {{ placement.estimated_level }}</p>
+      {% else %}
+        <p class="english-muted">{% trans "No placement estimate yet." %}</p>
+        <a class="english-text-link" href="{% url 'english:placement' %}">{% trans "Take placement" %} →</a>
+      {% endif %}
+    </article>
+
+    <article class="english-card english-stat-tile">
+      <span class="english-label">{% trans "Lessons completed" %}</span>
+      <strong class="english-big-number">{{ lessons_completed }}</strong>
+      <p class="english-muted">{% trans "finished lessons in the curriculum" %}</p>
+    </article>
+
+    <article class="english-card english-stat-tile">
+      <span class="english-label">{% trans "Quiz accuracy" %}</span>
+      <strong class="english-big-number">{% if accuracy is not None %}{{ accuracy }}%{% else %}—{% endif %}</strong>
+      <p class="english-muted">{{ attempt_count }} {% trans "recorded exercise attempts" %}</p>
+    </article>
+
+    <article class="english-card english-stat-tile">
+      <span class="english-label">{% trans "Grammar mastery" %}</span>
+      <strong class="english-big-number">{{ grammar.mastered }} / {{ grammar.total }}</strong>
+      <p class="english-muted">{% trans "topics mastered" %}</p>
+      <div class="english-progress"><span style="width: {% widthratio grammar.mastered grammar.total 100 %}%"></span></div>
+    </article>
+  </div>
+
+  <section class="english-section">
+    <div class="english-section__head">
+      <div>
+        <span class="english-label">{% trans "This week" %}</span>
+        <h2>{% trans "Weekly activity" %}</h2>
+      </div>
+      <a class="english-text-link" href="{% url 'english:daily' %}">{% trans "Daily plan" %} →</a>
+    </div>
+    <div class="english-card">
+      <div class="english-week-chart">
+        {% for day in weekly %}
+          <div class="english-week-day {% if forloop.last %}is-today{% endif %}">
+            <div class="english-week-bar-wrap"><div class="english-week-bar" style="height: {{ day.completed|default:0 }}px"></div></div>
+            <span class="english-week-label">{{ day.label }}</span>
+            <strong>{{ day.completed }}</strong>
+            <small>{{ day.xp }} XP</small>
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <div class="english-two-col">
+    <section class="english-section">
+      <div class="english-section__head">
+        <div>
+          <span class="english-label">{% trans "Grammar" %}</span>
+          <h2>{% trans "Topic mastery" %}</h2>
+        </div>
+        <a class="english-text-link" href="{% url 'english:grammar_master' %}">{% trans "Grammar Master" %} →</a>
+      </div>
+      <div class="english-card">
+        {% if grammar.rows %}
+          <div class="english-course-list">
+            {% for topic_id, values in grammar.rows %}
+              <a class="english-course-row" href="{% url 'english:grammar_topic' topic_id=topic_id %}">
+                <div class="english-course-row__head">
+                  <div>
+                    <strong>{{ topic_id }}</strong>
+                    <span>{{ values.correct_attempts }} / {{ values.total_attempts }} {% trans "correct attempts" %}</span>
+                  </div>
+                  <span class="english-percent">{{ values.mastery_score }}%</span>
+                </div>
+                <div class="english-progress"><span style="width: {{ values.mastery_score }}%"></span></div>
+                {% if values.mastered %}<small>{% trans "Mastered" %}</small>{% endif %}
+              </a>
+            {% endfor %}
+          </div>
+        {% else %}
+          <p class="english-muted">{% trans "No grammar attempts recorded yet." %}</p>
+        {% endif %}
+      </div>
+    </section>
+
+    <div class="english-stack">
+      <section class="english-card english-compact-card">
+        <span class="english-label">{% trans "Vocabulary" %}</span>
+        <h3>{% trans "Retention split" %}</h3>
+        <strong class="english-big-number">{{ vocabulary.total_tracked }}</strong>
+        <p class="english-muted">{% trans "words tracked" %} · {{ vocabulary.catalog_total }} {% trans "in catalog" %}</p>
+        <div class="english-split-bar" aria-hidden="true">
+          <span class="is-learned" style="width: {% widthratio vocabulary.counts.learned vocabulary.catalog_total 100 %}%"></span>
+          <span class="is-learning" style="width: {% widthratio vocabulary.counts.learning vocabulary.catalog_total 100 %}%"></span>
+          <span class="is-difficult" style="width: {% widthratio vocabulary.counts.difficult vocabulary.catalog_total 100 %}%"></span>
+        </div>
+        <ul class="english-checklist">
+          <li>{% trans "Learned" %}: {{ vocabulary.counts.learned }}</li>
+          <li>{% trans "Learning" %}: {{ vocabulary.counts.learning }}</li>
+          <li>{% trans "Difficult" %}: {{ vocabulary.counts.difficult }}</li>
+        </ul>
+        {% if vocabulary.due %}<p class="english-due-note">{{ vocabulary.due }} {% trans "words due for review" %}</p>{% endif %}
+        {% if vocabulary.accuracy is not None %}<p class="english-stat-caption">{% trans "Review accuracy" %}: {{ vocabulary.accuracy }}%</p>{% endif %}
+        <a class="english-text-link" href="{% url 'english:vocabulary' %}">{% trans "Vocabulary" %} →</a>
+      </section>
+
+      <section class="english-card english-compact-card">
+        <span class="english-label">{% trans "Mistakes" %}</span>
+        <h3>{% trans "Review queue" %}</h3>
+        <p>{{ mistakes.open }} {% trans "open" %} · {{ mistakes.resolved }} {% trans "resolved" %}</p>
+        <a class="english-text-link" href="{% url 'english:mistakes' %}">{% trans "Review mistakes" %} →</a>
+      </section>
+
+      {% if placement %}
+        <section class="english-card english-compact-card">
+          <span class="english-label">{% trans "Placement" %}</span>
+          <h3>{{ placement.estimated_level }} · {{ placement.score }}%</h3>
+          <p class="english-muted">{{ placement.correct_count }} / {{ placement.answered_count }} {% trans "correct answers" %}</p>
+          <a class="english-text-link" href="{% url 'english:placement_result' session_id=placement.session.id %}">{% trans "Full result" %} →</a>
+        </section>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="english-two-col">
+    <section class="english-section">
+      <div class="english-section__head">
+        <div>
+          <span class="english-label">{% trans "Writing" %}</span>
+          <h2>{% trans "Recent writing history" %}</h2>
+        </div>
+        <a class="english-text-link" href="{% url 'english:writing_lab' %}">{% trans "Writing Lab" %} →</a>
+      </div>
+      <div class="english-card">
+        {% if writing_history %}
+          <ul class="english-score-list">
+            {% for item in writing_history %}
+              <li>
+                <span>{% if item.title %}{{ item.title|truncatechars:72 }}{% else %}{{ item.prompt_id|truncatechars:72 }}{% endif %} <small>{{ item.created_at|date:"d M Y" }}</small></span>
+                <strong>{% if item.self_score %}{{ item.self_score }}/5{% else %}—{% endif %}</strong>
+              </li>
+            {% endfor %}
+          </ul>
+        {% else %}
+          <p class="english-muted">{% trans "No writing self-assessments saved yet." %}</p>
+        {% endif %}
+        <p class="english-muted">{% trans "Writing scores shown here are your own honest self-assessments, not AI grading." %}</p>
+      </div>
+    </section>
+
+    <section class="english-section">
+      <div class="english-section__head">
+        <div>
+          <span class="english-label">{% trans "Next steps" %}</span>
+          <h2>{% trans "Revision areas" %}</h2>
+        </div>
+      </div>
+      <div class="english-card">
+        {% if revision_areas %}
+          <ul class="english-checklist">
+            {% for area in revision_areas %}
+              <li><strong>{{ area.label|truncatechars:80 }}</strong> — {{ area.type }}</li>
+            {% endfor %}
+          </ul>
+        {% else %}
+          <p class="english-muted">{% trans "No revision areas flagged yet. Keep practising to reveal them." %}</p>
+        {% endif %}
+        <a class="english-text-link" href="{% url 'english:speaking_lab' %}">{% trans "Speaking & Listening Lab" %} →</a>
+      </div>
+    </section>
+  </div>
+{% endblock %}

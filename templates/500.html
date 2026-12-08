@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block title %}{% trans "Something went wrong" %} — NOVA{% endblock %}
+{% block content %}
+<div class="error-page">
+  <div>
+    <div class="error-code">500</div>
+    <h1>{% trans "A system hiccup." %}</h1>
+    <p>{% trans "Something went wrong on our side. The incident has been logged — please try again in a moment." %}</p>
+    <a href="{% url 'core:home' %}" class="btn btn--primary btn--lg">{% trans "Return to overview" %}</a>
+  </div>
+</div>
+{% endblock %}

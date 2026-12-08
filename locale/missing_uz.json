@@ -1,0 +1,202 @@
+[
+  {
+    "singular": "%(count)s day",
+    "plural": "%(count)s days"
+  },
+  {
+    "singular": "%(count)s message",
+    "plural": "%(count)s messages"
+  },
+  {
+    "singular": "%(label)s: %(count)s activities",
+    "plural": ""
+  },
+  {
+    "singular": "%(time)s ago",
+    "plural": ""
+  },
+  {
+    "singular": "<strong>AI is not configured on this server.</strong> Add <code>AI_API_KEY</code> to your <code>.env</code> file and restart Django to enable responses. NOVA will never pretend an API call happened. See <code>.env.example</code> for details.",
+    "plural": ""
+  },
+  {
+    "singular": "AWAITING CONFIGURATION",
+    "plural": ""
+  },
+  {
+    "singular": "Activity pages",
+    "plural": ""
+  },
+  {
+    "singular": "Ask a question, explore an idea or bring a problem. Your conversation is saved to your account.",
+    "plural": ""
+  },
+  {
+    "singular": "Begin a thought.",
+    "plural": ""
+  },
+  {
+    "singular": "Connected",
+    "plural": ""
+  },
+  {
+    "singular": "Critique my approach",
+    "plural": ""
+  },
+  {
+    "singular": "Delete %(title)s",
+    "plural": ""
+  },
+  {
+    "singular": "Delete conversation",
+    "plural": ""
+  },
+  {
+    "singular": "Earned %(date)s",
+    "plural": ""
+  },
+  {
+    "singular": "Edit profile",
+    "plural": ""
+  },
+  {
+    "singular": "Edit project",
+    "plural": ""
+  },
+  {
+    "singular": "Every badge has been earned. Remarkable.",
+    "plural": ""
+  },
+  {
+    "singular": "Explain a concept simply",
+    "plural": ""
+  },
+  {
+    "singular": "Get started",
+    "plural": ""
+  },
+  {
+    "singular": "Help me plan a project",
+    "plural": ""
+  },
+  {
+    "singular": "Level %(level)s · %(badges)s badges",
+    "plural": ""
+  },
+  {
+    "singular": "Like %(title)s",
+    "plural": ""
+  },
+  {
+    "singular": "Manage",
+    "plural": ""
+  },
+  {
+    "singular": "More in %(category)s",
+    "plural": ""
+  },
+  {
+    "singular": "NOVA is an immersive platform for intelligent tools, spatial experiences and ambitious builders.",
+    "plural": ""
+  },
+  {
+    "singular": "No activity recorded yet.",
+    "plural": ""
+  },
+  {
+    "singular": "No badges earned yet.",
+    "plural": ""
+  },
+  {
+    "singular": "No badges yet. Publishing your first project is a great place to start.",
+    "plural": ""
+  },
+  {
+    "singular": "No conversations yet. Start one below.",
+    "plural": ""
+  },
+  {
+    "singular": "No explorers yet.",
+    "plural": ""
+  },
+  {
+    "singular": "No projects found",
+    "plural": ""
+  },
+  {
+    "singular": "No projects have been published yet. Be the first to put your work on the map.",
+    "plural": ""
+  },
+  {
+    "singular": "No published projects yet.",
+    "plural": ""
+  },
+  {
+    "singular": "Nothing published yet.",
+    "plural": ""
+  },
+  {
+    "singular": "Open dashboard",
+    "plural": ""
+  },
+  {
+    "singular": "Open your dashboard",
+    "plural": ""
+  },
+  {
+    "singular": "POWERED BY %(model)s",
+    "plural": ""
+  },
+  {
+    "singular": "Publish project",
+    "plural": ""
+  },
+  {
+    "singular": "Publish your work",
+    "plural": ""
+  },
+  {
+    "singular": "Sign in to appreciate",
+    "plural": ""
+  },
+  {
+    "singular": "Sign out",
+    "plural": ""
+  },
+  {
+    "singular": "Standby",
+    "plural": ""
+  },
+  {
+    "singular": "Take a look around",
+    "plural": ""
+  },
+  {
+    "singular": "The atlas is waiting",
+    "plural": ""
+  },
+  {
+    "singular": "This explorer is still writing their story.",
+    "plural": ""
+  },
+  {
+    "singular": "Try a different search term or category — or be the first to publish something in this space.",
+    "plural": ""
+  },
+  {
+    "singular": "Your activity will appear here once you start exploring.",
+    "plural": ""
+  },
+  {
+    "singular": "Your collection",
+    "plural": ""
+  },
+  {
+    "singular": "by %(owner)s",
+    "plural": ""
+  },
+  {
+    "singular": "not configured",
+    "plural": ""
+  }
+]

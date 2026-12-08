@@ -1,0 +1,16 @@
+{% load i18n %}
+{# Shared language switcher. Uses NOVA's existing set_language view, cookie and #}
+{# context data; only the wrapper class changes between header/menu placements. #}
+<form class="language-switcher{% if switcher_class %} {{ switcher_class }}{% endif %}"
+      action="{% url 'set_language' %}" method="post"
+      aria-label="{% trans 'Language' %}">
+  {% csrf_token %}
+  <input type="hidden" name="next" value="{{ request.get_full_path }}">
+  {% for lang in LANGUAGES %}
+    <button type="submit" name="language" value="{{ lang.code }}"
+            lang="{{ lang.code }}" hreflang="{{ lang.code }}"
+            class="lang-btn{% if lang.code == current_language %} is-active{% endif %}"
+            aria-pressed="{% if lang.code == current_language %}true{% else %}false{% endif %}"
+            title="{{ lang.name }}">{{ lang.code|upper }}</button>
+  {% endfor %}
+</form>

@@ -1,0 +1,7138 @@
+[
+  {
+    "singular": "%(count)s day",
+    "plural": "%(count)s days"
+  },
+  {
+    "singular": "%(count)s earned",
+    "plural": "%(count)s earned"
+  },
+  {
+    "singular": "%(count)s event",
+    "plural": "%(count)s events"
+  },
+  {
+    "singular": "%(count)s message",
+    "plural": "%(count)s messages"
+  },
+  {
+    "singular": "%(count)s result found",
+    "plural": "%(count)s results found"
+  },
+  {
+    "singular": "%(count)s saved session",
+    "plural": "%(count)s saved sessions"
+  },
+  {
+    "singular": "%(count)s thread",
+    "plural": "%(count)s threads"
+  },
+  {
+    "singular": "%(count)s views",
+    "plural": ""
+  },
+  {
+    "singular": "%(label)s: %(count)s activities",
+    "plural": ""
+  },
+  {
+    "singular": "%(name)s (%(tier)s)",
+    "plural": ""
+  },
+  {
+    "singular": "%(name)s — NOVA",
+    "plural": ""
+  },
+  {
+    "singular": "%(role)s: %(content)s",
+    "plural": ""
+  },
+  {
+    "singular": "%(time)s ago",
+    "plural": ""
+  },
+  {
+    "singular": "%(title)s cover",
+    "plural": ""
+  },
+  {
+    "singular": "%(title)s — %(username)s",
+    "plural": ""
+  },
+  {
+    "singular": "%(user)s completed %(tour)s",
+    "plural": ""
+  },
+  {
+    "singular": "%(user)s saved %(title)s",
+    "plural": ""
+  },
+  {
+    "singular": "%(user)s studied %(entry)s",
+    "plural": ""
+  },
+  {
+    "singular": "%(user)s: %(challenge)s on %(date)s",
+    "plural": ""
+  },
+  {
+    "singular": "%(user)s: %(reason)s",
+    "plural": ""
+  },
+  {
+    "singular": "%(username)s commented on %(title)s",
+    "plural": ""
+  },
+  {
+    "singular": "%(username)s earned %(name)s",
+    "plural": ""
+  },
+  {
+    "singular": "%(username)s likes %(title)s",
+    "plural": ""
+  },
+  {
+    "singular": "%(username)s scored %(score)s on %(difficulty)s",
+    "plural": ""
+  },
+  {
+    "singular": "%(username)s: %(title)s",
+    "plural": ""
+  },
+  {
+    "singular": "%(xp)s XP until level %(level)s · Rank #%(rank)s",
+    "plural": ""
+  },
+  {
+    "singular": "+%(count)s XP",
+    "plural": ""
+  },
+  {
+    "singular": "1,392,700 km",
+    "plural": ""
+  },
+  {
+    "singular": "1.989 × 10³⁰ kg",
+    "plural": ""
+  },
+  {
+    "singular": "274 m/s²",
+    "plural": ""
+  },
+  {
+    "singular": "3D Explorer",
+    "plural": ""
+  },
+  {
+    "singular": "3D Planet Explorer",
+    "plural": ""
+  },
+  {
+    "singular": "3D World",
+    "plural": ""
+  },
+  {
+    "singular": "3D controls",
+    "plural": ""
+  },
+  {
+    "singular": "3D is unavailable here",
+    "plural": ""
+  },
+  {
+    "singular": "3D rendering is unavailable on this device.",
+    "plural": ""
+  },
+  {
+    "singular": "3D rendering is unavailable; showing the accessible 2D distance map.",
+    "plural": ""
+  },
+  {
+    "singular": "<strong>External AI calls are disabled in this build.</strong> Demo mode uses scripted local replies and is labelled everywhere. Nothing in demo mode is saved as an AI response. A real provider can be connected later without changing your conversations.",
+    "plural": ""
+  },
+  {
+    "singular": "A G-type main-sequence star whose fusion powers the Solar System and defines our unit of planetary distance.",
+    "plural": ""
+  },
+  {
+    "singular": "A basaltic crust beneath a dense carbon-dioxide atmosphere and an extremely hot surface.",
+    "plural": ""
+  },
+  {
+    "singular": "A basaltic crust thicker than Earth's, forming highlands, giant volcanoes and deep canyon systems.",
+    "plural": ""
+  },
+  {
+    "singular": "A bright star-forming region about 1,300 light-years away, visible as a fuzzy patch in Orion's sword.",
+    "plural": ""
+  },
+  {
+    "singular": "A brilliant binary star system only 8.6 light-years from Earth.",
+    "plural": ""
+  },
+  {
+    "singular": "A calm, personal command centre with activity history, progress indicators and shortcuts to what matters next.",
+    "plural": ""
+  },
+  {
+    "singular": "A central blend of heavy elements and hydrogen rather than a sharply bounded rock core.",
+    "plural": ""
+  },
+  {
+    "singular": "A central heavy-element core mixed with hydrogen and helium; its exact mass is model dependent.",
+    "plural": ""
+  },
+  {
+    "singular": "A comet's tail always points roughly away from the Sun, not behind its path of travel.",
+    "plural": ""
+  },
+  {
+    "singular": "A conducting metallic-hydrogen layer where helium droplets rain downward and release heat.",
+    "plural": ""
+  },
+  {
+    "singular": "A core rich in iron and sulfur, probably partly molten. Seismic data still leave its exact structure uncertain.",
+    "plural": ""
+  },
+  {
+    "singular": "A curated catalog of ambitious work. Search, filter, publish and collect recognition from the community.",
+    "plural": ""
+  },
+  {
+    "singular": "A day on Mercury (sunrise to sunrise) lasts about 176 Earth days — twice its year.",
+    "plural": ""
+  },
+  {
+    "singular": "A deep electrically conducting hydrogen layer that generates Jupiter's powerful magnetic field.",
+    "plural": ""
+  },
+  {
+    "singular": "A documented REST API with session and token-friendly authentication, ready to power your own experiments.",
+    "plural": ""
+  },
+  {
+    "singular": "A dodecahedral transmitter broadcasting quietly to everything else in the field.",
+    "plural": ""
+  },
+  {
+    "singular": "A dwarf planet in the asteroid belt with a dusty icy surface and evidence of brines below it.",
+    "plural": ""
+  },
+  {
+    "singular": "A famous short-period comet that returns to the inner Solar System about every 76 years.",
+    "plural": ""
+  },
+  {
+    "singular": "A fast-rotating A-type star in Lyra that once served as the pole star.",
+    "plural": ""
+  },
+  {
+    "singular": "A gas giant renowned for its bright ring system of ice and rock particles.",
+    "plural": ""
+  },
+  {
+    "singular": "A giant elliptical and spiral galaxy 31 million light-years away with a prominent dust lane.",
+    "plural": ""
+  },
+  {
+    "singular": "A glimpse of what happens when intelligent tools meet people with something to say.",
+    "plural": ""
+  },
+  {
+    "singular": "A heavily cratered crust shaped by early volcanic plains and billions of years of impacts.",
+    "plural": ""
+  },
+  {
+    "singular": "A hot ionic water–ammonia–methane layer that helps explain Neptune's strong internal heat flow.",
+    "plural": ""
+  },
+  {
+    "singular": "A hot water–ammonia–methane layer, likely ionic or superionic, surrounding the core.",
+    "plural": ""
+  },
+  {
+    "singular": "A hydrogen–helium envelope over the deep ionic mantle, feeding the planet's fast winds.",
+    "plural": ""
+  },
+  {
+    "singular": "A hydrogen–helium envelope that gradually blends into the deep ionic mantle.",
+    "plural": ""
+  },
+  {
+    "singular": "A large iron core. Venus has no strong global magnetic field, so the state and circulation of its core remain modeled.",
+    "plural": ""
+  },
+  {
+    "singular": "A large spiral galaxy on a collision course with the Milky Way in roughly four billion years.",
+    "plural": ""
+  },
+  {
+    "singular": "A liquid iron shell around the inner core. Its circulation still drives Mercury's weak global magnetic field.",
+    "plural": ""
+  },
+  {
+    "singular": "A liquid iron–nickel layer about 2,200 km thick. Its moving metal generates Earth's magnetic field.",
+    "plural": ""
+  },
+  {
+    "singular": "A living lattice at the centre of the world. Its geometry reorganises as you move around it.",
+    "plural": ""
+  },
+  {
+    "singular": "A logarithmic distance map of our neighbourhood and the wider universe.",
+    "plural": ""
+  },
+  {
+    "singular": "A methane-rich atmosphere that absorbs red light and gives Uranus its pale cyan color.",
+    "plural": ""
+  },
+  {
+    "singular": "A methane-rich atmosphere with dark storms and the fastest winds measured in the Solar System.",
+    "plural": ""
+  },
+  {
+    "singular": "A molecular-hydrogen and helium envelope surrounding the metallic interior.",
+    "plural": ""
+  },
+  {
+    "singular": "A moon",
+    "plural": ""
+  },
+  {
+    "singular": "A nearby stellar nursery where new stars and protoplanetary discs are forming.",
+    "plural": ""
+  },
+  {
+    "singular": "A planet",
+    "plural": ""
+  },
+  {
+    "singular": "A rapidly spinning neutron star at its centre powers the nebula's bright emission.",
+    "plural": ""
+  },
+  {
+    "singular": "A real-time 3D environment with atmospheric lighting, particle fields and objects that respond to your cursor.",
+    "plural": ""
+  },
+  {
+    "singular": "A record of the meaningful actions you've taken on NOVA.",
+    "plural": ""
+  },
+  {
+    "singular": "A red supergiant in Orion whose changing brightness reveals unstable outer layers.",
+    "plural": ""
+  },
+  {
+    "singular": "A relatively thin silicate mantle separating the metallic core from the cratered surface.",
+    "plural": ""
+  },
+  {
+    "singular": "A rock-rich central core. Ice-giant models differ on its size and composition.",
+    "plural": ""
+  },
+  {
+    "singular": "A rock-rich central core. Its mass and depth are not tightly constrained by observations.",
+    "plural": ""
+  },
+  {
+    "singular": "A rocky world wrapped in dense clouds, where extreme greenhouse warming makes it the hottest planet.",
+    "plural": ""
+  },
+  {
+    "singular": "A silicate mantle that fed ancient volcanism and may still host limited slow convection.",
+    "plural": ""
+  },
+  {
+    "singular": "A single environment for thinking, building and exploring with real AI, interactive worlds and ambitious builders.",
+    "plural": ""
+  },
+  {
+    "singular": "A single environment for thinking, building and exploring. Converse with real AI, step inside interactive worlds, and ship work that feels like the future.",
+    "plural": ""
+  },
+  {
+    "singular": "A snapshot of your adaptive placement result based on server-checked answers.",
+    "plural": ""
+  },
+  {
+    "singular": "A solid iron inner core beneath a deep liquid metal layer. Mercury's core fills most of the planet's radius.",
+    "plural": ""
+  },
+  {
+    "singular": "A solid iron–nickel sphere about 1,220 km in radius. Extreme pressure keeps it solid despite temperatures near 5,400°C.",
+    "plural": ""
+  },
+  {
+    "singular": "A star",
+    "plural": ""
+  },
+  {
+    "singular": "A star's mass determines its lifespan: massive stars burn quickly, while small red dwarfs can last trillions of years.",
+    "plural": ""
+  },
+  {
+    "singular": "A structured CEFR English curriculum with grammar, vocabulary, daily practice, IELTS and exam preparation inside NOVA.",
+    "plural": ""
+  },
+  {
+    "singular": "A system hiccup.",
+    "plural": ""
+  },
+  {
+    "singular": "A thick molecular-hydrogen envelope that gradually changes into metallic hydrogen at depth.",
+    "plural": ""
+  },
+  {
+    "singular": "A thick silicate layer about 2,900 km deep. Slow convection moves tectonic plates over millions of years.",
+    "plural": ""
+  },
+  {
+    "singular": "A thick silicate mantle linked to widespread volcanism and possible rising mantle plumes.",
+    "plural": ""
+  },
+  {
+    "singular": "A thin envelope of gases held by gravity. It regulates temperature, carries weather and, on some worlds, shields the surface from radiation.",
+    "plural": ""
+  },
+  {
+    "singular": "A torus knot with no beginning or end — a study in continuous systems and recursive thinking.",
+    "plural": ""
+  },
+  {
+    "singular": "A user with that username already exists.",
+    "plural": ""
+  },
+  {
+    "singular": "AI Studio",
+    "plural": ""
+  },
+  {
+    "singular": "AI Studio exchange",
+    "plural": ""
+  },
+  {
+    "singular": "AI conversations",
+    "plural": ""
+  },
+  {
+    "singular": "AI is not configured on this server.",
+    "plural": ""
+  },
+  {
+    "singular": "AI messages",
+    "plural": ""
+  },
+  {
+    "singular": "AU",
+    "plural": ""
+  },
+  {
+    "singular": "About 1 million°C",
+    "plural": ""
+  },
+  {
+    "singular": "About 100 million years",
+    "plural": ""
+  },
+  {
+    "singular": "About 100,000°C",
+    "plural": ""
+  },
+  {
+    "singular": "About 13.8 billion years",
+    "plural": ""
+  },
+  {
+    "singular": "About 15 million°C",
+    "plural": ""
+  },
+  {
+    "singular": "About 4.6 billion years",
+    "plural": ""
+  },
+  {
+    "singular": "About 5,500°C",
+    "plural": ""
+  },
+  {
+    "singular": "About 600 million years",
+    "plural": ""
+  },
+  {
+    "singular": "About this project",
+    "plural": ""
+  },
+  {
+    "singular": "About you",
+    "plural": ""
+  },
+  {
+    "singular": "Academy progress",
+    "plural": ""
+  },
+  {
+    "singular": "Access",
+    "plural": ""
+  },
+  {
+    "singular": "Account",
+    "plural": ""
+  },
+  {
+    "singular": "Account created — welcome aboard",
+    "plural": ""
+  },
+  {
+    "singular": "Account recovery",
+    "plural": ""
+  },
+  {
+    "singular": "Account security",
+    "plural": ""
+  },
+  {
+    "singular": "Account settings",
+    "plural": ""
+  },
+  {
+    "singular": "Accuracy",
+    "plural": ""
+  },
+  {
+    "singular": "Achievement",
+    "plural": ""
+  },
+  {
+    "singular": "Achievement types",
+    "plural": ""
+  },
+  {
+    "singular": "Achievements",
+    "plural": ""
+  },
+  {
+    "singular": "Achievements & Badges",
+    "plural": ""
+  },
+  {
+    "singular": "Active",
+    "plural": ""
+  },
+  {
+    "singular": "Active recall practice",
+    "plural": ""
+  },
+  {
+    "singular": "Activity breakdown",
+    "plural": ""
+  },
+  {
+    "singular": "Activity log",
+    "plural": ""
+  },
+  {
+    "singular": "Activity pages",
+    "plural": ""
+  },
+  {
+    "singular": "Activity pulse",
+    "plural": ""
+  },
+  {
+    "singular": "Adaptive Placement",
+    "plural": ""
+  },
+  {
+    "singular": "Adaptive scoring",
+    "plural": ""
+  },
+  {
+    "singular": "Add a note",
+    "plural": ""
+  },
+  {
+    "singular": "Administration",
+    "plural": ""
+  },
+  {
+    "singular": "Administrator",
+    "plural": ""
+  },
+  {
+    "singular": "Advanced",
+    "plural": ""
+  },
+  {
+    "singular": "After practice",
+    "plural": ""
+  },
+  {
+    "singular": "Age",
+    "plural": ""
+  },
+  {
+    "singular": "All badges",
+    "plural": ""
+  },
+  {
+    "singular": "All categories",
+    "plural": ""
+  },
+  {
+    "singular": "All grammar topics",
+    "plural": ""
+  },
+  {
+    "singular": "All items",
+    "plural": ""
+  },
+  {
+    "singular": "All objects",
+    "plural": ""
+  },
+  {
+    "singular": "All projects",
+    "plural": ""
+  },
+  {
+    "singular": "All targets",
+    "plural": ""
+  },
+  {
+    "singular": "All time",
+    "plural": ""
+  },
+  {
+    "singular": "All words",
+    "plural": ""
+  },
+  {
+    "singular": "Already completed today",
+    "plural": ""
+  },
+  {
+    "singular": "Already have an account?",
+    "plural": ""
+  },
+  {
+    "singular": "Also accepted",
+    "plural": ""
+  },
+  {
+    "singular": "Ammonia and ammonium-sulfide cloud bands above the deeper hydrogen atmosphere.",
+    "plural": ""
+  },
+  {
+    "singular": "An Earth-sized exoplanet orbiting a red dwarf about 580 light-years from Earth.",
+    "plural": ""
+  },
+  {
+    "singular": "An Earth-sized rocky planet receiving starlight similar in intensity to Mars.",
+    "plural": ""
+  },
+  {
+    "singular": "An account with this email already exists.",
+    "plural": ""
+  },
+  {
+    "singular": "An asteroid",
+    "plural": ""
+  },
+  {
+    "singular": "An environment where intelligence becomes tangible. Designed for builders, researchers and the quietly curious.",
+    "plural": ""
+  },
+  {
+    "singular": "An ice giant that rotates on its side, giving it extreme seasons and a pale cyan atmosphere.",
+    "plural": ""
+  },
+  {
+    "singular": "An infrared space observatory studying the first galaxies, star birth and exoplanet atmospheres.",
+    "plural": ""
+  },
+  {
+    "singular": "An octahedral lens that splits light into the platform's three signature frequencies.",
+    "plural": ""
+  },
+  {
+    "singular": "An original adaptive estimate of your current level, built from the NOVA question bank.",
+    "plural": ""
+  },
+  {
+    "singular": "An ultra-cool dwarf star about 40 light-years away with seven Earth-sized planets.",
+    "plural": ""
+  },
+  {
+    "singular": "Analytics",
+    "plural": ""
+  },
+  {
+    "singular": "Andromeda Galaxy",
+    "plural": ""
+  },
+  {
+    "singular": "Andromeda is visible to the unaided eye from a dark sky and contains roughly one trillion stars.",
+    "plural": ""
+  },
+  {
+    "singular": "Answer",
+    "plural": ""
+  },
+  {
+    "singular": "Answer explanations",
+    "plural": ""
+  },
+  {
+    "singular": "Answer guidance",
+    "plural": ""
+  },
+  {
+    "singular": "Answer option",
+    "plural": ""
+  },
+  {
+    "singular": "Answer saved.",
+    "plural": ""
+  },
+  {
+    "singular": "Answer the remaining objective exercises first.",
+    "plural": ""
+  },
+  {
+    "singular": "Answer this lesson's objective exercises before completing it.",
+    "plural": ""
+  },
+  {
+    "singular": "Answer-key-free practice",
+    "plural": ""
+  },
+  {
+    "singular": "Any listening playback in this test is synthesized browser speech generated from a transcript; there is no real audio recording.",
+    "plural": ""
+  },
+  {
+    "singular": "Any microphone recording you make in the speaking lab stays in this browser and is discarded when you leave the page. It is never uploaded.",
+    "plural": ""
+  },
+  {
+    "singular": "Apollo 11",
+    "plural": ""
+  },
+  {
+    "singular": "Apollo 11 landed Neil Armstrong and Buzz Aldrin on the Moon in July 1969.",
+    "plural": ""
+  },
+  {
+    "singular": "Apollo 11 was the culmination of the race to land people on the Moon before the end of the 1960s.",
+    "plural": ""
+  },
+  {
+    "singular": "Apply",
+    "plural": ""
+  },
+  {
+    "singular": "Appreciate",
+    "plural": ""
+  },
+  {
+    "singular": "Appreciation",
+    "plural": ""
+  },
+  {
+    "singular": "Approximate model.",
+    "plural": ""
+  },
+  {
+    "singular": "Architect",
+    "plural": ""
+  },
+  {
+    "singular": "Archivist",
+    "plural": ""
+  },
+  {
+    "singular": "Ask a question, explore an idea or bring a problem. Your conversation is saved to your account.",
+    "plural": ""
+  },
+  {
+    "singular": "Assistant",
+    "plural": ""
+  },
+  {
+    "singular": "Asteroids",
+    "plural": ""
+  },
+  {
+    "singular": "Atmosphere",
+    "plural": ""
+  },
+  {
+    "singular": "Attempt",
+    "plural": ""
+  },
+  {
+    "singular": "Attempts",
+    "plural": ""
+  },
+  {
+    "singular": "Audio notice",
+    "plural": ""
+  },
+  {
+    "singular": "Auto",
+    "plural": ""
+  },
+  {
+    "singular": "Auto-advance in",
+    "plural": ""
+  },
+  {
+    "singular": "Auto-rotate",
+    "plural": ""
+  },
+  {
+    "singular": "Available",
+    "plural": ""
+  },
+  {
+    "singular": "Avatar",
+    "plural": ""
+  },
+  {
+    "singular": "Avatar images must be 3 MB or smaller.",
+    "plural": ""
+  },
+  {
+    "singular": "Avatar images must be 4000 × 4000 pixels or smaller.",
+    "plural": ""
+  },
+  {
+    "singular": "Avoid these mistakes",
+    "plural": ""
+  },
+  {
+    "singular": "Axial tilt",
+    "plural": ""
+  },
+  {
+    "singular": "BUILT ON",
+    "plural": ""
+  },
+  {
+    "singular": "Back to catalog",
+    "plural": ""
+  },
+  {
+    "singular": "Back to dashboard",
+    "plural": ""
+  },
+  {
+    "singular": "Back to placement",
+    "plural": ""
+  },
+  {
+    "singular": "Back to sign in",
+    "plural": ""
+  },
+  {
+    "singular": "Badge collection",
+    "plural": ""
+  },
+  {
+    "singular": "Badge unlocked: %(name)s",
+    "plural": ""
+  },
+  {
+    "singular": "Badges",
+    "plural": ""
+  },
+  {
+    "singular": "Badges earned",
+    "plural": ""
+  },
+  {
+    "singular": "Badges to",
+    "plural": ""
+  },
+  {
+    "singular": "Balanced",
+    "plural": ""
+  },
+  {
+    "singular": "Band 6",
+    "plural": ""
+  },
+  {
+    "singular": "Band 7",
+    "plural": ""
+  },
+  {
+    "singular": "Band 8",
+    "plural": ""
+  },
+  {
+    "singular": "Band descriptors",
+    "plural": ""
+  },
+  {
+    "singular": "Bars use a logarithmic scale so very different magnitudes remain readable.",
+    "plural": ""
+  },
+  {
+    "singular": "Basaltic crust",
+    "plural": ""
+  },
+  {
+    "singular": "Beacon Twelve",
+    "plural": ""
+  },
+  {
+    "singular": "Begin a thought.",
+    "plural": ""
+  },
+  {
+    "singular": "Beginner",
+    "plural": ""
+  },
+  {
+    "singular": "Best quiz score",
+    "plural": ""
+  },
+  {
+    "singular": "Best recent results",
+    "plural": ""
+  },
+  {
+    "singular": "Black Holes",
+    "plural": ""
+  },
+  {
+    "singular": "Black holes",
+    "plural": ""
+  },
+  {
+    "singular": "Black holes are not cosmic vacuum cleaners; from a distance their gravity behaves like any other mass.",
+    "plural": ""
+  },
+  {
+    "singular": "Bloom: off",
+    "plural": ""
+  },
+  {
+    "singular": "Bloom: on",
+    "plural": ""
+  },
+  {
+    "singular": "Bloom: unavailable",
+    "plural": ""
+  },
+  {
+    "singular": "Bodies studied",
+    "plural": ""
+  },
+  {
+    "singular": "Bookmark",
+    "plural": ""
+  },
+  {
+    "singular": "Bookmarks and notes saved to your account and searchable in every language view.",
+    "plural": ""
+  },
+  {
+    "singular": "Breadcrumb",
+    "plural": ""
+  },
+  {
+    "singular": "Breakdown",
+    "plural": ""
+  },
+  {
+    "singular": "Bronze",
+    "plural": ""
+  },
+  {
+    "singular": "Browse projects",
+    "plural": ""
+  },
+  {
+    "singular": "Browse word collections",
+    "plural": ""
+  },
+  {
+    "singular": "Build & be seen",
+    "plural": ""
+  },
+  {
+    "singular": "Build real English ability, one measured lesson at a time.",
+    "plural": ""
+  },
+  {
+    "singular": "Built by the",
+    "plural": ""
+  },
+  {
+    "singular": "Built with Django, Three.js & intention",
+    "plural": ""
+  },
+  {
+    "singular": "CEFR Preparation",
+    "plural": ""
+  },
+  {
+    "singular": "CEFR level",
+    "plural": ""
+  },
+  {
+    "singular": "CEFR levels",
+    "plural": ""
+  },
+  {
+    "singular": "CEFR mock tests",
+    "plural": ""
+  },
+  {
+    "singular": "CELESTIAL BODY",
+    "plural": ""
+  },
+  {
+    "singular": "CLICK",
+    "plural": ""
+  },
+  {
+    "singular": "COMPARE METRIC",
+    "plural": ""
+  },
+  {
+    "singular": "CONTINUUM",
+    "plural": ""
+  },
+  {
+    "singular": "CONTROLS",
+    "plural": ""
+  },
+  {
+    "singular": "CORE ARTIFACT",
+    "plural": ""
+  },
+  {
+    "singular": "CROSS-SECTION",
+    "plural": ""
+  },
+  {
+    "singular": "CURRENT STOP",
+    "plural": ""
+  },
+  {
+    "singular": "Cached copy",
+    "plural": ""
+  },
+  {
+    "singular": "Calculated from studied planets, missions, deep-space objects, tour completions and quiz mastery.",
+    "plural": ""
+  },
+  {
+    "singular": "Callisto",
+    "plural": ""
+  },
+  {
+    "singular": "Cancel",
+    "plural": ""
+  },
+  {
+    "singular": "Carbon dioxide",
+    "plural": ""
+  },
+  {
+    "singular": "Carbon dioxide atmosphere over basaltic crust, with sulphuric-acid clouds",
+    "plural": ""
+  },
+  {
+    "singular": "Case",
+    "plural": ""
+  },
+  {
+    "singular": "Cassini",
+    "plural": ""
+  },
+  {
+    "singular": "Cassini observed plumes erupting from cracks near Enceladus's south pole.",
+    "plural": ""
+  },
+  {
+    "singular": "Cassini reached Saturn in 2004 and spent 13 years in orbit before a deliberate plunge into the planet in 2017.",
+    "plural": ""
+  },
+  {
+    "singular": "Catalog",
+    "plural": ""
+  },
+  {
+    "singular": "Categories",
+    "plural": ""
+  },
+  {
+    "singular": "Category",
+    "plural": ""
+  },
+  {
+    "singular": "Ceres",
+    "plural": ""
+  },
+  {
+    "singular": "Challenge completions",
+    "plural": ""
+  },
+  {
+    "singular": "Challenge streak",
+    "plural": ""
+  },
+  {
+    "singular": "Change difficulty",
+    "plural": ""
+  },
+  {
+    "singular": "Change password",
+    "plural": ""
+  },
+  {
+    "singular": "Changing distance from the Sun",
+    "plural": ""
+  },
+  {
+    "singular": "Charts are built only from your saved NOVA records.",
+    "plural": ""
+  },
+  {
+    "singular": "Check",
+    "plural": ""
+  },
+  {
+    "singular": "Check answer",
+    "plural": ""
+  },
+  {
+    "singular": "Check answers only",
+    "plural": ""
+  },
+  {
+    "singular": "Check your email",
+    "plural": ""
+  },
+  {
+    "singular": "Check your inbox",
+    "plural": ""
+  },
+  {
+    "singular": "Chemical burning",
+    "plural": ""
+  },
+  {
+    "singular": "Choose a difficulty to begin.",
+    "plural": ""
+  },
+  {
+    "singular": "Choose a new password",
+    "plural": ""
+  },
+  {
+    "singular": "Choose a preparation area",
+    "plural": ""
+  },
+  {
+    "singular": "Choose a score from 1 to 5.",
+    "plural": ""
+  },
+  {
+    "singular": "Choose a self-assessment score from 1 to 5.",
+    "plural": ""
+  },
+  {
+    "singular": "Choose a strong password and confirm it below.",
+    "plural": ""
+  },
+  {
+    "singular": "Choose an answer before reviewing this word.",
+    "plural": ""
+  },
+  {
+    "singular": "Choose the Uzbek meaning of “%(word)s”.",
+    "plural": ""
+  },
+  {
+    "singular": "Choose two or three bodies and explore their measured properties side by side.",
+    "plural": ""
+  },
+  {
+    "singular": "Choose...",
+    "plural": ""
+  },
+  {
+    "singular": "Click a planet to reveal its scientific profile. Drag to orbit the camera.",
+    "plural": ""
+  },
+  {
+    "singular": "Closest badge",
+    "plural": ""
+  },
+  {
+    "singular": "Cloud layers",
+    "plural": ""
+  },
+  {
+    "singular": "Comets",
+    "plural": ""
+  },
+  {
+    "singular": "Comma-separated technologies",
+    "plural": ""
+  },
+  {
+    "singular": "Comments must be 2000 characters or fewer.",
+    "plural": ""
+  },
+  {
+    "singular": "Comments must be at least 2 characters.",
+    "plural": ""
+  },
+  {
+    "singular": "Common mistakes",
+    "plural": ""
+  },
+  {
+    "singular": "Community",
+    "plural": ""
+  },
+  {
+    "singular": "Community rankings",
+    "plural": ""
+  },
+  {
+    "singular": "Compare worlds, follow real missions, inspect planetary layers, test your knowledge and take a guided tour.",
+    "plural": ""
+  },
+  {
+    "singular": "Comparison",
+    "plural": ""
+  },
+  {
+    "singular": "Complete",
+    "plural": ""
+  },
+  {
+    "singular": "Complete CEFR curriculum",
+    "plural": ""
+  },
+  {
+    "singular": "Complete a Space Tour",
+    "plural": ""
+  },
+  {
+    "singular": "Complete a lesson to start earning English badges.",
+    "plural": ""
+  },
+  {
+    "singular": "Complete all sixty NOVA English Academy lessons.",
+    "plural": ""
+  },
+  {
+    "singular": "Complete challenge",
+    "plural": ""
+  },
+  {
+    "singular": "Complete five English grammar lessons.",
+    "plural": ""
+  },
+  {
+    "singular": "Complete five English reading lessons.",
+    "plural": ""
+  },
+  {
+    "singular": "Complete lesson",
+    "plural": ""
+  },
+  {
+    "singular": "Complete three guided space tours.",
+    "plural": ""
+  },
+  {
+    "singular": "Complete your first NOVA English Academy lesson.",
+    "plural": ""
+  },
+  {
+    "singular": "Completed",
+    "plural": ""
+  },
+  {
+    "singular": "Completed a daily space challenge",
+    "plural": ""
+  },
+  {
+    "singular": "Completed a guided space tour",
+    "plural": ""
+  },
+  {
+    "singular": "Completed a tour",
+    "plural": ""
+  },
+  {
+    "singular": "Completed an English daily task",
+    "plural": ""
+  },
+  {
+    "singular": "Completed an English exercise",
+    "plural": ""
+  },
+  {
+    "singular": "Completed an English lesson",
+    "plural": ""
+  },
+  {
+    "singular": "Completed challenges",
+    "plural": ""
+  },
+  {
+    "singular": "Completed tours",
+    "plural": ""
+  },
+  {
+    "singular": "Composition",
+    "plural": ""
+  },
+  {
+    "singular": "Confirmed that Jezero held a long-lived lake and recorded organic molecules in Martian rocks.",
+    "plural": ""
+  },
+  {
+    "singular": "Confirmed water ice in permanently shadowed polar craters and measured Mercury's shrinking crust.",
+    "plural": ""
+  },
+  {
+    "singular": "Connected",
+    "plural": ""
+  },
+  {
+    "singular": "Continue",
+    "plural": ""
+  },
+  {
+    "singular": "Continue Learning",
+    "plural": ""
+  },
+  {
+    "singular": "Continue a conversation",
+    "plural": ""
+  },
+  {
+    "singular": "Continuous observation from orbit and the surface",
+    "plural": ""
+  },
+  {
+    "singular": "Conversation not found.",
+    "plural": ""
+  },
+  {
+    "singular": "Conversation title",
+    "plural": ""
+  },
+  {
+    "singular": "Conversations",
+    "plural": ""
+  },
+  {
+    "singular": "Core",
+    "plural": ""
+  },
+  {
+    "singular": "Core temperature",
+    "plural": ""
+  },
+  {
+    "singular": "Correct",
+    "plural": ""
+  },
+  {
+    "singular": "Correct answer",
+    "plural": ""
+  },
+  {
+    "singular": "Correct answers",
+    "plural": ""
+  },
+  {
+    "singular": "Correct answers today",
+    "plural": ""
+  },
+  {
+    "singular": "Correct retries",
+    "plural": ""
+  },
+  {
+    "singular": "Correct so far",
+    "plural": ""
+  },
+  {
+    "singular": "Correct!",
+    "plural": ""
+  },
+  {
+    "singular": "Cosmic Scholar",
+    "plural": ""
+  },
+  {
+    "singular": "Could not check this answer.",
+    "plural": ""
+  },
+  {
+    "singular": "Could not complete this lesson.",
+    "plural": ""
+  },
+  {
+    "singular": "Could not create conversation.",
+    "plural": ""
+  },
+  {
+    "singular": "Could not delete that conversation.",
+    "plural": ""
+  },
+  {
+    "singular": "Could not rename that conversation.",
+    "plural": ""
+  },
+  {
+    "singular": "Could not save your answer. Please try again.",
+    "plural": ""
+  },
+  {
+    "singular": "Could not update appreciation. Please try again.",
+    "plural": ""
+  },
+  {
+    "singular": "Course progress",
+    "plural": ""
+  },
+  {
+    "singular": "Courses",
+    "plural": ""
+  },
+  {
+    "singular": "Cover image (optional)",
+    "plural": ""
+  },
+  {
+    "singular": "Cover images must be 5 MB or smaller.",
+    "plural": ""
+  },
+  {
+    "singular": "Crab Nebula",
+    "plural": ""
+  },
+  {
+    "singular": "Crafted for the curious.",
+    "plural": ""
+  },
+  {
+    "singular": "Create account",
+    "plural": ""
+  },
+  {
+    "singular": "Create an account",
+    "plural": ""
+  },
+  {
+    "singular": "Create your account",
+    "plural": ""
+  },
+  {
+    "singular": "Create your account to save conversations, publish projects and track your progress.",
+    "plural": ""
+  },
+  {
+    "singular": "Create your space",
+    "plural": ""
+  },
+  {
+    "singular": "Creator",
+    "plural": ""
+  },
+  {
+    "singular": "Credits",
+    "plural": ""
+  },
+  {
+    "singular": "Criteria value must be at least 1.",
+    "plural": ""
+  },
+  {
+    "singular": "Criterion",
+    "plural": ""
+  },
+  {
+    "singular": "Critique my approach",
+    "plural": ""
+  },
+  {
+    "singular": "Crust",
+    "plural": ""
+  },
+  {
+    "singular": "Curator",
+    "plural": ""
+  },
+  {
+    "singular": "Curiosity used a sky-crane landing in Gale Crater in 2012 to begin a long survey of Martian habitability.",
+    "plural": ""
+  },
+  {
+    "singular": "Current level",
+    "plural": ""
+  },
+  {
+    "singular": "Current password",
+    "plural": ""
+  },
+  {
+    "singular": "Current streak",
+    "plural": ""
+  },
+  {
+    "singular": "Curriculum",
+    "plural": ""
+  },
+  {
+    "singular": "Curriculum lessons",
+    "plural": ""
+  },
+  {
+    "singular": "DAILY STREAK",
+    "plural": ""
+  },
+  {
+    "singular": "DEMO · NOT AI",
+    "plural": ""
+  },
+  {
+    "singular": "DEMO · NOT SAVED",
+    "plural": ""
+  },
+  {
+    "singular": "DIFFICULTY",
+    "plural": ""
+  },
+  {
+    "singular": "DISTANCE FROM EARTH",
+    "plural": ""
+  },
+  {
+    "singular": "DISTANCE RINGS",
+    "plural": ""
+  },
+  {
+    "singular": "DRAG",
+    "plural": ""
+  },
+  {
+    "singular": "Daily Challenges",
+    "plural": ""
+  },
+  {
+    "singular": "Daily English Practice",
+    "plural": ""
+  },
+  {
+    "singular": "Daily Practice",
+    "plural": ""
+  },
+  {
+    "singular": "Daily Quiz",
+    "plural": ""
+  },
+  {
+    "singular": "Daily Space Challenges",
+    "plural": ""
+  },
+  {
+    "singular": "Daily XP",
+    "plural": ""
+  },
+  {
+    "singular": "Daily XP earned",
+    "plural": ""
+  },
+  {
+    "singular": "Daily accuracy",
+    "plural": ""
+  },
+  {
+    "singular": "Daily challenges completed",
+    "plural": ""
+  },
+  {
+    "singular": "Daily goal",
+    "plural": ""
+  },
+  {
+    "singular": "Daily plan",
+    "plural": ""
+  },
+  {
+    "singular": "Daily streak",
+    "plural": ""
+  },
+  {
+    "singular": "Dashboard",
+    "plural": ""
+  },
+  {
+    "singular": "Dawn was the first spacecraft to orbit two different worlds beyond Earth: Vesta and Ceres.",
+    "plural": ""
+  },
+  {
+    "singular": "Day streak",
+    "plural": ""
+  },
+  {
+    "singular": "Deep Thinker",
+    "plural": ""
+  },
+  {
+    "singular": "Deep dive",
+    "plural": ""
+  },
+  {
+    "singular": "Deep space",
+    "plural": ""
+  },
+  {
+    "singular": "Deep-space objects studied",
+    "plural": ""
+  },
+  {
+    "singular": "Delete %(title)s",
+    "plural": ""
+  },
+  {
+    "singular": "Delete %(title)s permanently?",
+    "plural": ""
+  },
+  {
+    "singular": "Delete conversation",
+    "plural": ""
+  },
+  {
+    "singular": "Delete project",
+    "plural": ""
+  },
+  {
+    "singular": "Delete this conversation permanently?",
+    "plural": ""
+  },
+  {
+    "singular": "Delete this project permanently?",
+    "plural": ""
+  },
+  {
+    "singular": "Demo URL (optional)",
+    "plural": ""
+  },
+  {
+    "singular": "Demo mode",
+    "plural": ""
+  },
+  {
+    "singular": "Demo mode is on. Replies are scripted locally and are never saved as AI responses.",
+    "plural": ""
+  },
+  {
+    "singular": "Demo reply — Check the goal, the evidence and the weakest assumption. Then change one thing and measure the result. This is a scripted example, not an AI-generated answer.",
+    "plural": ""
+  },
+  {
+    "singular": "Demo reply — I would define the idea in one sentence, give a concrete example, then connect it to something you already know. This is a scripted example, not an AI-generated answer.",
+    "plural": ""
+  },
+  {
+    "singular": "Demo reply — NOVA would clarify the goal, outline two or three options and suggest a next step. This is a scripted example, not an AI-generated answer.",
+    "plural": ""
+  },
+  {
+    "singular": "Demo reply — Start with the outcome, list three milestones, then choose the smallest first step you can finish today. This is a scripted example, not an AI-generated answer.",
+    "plural": ""
+  },
+  {
+    "singular": "Demonstration activity",
+    "plural": ""
+  },
+  {
+    "singular": "Describe the problem, approach and outcome.",
+    "plural": ""
+  },
+  {
+    "singular": "Description",
+    "plural": ""
+  },
+  {
+    "singular": "Desktop",
+    "plural": ""
+  },
+  {
+    "singular": "Detailed explanation in Uzbek",
+    "plural": ""
+  },
+  {
+    "singular": "Determine whether Mars ever had environments capable of supporting microbial life.",
+    "plural": ""
+  },
+  {
+    "singular": "Developed by NASA, ESA and CSA, Webb unfolded its 6.5-metre mirror after launch and began science operations in 2022.",
+    "plural": ""
+  },
+  {
+    "singular": "Developer API",
+    "plural": ""
+  },
+  {
+    "singular": "Diameter",
+    "plural": ""
+  },
+  {
+    "singular": "Did you know?",
+    "plural": ""
+  },
+  {
+    "singular": "Difficult",
+    "plural": ""
+  },
+  {
+    "singular": "Difficult word",
+    "plural": ""
+  },
+  {
+    "singular": "Difficulty",
+    "plural": ""
+  },
+  {
+    "singular": "Difficulty range",
+    "plural": ""
+  },
+  {
+    "singular": "Diluted core",
+    "plural": ""
+  },
+  {
+    "singular": "Discover a Planet",
+    "plural": ""
+  },
+  {
+    "singular": "Discovered by William Herschel in 1781",
+    "plural": ""
+  },
+  {
+    "singular": "Discovered water plumes on Enceladus and revealed Titan's lakes of liquid methane.",
+    "plural": ""
+  },
+  {
+    "singular": "Discovery",
+    "plural": ""
+  },
+  {
+    "singular": "Discussion",
+    "plural": ""
+  },
+  {
+    "singular": "Display scale: planet sizes, orbital distances and speeds are visualised independently for clarity. The scientific values above use real measurements.",
+    "plural": ""
+  },
+  {
+    "singular": "Distance from Sun",
+    "plural": ""
+  },
+  {
+    "singular": "Done",
+    "plural": ""
+  },
+  {
+    "singular": "Draft",
+    "plural": ""
+  },
+  {
+    "singular": "Draft saved. Only you can see it until you publish.",
+    "plural": ""
+  },
+  {
+    "singular": "Draft updated.",
+    "plural": ""
+  },
+  {
+    "singular": "Drafts are hidden from the public catalog.",
+    "plural": ""
+  },
+  {
+    "singular": "Drag to rotate · scroll or pinch to zoom",
+    "plural": ""
+  },
+  {
+    "singular": "Due",
+    "plural": ""
+  },
+  {
+    "singular": "Due today",
+    "plural": ""
+  },
+  {
+    "singular": "Each lesson includes an introduction, Uzbek explanation, English rules, structures, examples, common mistakes, practice exercises and homework.",
+    "plural": ""
+  },
+  {
+    "singular": "Each mock test contains ten server-validated objective exercises. Answers are never sent to the browser before submission.",
+    "plural": ""
+  },
+  {
+    "singular": "Each tag must be 32 characters or fewer.",
+    "plural": ""
+  },
+  {
+    "singular": "Each task gives you original prompts, model answers, vocabulary, a paragraph plan and a transparent rubric. Your submission is an honest self-assessment; NOVA does not claim AI essay grading.",
+    "plural": ""
+  },
+  {
+    "singular": "Earn %(xp)s more XP to reach level %(level)s.",
+    "plural": ""
+  },
+  {
+    "singular": "Earn three achievement badges.",
+    "plural": ""
+  },
+  {
+    "singular": "Earn your first 100 XP on NOVA.",
+    "plural": ""
+  },
+  {
+    "singular": "Earned",
+    "plural": ""
+  },
+  {
+    "singular": "Earned %(date)s",
+    "plural": ""
+  },
+  {
+    "singular": "Earned Progress",
+    "plural": ""
+  },
+  {
+    "singular": "Earned a new badge",
+    "plural": ""
+  },
+  {
+    "singular": "Earth",
+    "plural": ""
+  },
+  {
+    "singular": "Earth's 23.4° axial tilt changes how sunlight is distributed through the year.",
+    "plural": ""
+  },
+  {
+    "singular": "Earth's Moon",
+    "plural": ""
+  },
+  {
+    "singular": "Earth's axial tilt",
+    "plural": ""
+  },
+  {
+    "singular": "Earth's interior has four distinct layers.",
+    "plural": ""
+  },
+  {
+    "singular": "Earth's only natural satellite, shaped by impacts and stabilising our planet's axial tilt.",
+    "plural": ""
+  },
+  {
+    "singular": "Earth's thin, solid outer shell, averaging only 15–20 km thick. It forms the continents and ocean floors.",
+    "plural": ""
+  },
+  {
+    "singular": "Eco",
+    "plural": ""
+  },
+  {
+    "singular": "Eco mode: off",
+    "plural": ""
+  },
+  {
+    "singular": "Eco mode: on",
+    "plural": ""
+  },
+  {
+    "singular": "Edit profile",
+    "plural": ""
+  },
+  {
+    "singular": "Edit project",
+    "plural": ""
+  },
+  {
+    "singular": "Edmund Halley predicted its return in 1758; it was the first comet recognised as periodic.",
+    "plural": ""
+  },
+  {
+    "singular": "Eight",
+    "plural": ""
+  },
+  {
+    "singular": "Email",
+    "plural": ""
+  },
+  {
+    "singular": "Email address",
+    "plural": ""
+  },
+  {
+    "singular": "Enceladus",
+    "plural": ""
+  },
+  {
+    "singular": "Encyclopedia",
+    "plural": ""
+  },
+  {
+    "singular": "Endless Loop",
+    "plural": ""
+  },
+  {
+    "singular": "Energy generation",
+    "plural": ""
+  },
+  {
+    "singular": "English Academy",
+    "plural": ""
+  },
+  {
+    "singular": "English Academy Graduate",
+    "plural": ""
+  },
+  {
+    "singular": "English Academy navigation",
+    "plural": ""
+  },
+  {
+    "singular": "English Analytics",
+    "plural": ""
+  },
+  {
+    "singular": "English Curriculum",
+    "plural": ""
+  },
+  {
+    "singular": "English Dashboard",
+    "plural": ""
+  },
+  {
+    "singular": "English Level",
+    "plural": ""
+  },
+  {
+    "singular": "English Mock Tests",
+    "plural": ""
+  },
+  {
+    "singular": "English Vocabulary",
+    "plural": ""
+  },
+  {
+    "singular": "English grammar lessons completed",
+    "plural": ""
+  },
+  {
+    "singular": "English lessons completed",
+    "plural": ""
+  },
+  {
+    "singular": "English lessons completed for graduation",
+    "plural": ""
+  },
+  {
+    "singular": "English placement estimate",
+    "plural": ""
+  },
+  {
+    "singular": "English reading lessons completed",
+    "plural": ""
+  },
+  {
+    "singular": "English rules",
+    "plural": ""
+  },
+  {
+    "singular": "English rules and formulas",
+    "plural": ""
+  },
+  {
+    "singular": "English words learned",
+    "plural": ""
+  },
+  {
+    "singular": "English writing reflections",
+    "plural": ""
+  },
+  {
+    "singular": "Enter 3D World",
+    "plural": ""
+  },
+  {
+    "singular": "Enter AI Studio",
+    "plural": ""
+  },
+  {
+    "singular": "Enter a title.",
+    "plural": ""
+  },
+  {
+    "singular": "Enter the email address on your NOVA account. If it exists, we will send a secure reset link.",
+    "plural": ""
+  },
+  {
+    "singular": "Enter to send · Shift + Enter for a new line · Demo replies are scripted locally and are never saved as AI responses",
+    "plural": ""
+  },
+  {
+    "singular": "Enter to send · Shift + Enter for a new line · Messages are sent to your configured provider",
+    "plural": ""
+  },
+  {
+    "singular": "Enter world",
+    "plural": ""
+  },
+  {
+    "singular": "Enter your current password to change your email address.",
+    "plural": ""
+  },
+  {
+    "singular": "Entered the 3D World",
+    "plural": ""
+  },
+  {
+    "singular": "Entered the Space Hub",
+    "plural": ""
+  },
+  {
+    "singular": "Environment",
+    "plural": ""
+  },
+  {
+    "singular": "Essay editor",
+    "plural": ""
+  },
+  {
+    "singular": "Estimated level",
+    "plural": ""
+  },
+  {
+    "singular": "Every answer is data. Try another run.",
+    "plural": ""
+  },
+  {
+    "singular": "Every badge has been earned.",
+    "plural": ""
+  },
+  {
+    "singular": "Every badge has been earned. Remarkable.",
+    "plural": ""
+  },
+  {
+    "singular": "Every item below comes from a real, server-checked incorrect answer. Review the explanation and retry the lesson.",
+    "plural": ""
+  },
+  {
+    "singular": "Every lesson is complete. Amazing work!",
+    "plural": ""
+  },
+  {
+    "singular": "Every meaningful action moves you forward. XP, levels, streaks and badges reflect real activity — not vanity metrics.",
+    "plural": ""
+  },
+  {
+    "singular": "Every metric below is calculated from your recorded attempts, reviews and submissions.",
+    "plural": ""
+  },
+  {
+    "singular": "Every part of English, in one path",
+    "plural": ""
+  },
+  {
+    "singular": "Everything here comes from saved NOVA records — no demo numbers.",
+    "plural": ""
+  },
+  {
+    "singular": "Exam task",
+    "plural": ""
+  },
+  {
+    "singular": "Example",
+    "plural": ""
+  },
+  {
+    "singular": "Examples",
+    "plural": ""
+  },
+  {
+    "singular": "Examples with Uzbek translations",
+    "plural": ""
+  },
+  {
+    "singular": "Excellent",
+    "plural": ""
+  },
+  {
+    "singular": "Exceptions",
+    "plural": ""
+  },
+  {
+    "singular": "Exceptions and special cases",
+    "plural": ""
+  },
+  {
+    "singular": "Exchange 25 messages in AI Studio.",
+    "plural": ""
+  },
+  {
+    "singular": "Exercise",
+    "plural": ""
+  },
+  {
+    "singular": "Exercises",
+    "plural": ""
+  },
+  {
+    "singular": "Exit demo",
+    "plural": ""
+  },
+  {
+    "singular": "Exoplanets",
+    "plural": ""
+  },
+  {
+    "singular": "Explain a concept simply",
+    "plural": ""
+  },
+  {
+    "singular": "Explanation",
+    "plural": ""
+  },
+  {
+    "singular": "Exploration",
+    "plural": ""
+  },
+  {
+    "singular": "Exploration modules",
+    "plural": ""
+  },
+  {
+    "singular": "Explore 3D World",
+    "plural": ""
+  },
+  {
+    "singular": "Explore API",
+    "plural": ""
+  },
+  {
+    "singular": "Explore Jezero Crater for signs of ancient microbial life and cache samples for future return.",
+    "plural": ""
+  },
+  {
+    "singular": "Explore NOVA community rankings based on published work, streaks, badges and XP.",
+    "plural": ""
+  },
+  {
+    "singular": "Explore a Mission",
+    "plural": ""
+  },
+  {
+    "singular": "Explore a scientific solar system of eight planets, orbital paths and detailed planetary profiles. Every object responds to your presence.",
+    "plural": ""
+  },
+  {
+    "singular": "Explore an interactive solar system with eight planets, orbital paths and scientific profiles in the NOVA 3D World.",
+    "plural": ""
+  },
+  {
+    "singular": "Explore five different space missions.",
+    "plural": ""
+  },
+  {
+    "singular": "Explore projects built by the NOVA community. Search by name, technology or category.",
+    "plural": ""
+  },
+  {
+    "singular": "Explore the NOVA AI Studio workspace with saved conversations and clearly labelled demo interactions. External AI calls are disabled until integration is enabled later.",
+    "plural": ""
+  },
+  {
+    "singular": "Explore the full catalog",
+    "plural": ""
+  },
+  {
+    "singular": "Explore the universe, layer by layer",
+    "plural": ""
+  },
+  {
+    "singular": "Explore what the community is building. Search by name, technology or category — and publish your own.",
+    "plural": ""
+  },
+  {
+    "singular": "Explored mission",
+    "plural": ""
+  },
+  {
+    "singular": "Explored the 3D World",
+    "plural": ""
+  },
+  {
+    "singular": "Explored the interactive NOVA environment",
+    "plural": ""
+  },
+  {
+    "singular": "Explorer",
+    "plural": ""
+  },
+  {
+    "singular": "Explorer at NOVA",
+    "plural": ""
+  },
+  {
+    "singular": "Explorer profile",
+    "plural": ""
+  },
+  {
+    "singular": "Explorers",
+    "plural": ""
+  },
+  {
+    "singular": "Extended homework",
+    "plural": ""
+  },
+  {
+    "singular": "Extended mission",
+    "plural": ""
+  },
+  {
+    "singular": "External AI calls are disabled in this build. Demo replies are scripted locally and are never saved as AI responses.",
+    "plural": ""
+  },
+  {
+    "singular": "External AI provider calls are disabled in this build. Use Demo mode to explore the interface.",
+    "plural": ""
+  },
+  {
+    "singular": "FILTER BY OBJECT",
+    "plural": ""
+  },
+  {
+    "singular": "FRAGMENT",
+    "plural": ""
+  },
+  {
+    "singular": "False",
+    "plural": ""
+  },
+  {
+    "singular": "Famous stars",
+    "plural": ""
+  },
+  {
+    "singular": "Favorite Missions",
+    "plural": ""
+  },
+  {
+    "singular": "Favorite Planets",
+    "plural": ""
+  },
+  {
+    "singular": "Favorite mission",
+    "plural": ""
+  },
+  {
+    "singular": "Favorite planet",
+    "plural": ""
+  },
+  {
+    "singular": "Feature this project on the home page",
+    "plural": ""
+  },
+  {
+    "singular": "Featured projects appear on the home page.",
+    "plural": ""
+  },
+  {
+    "singular": "Feed status",
+    "plural": ""
+  },
+  {
+    "singular": "Finish a guided tour route and record the completion.",
+    "plural": ""
+  },
+  {
+    "singular": "Finish five focused tasks today to protect your streak.",
+    "plural": ""
+  },
+  {
+    "singular": "Finish the requirement first",
+    "plural": ""
+  },
+  {
+    "singular": "First Contact",
+    "plural": ""
+  },
+  {
+    "singular": "First Discovery",
+    "plural": ""
+  },
+  {
+    "singular": "First English Lesson",
+    "plural": ""
+  },
+  {
+    "singular": "First Light",
+    "plural": ""
+  },
+  {
+    "singular": "First name",
+    "plural": ""
+  },
+  {
+    "singular": "Five dated tasks. Each one can be completed once per local day.",
+    "plural": ""
+  },
+  {
+    "singular": "Five levels, fifteen courses, thirty units and eighty-four substantive lessons from A1 to C1.",
+    "plural": ""
+  },
+  {
+    "singular": "Five random questions from each difficulty. Explanations turn every answer into a learning moment.",
+    "plural": ""
+  },
+  {
+    "singular": "Flashcards",
+    "plural": ""
+  },
+  {
+    "singular": "Flip card",
+    "plural": ""
+  },
+  {
+    "singular": "Focus",
+    "plural": ""
+  },
+  {
+    "singular": "Focus in 3D World",
+    "plural": ""
+  },
+  {
+    "singular": "Focus planet",
+    "plural": ""
+  },
+  {
+    "singular": "Focus selected object",
+    "plural": ""
+  },
+  {
+    "singular": "Follow-up questions",
+    "plural": ""
+  },
+  {
+    "singular": "Follow-ups",
+    "plural": ""
+  },
+  {
+    "singular": "Forgot your password?",
+    "plural": ""
+  },
+  {
+    "singular": "Form",
+    "plural": ""
+  },
+  {
+    "singular": "Formula reference",
+    "plural": ""
+  },
+  {
+    "singular": "Formula table",
+    "plural": ""
+  },
+  {
+    "singular": "Formulas",
+    "plural": ""
+  },
+  {
+    "singular": "Found evidence of ancient lakes, organic molecules and seasonal methane variations in Gale Crater.",
+    "plural": ""
+  },
+  {
+    "singular": "Found switchbacks in the solar wind and showed that the corona is hotter than the visible surface.",
+    "plural": ""
+  },
+  {
+    "singular": "Found that Jupiter's storms extend far below the cloud tops and that its core may be diluted.",
+    "plural": ""
+  },
+  {
+    "singular": "From curiosity to",
+    "plural": ""
+  },
+  {
+    "singular": "From the centre outward: core, radiative zone, convective zone, photosphere, chromosphere and corona. The corona extends far into space and is much hotter than the visible surface.",
+    "plural": ""
+  },
+  {
+    "singular": "Full curriculum",
+    "plural": ""
+  },
+  {
+    "singular": "Full description",
+    "plural": ""
+  },
+  {
+    "singular": "Full log",
+    "plural": ""
+  },
+  {
+    "singular": "Full rankings",
+    "plural": ""
+  },
+  {
+    "singular": "Full result",
+    "plural": ""
+  },
+  {
+    "singular": "GAS GIANT",
+    "plural": ""
+  },
+  {
+    "singular": "GOAL",
+    "plural": ""
+  },
+  {
+    "singular": "Galaxies",
+    "plural": ""
+  },
+  {
+    "singular": "Galaxy Explorer",
+    "plural": ""
+  },
+  {
+    "singular": "Ganymede",
+    "plural": ""
+  },
+  {
+    "singular": "Ganymede is the only moon known to generate its own magnetic field.",
+    "plural": ""
+  },
+  {
+    "singular": "Ganymede, a moon of Jupiter, is larger than the planet Mercury.",
+    "plural": ""
+  },
+  {
+    "singular": "Gapirish vazifasi",
+    "plural": ""
+  },
+  {
+    "singular": "Gas envelope",
+    "plural": ""
+  },
+  {
+    "singular": "Get started",
+    "plural": ""
+  },
+  {
+    "singular": "Go to dashboard",
+    "plural": ""
+  },
+  {
+    "singular": "Gold",
+    "plural": ""
+  },
+  {
+    "singular": "Good",
+    "plural": ""
+  },
+  {
+    "singular": "Grammar",
+    "plural": ""
+  },
+  {
+    "singular": "Grammar Explorer",
+    "plural": ""
+  },
+  {
+    "singular": "Grammar Master",
+    "plural": ""
+  },
+  {
+    "singular": "Grammar exercise %(index)s",
+    "plural": ""
+  },
+  {
+    "singular": "Grammar mastery",
+    "plural": ""
+  },
+  {
+    "singular": "Grammar mastery progress",
+    "plural": ""
+  },
+  {
+    "singular": "Grammar topic",
+    "plural": ""
+  },
+  {
+    "singular": "Grammatika mashqi %(index)s",
+    "plural": ""
+  },
+  {
+    "singular": "Gravity alone",
+    "plural": ""
+  },
+  {
+    "singular": "Gravity: off",
+    "plural": ""
+  },
+  {
+    "singular": "Gravity: on",
+    "plural": ""
+  },
+  {
+    "singular": "Guided Space Tours",
+    "plural": ""
+  },
+  {
+    "singular": "Guided Tours",
+    "plural": ""
+  },
+  {
+    "singular": "Guided tours completed",
+    "plural": ""
+  },
+  {
+    "singular": "HISTORY",
+    "plural": ""
+  },
+  {
+    "singular": "Halley's Comet",
+    "plural": ""
+  },
+  {
+    "singular": "Has identified surprisingly early massive galaxies and detailed molecular signatures in exoplanet atmospheres.",
+    "plural": ""
+  },
+  {
+    "singular": "Has returned the first close-up images of the Sun's poles and revealed fine structures in the solar corona.",
+    "plural": ""
+  },
+  {
+    "singular": "Headline",
+    "plural": ""
+  },
+  {
+    "singular": "Hello",
+    "plural": ""
+  },
+  {
+    "singular": "Help me plan a project",
+    "plural": ""
+  },
+  {
+    "singular": "Helped measure the expansion rate of the universe and documented star formation in unprecedented detail.",
+    "plural": ""
+  },
+  {
+    "singular": "Here's what's happening across your NOVA workspace today.",
+    "plural": ""
+  },
+  {
+    "singular": "Hex accent colour for this category.",
+    "plural": ""
+  },
+  {
+    "singular": "Hide transcript",
+    "plural": ""
+  },
+  {
+    "singular": "High",
+    "plural": ""
+  },
+  {
+    "singular": "History",
+    "plural": ""
+  },
+  {
+    "singular": "Homework",
+    "plural": ""
+  },
+  {
+    "singular": "Honest assessment",
+    "plural": ""
+  },
+  {
+    "singular": "Hover over an object to reveal its story. Click to focus your view on it.",
+    "plural": ""
+  },
+  {
+    "singular": "How it works",
+    "plural": ""
+  },
+  {
+    "singular": "How many major planets orbit the Sun?",
+    "plural": ""
+  },
+  {
+    "singular": "How mock tests work",
+    "plural": ""
+  },
+  {
+    "singular": "How this lab works",
+    "plural": ""
+  },
+  {
+    "singular": "How to read this result",
+    "plural": ""
+  },
+  {
+    "singular": "Hubble",
+    "plural": ""
+  },
+  {
+    "singular": "Hubble was deployed from Space Shuttle Discovery in 1990 and later serviced five times by astronauts.",
+    "plural": ""
+  },
+  {
+    "singular": "Hydrogen",
+    "plural": ""
+  },
+  {
+    "singular": "Hydrogen and helium around a dense core; ammonia cloud bands",
+    "plural": ""
+  },
+  {
+    "singular": "Hydrogen and helium with ammonia clouds and water-ice rings",
+    "plural": ""
+  },
+  {
+    "singular": "Hydrogen fusion into helium",
+    "plural": ""
+  },
+  {
+    "singular": "Hydrogen makes up most of the Sun's mass; helium is the second most abundant element.",
+    "plural": ""
+  },
+  {
+    "singular": "Hydrogen nuclei fuse into helium in the core, releasing energy from the mass difference.",
+    "plural": ""
+  },
+  {
+    "singular": "Hydrogen, helium and methane around a water-ammonia icy interior",
+    "plural": ""
+  },
+  {
+    "singular": "Hydrogen, helium and methane with a hot, dense icy interior",
+    "plural": ""
+  },
+  {
+    "singular": "I focused on the task prompt",
+    "plural": ""
+  },
+  {
+    "singular": "I need more practice",
+    "plural": ""
+  },
+  {
+    "singular": "I remembered it",
+    "plural": ""
+  },
+  {
+    "singular": "I reviewed the model and feedback",
+    "plural": ""
+  },
+  {
+    "singular": "ICE GIANT",
+    "plural": ""
+  },
+  {
+    "singular": "IELTS Preparation",
+    "plural": ""
+  },
+  {
+    "singular": "INITIALIZING",
+    "plural": ""
+  },
+  {
+    "singular": "INTERESTING FACT",
+    "plural": ""
+  },
+  {
+    "singular": "INTERESTING FACTS",
+    "plural": ""
+  },
+  {
+    "singular": "Icy small bodies that develop glowing comas and tails when warmed by the Sun.",
+    "plural": ""
+  },
+  {
+    "singular": "If an account matches that address, a password reset link is on its way. The link expires in one hour.",
+    "plural": ""
+  },
+  {
+    "singular": "If you did not request this, you can safely ignore this email.",
+    "plural": ""
+  },
+  {
+    "singular": "Importance",
+    "plural": ""
+  },
+  {
+    "singular": "Important",
+    "plural": ""
+  },
+  {
+    "singular": "Improvement summary",
+    "plural": ""
+  },
+  {
+    "singular": "In progress",
+    "plural": ""
+  },
+  {
+    "singular": "In the core, hydrogen nuclei fuse into helium under extreme pressure and temperature. The mass difference is released as energy, which takes thousands of years to reach the photosphere and about 8 minutes 20 seconds to reach Earth as sunlight.",
+    "plural": ""
+  },
+  {
+    "singular": "Incorrect",
+    "plural": ""
+  },
+  {
+    "singular": "Inner core",
+    "plural": ""
+  },
+  {
+    "singular": "Inspect today's mission and record it as explored.",
+    "plural": ""
+  },
+  {
+    "singular": "Instructions",
+    "plural": ""
+  },
+  {
+    "singular": "Intelligence,",
+    "plural": ""
+  },
+  {
+    "singular": "Intelligence, rendered.",
+    "plural": ""
+  },
+  {
+    "singular": "Interactive 3D planet model",
+    "plural": ""
+  },
+  {
+    "singular": "Interactive 3D schematic — distances use a logarithmic scale; object sizes are symbolic.",
+    "plural": ""
+  },
+  {
+    "singular": "Interactive deep-space distance map",
+    "plural": ""
+  },
+  {
+    "singular": "Interactive measurement chart",
+    "plural": ""
+  },
+  {
+    "singular": "Interactive science deck",
+    "plural": ""
+  },
+  {
+    "singular": "Interactive solar system with a selectable Sun and planets",
+    "plural": ""
+  },
+  {
+    "singular": "Interesting facts",
+    "plural": ""
+  },
+  {
+    "singular": "Intermediate",
+    "plural": ""
+  },
+  {
+    "singular": "Introduction",
+    "plural": ""
+  },
+  {
+    "singular": "Invalid JSON body.",
+    "plural": ""
+  },
+  {
+    "singular": "Invalid JSON payload.",
+    "plural": ""
+  },
+  {
+    "singular": "Invalid comment.",
+    "plural": ""
+  },
+  {
+    "singular": "Invalid conversation.",
+    "plural": ""
+  },
+  {
+    "singular": "Invalid daily task target.",
+    "plural": ""
+  },
+  {
+    "singular": "Invalid daily task.",
+    "plural": ""
+  },
+  {
+    "singular": "Invalid leaderboard sort option.",
+    "plural": ""
+  },
+  {
+    "singular": "Invalid lesson submission.",
+    "plural": ""
+  },
+  {
+    "singular": "Invalid placement session.",
+    "plural": ""
+  },
+  {
+    "singular": "Invalid response from the server.",
+    "plural": ""
+  },
+  {
+    "singular": "Io",
+    "plural": ""
+  },
+  {
+    "singular": "Io, Europa, Ganymede, Callisto (Galilean moons)",
+    "plural": ""
+  },
+  {
+    "singular": "Ionic water mantle",
+    "plural": ""
+  },
+  {
+    "singular": "Iron",
+    "plural": ""
+  },
+  {
+    "singular": "Iron oxide minerals give Mars its reddish colour.",
+    "plural": ""
+  },
+  {
+    "singular": "Iron-rich core beneath a silicate mantle and cratered crust",
+    "plural": ""
+  },
+  {
+    "singular": "Iron-sulfide core",
+    "plural": ""
+  },
+  {
+    "singular": "It was the first Earth-sized planet confirmed in the habitable zone of another star.",
+    "plural": ""
+  },
+  {
+    "singular": "Its 98° tilt means each pole gets about 42 years of continuous sunlight and darkness.",
+    "plural": ""
+  },
+  {
+    "singular": "Its white-dwarf companion was the first white dwarf ever discovered.",
+    "plural": ""
+  },
+  {
+    "singular": "James Webb Space Telescope",
+    "plural": ""
+  },
+  {
+    "singular": "Join NOVA",
+    "plural": ""
+  },
+  {
+    "singular": "Join a platform built for people who would rather make the next thing than talk about it.",
+    "plural": ""
+  },
+  {
+    "singular": "Join in seconds. Your profile, XP and activity history become the home base for everything you do.",
+    "plural": ""
+  },
+  {
+    "singular": "Joined NOVA",
+    "plural": ""
+  },
+  {
+    "singular": "Jump to any stop",
+    "plural": ""
+  },
+  {
+    "singular": "Juno entered orbit around Jupiter in 2016 on a highly elliptical path designed to limit radiation exposure.",
+    "plural": ""
+  },
+  {
+    "singular": "Jupiter",
+    "plural": ""
+  },
+  {
+    "singular": "Jupiter's diameter is about 139,820 km, more than eleven times Earth's.",
+    "plural": ""
+  },
+  {
+    "singular": "Jupiter's largest moon and the largest moon in the Solar System, with a subsurface ocean.",
+    "plural": ""
+  },
+  {
+    "singular": "KEY DISCOVERY",
+    "plural": ""
+  },
+  {
+    "singular": "KEY MEASUREMENTS",
+    "plural": ""
+  },
+  {
+    "singular": "Keep a 3-day activity streak.",
+    "plural": ""
+  },
+  {
+    "singular": "Keep a seven-day English learning streak.",
+    "plural": ""
+  },
+  {
+    "singular": "Kepler-186f",
+    "plural": ""
+  },
+  {
+    "singular": "Keys never reach the browser",
+    "plural": ""
+  },
+  {
+    "singular": "Known moons",
+    "plural": ""
+  },
+  {
+    "singular": "Known since antiquity",
+    "plural": ""
+  },
+  {
+    "singular": "Known since antiquity · Galilean moons discovered in 1610",
+    "plural": ""
+  },
+  {
+    "singular": "Known since antiquity · rings observed by Galileo in 1610",
+    "plural": ""
+  },
+  {
+    "singular": "LAUNCH",
+    "plural": ""
+  },
+  {
+    "singular": "LAYER",
+    "plural": ""
+  },
+  {
+    "singular": "LAYER INFORMATION",
+    "plural": ""
+  },
+  {
+    "singular": "LEADERBOARD RANK",
+    "plural": ""
+  },
+  {
+    "singular": "LEVEL",
+    "plural": ""
+  },
+  {
+    "singular": "LIVE",
+    "plural": ""
+  },
+  {
+    "singular": "Labels: off",
+    "plural": ""
+  },
+  {
+    "singular": "Labels: on",
+    "plural": ""
+  },
+  {
+    "singular": "Land the first humans on the Moon and return them safely to Earth.",
+    "plural": ""
+  },
+  {
+    "singular": "Language",
+    "plural": ""
+  },
+  {
+    "singular": "Last name",
+    "plural": ""
+  },
+  {
+    "singular": "Last practiced",
+    "plural": ""
+  },
+  {
+    "singular": "Last seven days",
+    "plural": ""
+  },
+  {
+    "singular": "Latest from NASA Science",
+    "plural": ""
+  },
+  {
+    "singular": "Launched in 1977, Voyager 1 flew past Jupiter and Saturn before crossing into interstellar space in 2012.",
+    "plural": ""
+  },
+  {
+    "singular": "Launched in 2020 as an ESA–NASA partnership, it uses repeated gravity assists to tilt its orbit over the Sun's poles.",
+    "plural": ""
+  },
+  {
+    "singular": "Launched weeks before Voyager 1, Voyager 2 remains the only spacecraft to visit all four giant planets.",
+    "plural": ""
+  },
+  {
+    "singular": "Leaderboard",
+    "plural": ""
+  },
+  {
+    "singular": "Learn English with a complete A1 to C1 academy, server-validated exercises and honest progress tracking.",
+    "plural": ""
+  },
+  {
+    "singular": "Learn a Space Fact",
+    "plural": ""
+  },
+  {
+    "singular": "Learn from your mistakes",
+    "plural": ""
+  },
+  {
+    "singular": "Learn words by category, hear their pronunciation in the browser, review them with spaced repetition and track learned, learning and difficult states.",
+    "plural": ""
+  },
+  {
+    "singular": "Learned",
+    "plural": ""
+  },
+  {
+    "singular": "Learned a space fact",
+    "plural": ""
+  },
+  {
+    "singular": "Learning",
+    "plural": ""
+  },
+  {
+    "singular": "Learning Analytics",
+    "plural": ""
+  },
+  {
+    "singular": "Learning events",
+    "plural": ""
+  },
+  {
+    "singular": "Learning language",
+    "plural": ""
+  },
+  {
+    "singular": "Learning streak",
+    "plural": ""
+  },
+  {
+    "singular": "Lesson",
+    "plural": ""
+  },
+  {
+    "singular": "Lesson complete! %(xp)s XP added.",
+    "plural": ""
+  },
+  {
+    "singular": "Lesson exercises",
+    "plural": ""
+  },
+  {
+    "singular": "Lesson map",
+    "plural": ""
+  },
+  {
+    "singular": "Lessons",
+    "plural": ""
+  },
+  {
+    "singular": "Lessons completed",
+    "plural": ""
+  },
+  {
+    "singular": "Level",
+    "plural": ""
+  },
+  {
+    "singular": "Level %(level)s · %(badges)s badges",
+    "plural": ""
+  },
+  {
+    "singular": "Level progress",
+    "plural": ""
+  },
+  {
+    "singular": "Level-based reading, listening, writing and speaking practice from A1 to C1, with original mock tests for every level.",
+    "plural": ""
+  },
+  {
+    "singular": "Library items saved",
+    "plural": ""
+  },
+  {
+    "singular": "Light leaving the Sun reaches Earth in about 8 minutes 20 seconds, while energy made in the core can take tens of thousands of years to work outward.",
+    "plural": ""
+  },
+  {
+    "singular": "Light travel time to Earth",
+    "plural": ""
+  },
+  {
+    "singular": "Like %(title)s",
+    "plural": ""
+  },
+  {
+    "singular": "Liked",
+    "plural": ""
+  },
+  {
+    "singular": "Limits",
+    "plural": ""
+  },
+  {
+    "singular": "Liquid iron core",
+    "plural": ""
+  },
+  {
+    "singular": "Liquid water covers about 71% of Earth's surface and its magnetic field deflects the solar wind.",
+    "plural": ""
+  },
+  {
+    "singular": "Listening",
+    "plural": ""
+  },
+  {
+    "singular": "Listening focus",
+    "plural": ""
+  },
+  {
+    "singular": "Listening playback here is synthesized browser speech from a transcript, not a real recording.",
+    "plural": ""
+  },
+  {
+    "singular": "Listening practice",
+    "plural": ""
+  },
+  {
+    "singular": "Listening practice uses browser-generated (synthesized) speech built from a transcript, clearly labelled",
+    "plural": ""
+  },
+  {
+    "singular": "Listening script",
+    "plural": ""
+  },
+  {
+    "singular": "Listening tasks",
+    "plural": ""
+  },
+  {
+    "singular": "Live Dashboard",
+    "plural": ""
+  },
+  {
+    "singular": "Live demo",
+    "plural": ""
+  },
+  {
+    "singular": "Live from NASA",
+    "plural": ""
+  },
+  {
+    "singular": "Loading NASA headlines…",
+    "plural": ""
+  },
+  {
+    "singular": "Loading missions…",
+    "plural": ""
+  },
+  {
+    "singular": "Loading planet surface…",
+    "plural": ""
+  },
+  {
+    "singular": "Loading saved results…",
+    "plural": ""
+  },
+  {
+    "singular": "Loading your space data…",
+    "plural": ""
+  },
+  {
+    "singular": "Loading…",
+    "plural": ""
+  },
+  {
+    "singular": "Local recording practice",
+    "plural": ""
+  },
+  {
+    "singular": "Local recording, synthesized listening",
+    "plural": ""
+  },
+  {
+    "singular": "Location",
+    "plural": ""
+  },
+  {
+    "singular": "Locked",
+    "plural": ""
+  },
+  {
+    "singular": "Log this fact",
+    "plural": ""
+  },
+  {
+    "singular": "Longest streak",
+    "plural": ""
+  },
+  {
+    "singular": "Lugat %(index)s: %(word)s",
+    "plural": ""
+  },
+  {
+    "singular": "Luminous",
+    "plural": ""
+  },
+  {
+    "singular": "MEMBER ACCESS",
+    "plural": ""
+  },
+  {
+    "singular": "MESSENGER launched in 2004, orbited Mercury from 2011 and ended in a controlled impact in 2015.",
+    "plural": ""
+  },
+  {
+    "singular": "MODE",
+    "plural": ""
+  },
+  {
+    "singular": "MODEL",
+    "plural": ""
+  },
+  {
+    "singular": "Main navigation",
+    "plural": ""
+  },
+  {
+    "singular": "Major moons",
+    "plural": ""
+  },
+  {
+    "singular": "Manage",
+    "plural": ""
+  },
+  {
+    "singular": "Mantle",
+    "plural": ""
+  },
+  {
+    "singular": "Map Mercury's surface, composition and magnetic field from orbit.",
+    "plural": ""
+  },
+  {
+    "singular": "Map Pluto and then investigate worlds in the distant Kuiper Belt.",
+    "plural": ""
+  },
+  {
+    "singular": "Mariner 10 · MESSENGER · BepiColombo",
+    "plural": ""
+  },
+  {
+    "singular": "Mark as explored",
+    "plural": ""
+  },
+  {
+    "singular": "Mark as studied",
+    "plural": ""
+  },
+  {
+    "singular": "Marked for more practice.",
+    "plural": ""
+  },
+  {
+    "singular": "Mars",
+    "plural": ""
+  },
+  {
+    "singular": "Mass",
+    "plural": ""
+  },
+  {
+    "singular": "Mass (Earth = 1)",
+    "plural": ""
+  },
+  {
+    "singular": "Master every grammar topic with level-based practice, transparent mastery rules and prerequisite tracking.",
+    "plural": ""
+  },
+  {
+    "singular": "Master planets, missions, tours and deep-space objects.",
+    "plural": ""
+  },
+  {
+    "singular": "Mastered",
+    "plural": ""
+  },
+  {
+    "singular": "Mastery is calculated only from correct, server-checked practice attempts.",
+    "plural": ""
+  },
+  {
+    "singular": "Mastery score",
+    "plural": ""
+  },
+  {
+    "singular": "Maximum score",
+    "plural": ""
+  },
+  {
+    "singular": "Mean temperature",
+    "plural": ""
+  },
+  {
+    "singular": "Measure Jupiter's gravity, magnetic field and deep atmosphere from a polar orbit.",
+    "plural": ""
+  },
+  {
+    "singular": "Member",
+    "plural": ""
+  },
+  {
+    "singular": "Member since %(date)s",
+    "plural": ""
+  },
+  {
+    "singular": "Mercury",
+    "plural": ""
+  },
+  {
+    "singular": "Mercury orbits at an average distance of about 58 million kilometres from the Sun.",
+    "plural": ""
+  },
+  {
+    "singular": "Message NOVA",
+    "plural": ""
+  },
+  {
+    "singular": "Message NOVA…",
+    "plural": ""
+  },
+  {
+    "singular": "Message cannot be empty.",
+    "plural": ""
+  },
+  {
+    "singular": "Message must be between 1 and 4000 characters.",
+    "plural": ""
+  },
+  {
+    "singular": "Message must be text.",
+    "plural": ""
+  },
+  {
+    "singular": "Message rate limit reached.",
+    "plural": ""
+  },
+  {
+    "singular": "Metallic hydrogen",
+    "plural": ""
+  },
+  {
+    "singular": "Minimum practice levels",
+    "plural": ""
+  },
+  {
+    "singular": "Miranda, Ariel, Umbriel, Titania, Oberon",
+    "plural": ""
+  },
+  {
+    "singular": "Mission Expert",
+    "plural": ""
+  },
+  {
+    "singular": "Mission debrief",
+    "plural": ""
+  },
+  {
+    "singular": "Missions",
+    "plural": ""
+  },
+  {
+    "singular": "Missions explored",
+    "plural": ""
+  },
+  {
+    "singular": "Mistake Review",
+    "plural": ""
+  },
+  {
+    "singular": "Mistake review",
+    "plural": ""
+  },
+  {
+    "singular": "Mistakes",
+    "plural": ""
+  },
+  {
+    "singular": "Mock Tests",
+    "plural": ""
+  },
+  {
+    "singular": "Mock test",
+    "plural": ""
+  },
+  {
+    "singular": "Model answer",
+    "plural": ""
+  },
+  {
+    "singular": "Model answer and checklist",
+    "plural": ""
+  },
+  {
+    "singular": "Model answer, rubric and checks",
+    "plural": ""
+  },
+  {
+    "singular": "Model response",
+    "plural": ""
+  },
+  {
+    "singular": "Molecular hydrogen",
+    "plural": ""
+  },
+  {
+    "singular": "Momentum",
+    "plural": ""
+  },
+  {
+    "singular": "Moon",
+    "plural": ""
+  },
+  {
+    "singular": "Moons",
+    "plural": ""
+  },
+  {
+    "singular": "More in %(category)s",
+    "plural": ""
+  },
+  {
+    "singular": "Most liked",
+    "plural": ""
+  },
+  {
+    "singular": "Most viewed",
+    "plural": ""
+  },
+  {
+    "singular": "Move twenty English words to the learned status.",
+    "plural": ""
+  },
+  {
+    "singular": "My Space Profile",
+    "plural": ""
+  },
+  {
+    "singular": "My honest score",
+    "plural": ""
+  },
+  {
+    "singular": "My profile",
+    "plural": ""
+  },
+  {
+    "singular": "M⊕",
+    "plural": ""
+  },
+  {
+    "singular": "NASA Science headlines are provided by the agency and cached on this server; NOVA does not rewrite their publication times.",
+    "plural": ""
+  },
+  {
+    "singular": "NASA feed updated",
+    "plural": ""
+  },
+  {
+    "singular": "NOVA English Academy",
+    "plural": ""
+  },
+  {
+    "singular": "NOVA PLATFORM",
+    "plural": ""
+  },
+  {
+    "singular": "NOVA activity",
+    "plural": ""
+  },
+  {
+    "singular": "NOVA community.",
+    "plural": ""
+  },
+  {
+    "singular": "NOVA connects conversation, creation and exploration into a single coherent workflow — without the noise.",
+    "plural": ""
+  },
+  {
+    "singular": "NOVA home",
+    "plural": ""
+  },
+  {
+    "singular": "NOVA is an immersive platform for intelligent tools, spatial experiences and ambitious builders.",
+    "plural": ""
+  },
+  {
+    "singular": "Name of an icon in the local icon set.",
+    "plural": ""
+  },
+  {
+    "singular": "Named after physicist Eugene Parker, the probe launched in 2018 to make the first dive through the Sun's corona.",
+    "plural": ""
+  },
+  {
+    "singular": "Nebula",
+    "plural": ""
+  },
+  {
+    "singular": "Nebulae",
+    "plural": ""
+  },
+  {
+    "singular": "Needs work",
+    "plural": ""
+  },
+  {
+    "singular": "Negative",
+    "plural": ""
+  },
+  {
+    "singular": "Neptune",
+    "plural": ""
+  },
+  {
+    "singular": "Network error while creating a conversation.",
+    "plural": ""
+  },
+  {
+    "singular": "Network error while deleting.",
+    "plural": ""
+  },
+  {
+    "singular": "Network error — your message was not sent.",
+    "plural": ""
+  },
+  {
+    "singular": "Network error. Please try again.",
+    "plural": ""
+  },
+  {
+    "singular": "New %(category)s project added to the catalog",
+    "plural": ""
+  },
+  {
+    "singular": "New Horizons",
+    "plural": ""
+  },
+  {
+    "singular": "New Horizons launched in 2006, flew past Pluto in 2015 and later visited the Kuiper Belt object Arrokoth.",
+    "plural": ""
+  },
+  {
+    "singular": "New conversation",
+    "plural": ""
+  },
+  {
+    "singular": "New project",
+    "plural": ""
+  },
+  {
+    "singular": "New to NOVA?",
+    "plural": ""
+  },
+  {
+    "singular": "Newest first",
+    "plural": ""
+  },
+  {
+    "singular": "Next",
+    "plural": ""
+  },
+  {
+    "singular": "Next level",
+    "plural": ""
+  },
+  {
+    "singular": "Next milestones",
+    "plural": ""
+  },
+  {
+    "singular": "Next page",
+    "plural": ""
+  },
+  {
+    "singular": "Next question",
+    "plural": ""
+  },
+  {
+    "singular": "Next steps",
+    "plural": ""
+  },
+  {
+    "singular": "Next stop",
+    "plural": ""
+  },
+  {
+    "singular": "Nexus",
+    "plural": ""
+  },
+  {
+    "singular": "Nine",
+    "plural": ""
+  },
+  {
+    "singular": "Nitrogen-oxygen atmosphere, silicate mantle and liquid-water oceans",
+    "plural": ""
+  },
+  {
+    "singular": "No AI credentials are configured on this server.",
+    "plural": ""
+  },
+  {
+    "singular": "No NASA headlines are available right now.",
+    "plural": ""
+  },
+  {
+    "singular": "No active badges are configured.",
+    "plural": ""
+  },
+  {
+    "singular": "No activity recorded yet.",
+    "plural": ""
+  },
+  {
+    "singular": "No articles match this search.",
+    "plural": ""
+  },
+  {
+    "singular": "No badges earned yet.",
+    "plural": ""
+  },
+  {
+    "singular": "No badges have been configured yet.",
+    "plural": ""
+  },
+  {
+    "singular": "No badges yet. Publishing your first project is a great place to start.",
+    "plural": ""
+  },
+  {
+    "singular": "No challenges are configured.",
+    "plural": ""
+  },
+  {
+    "singular": "No comments yet. Start the conversation.",
+    "plural": ""
+  },
+  {
+    "singular": "No conversations yet. Start one below.",
+    "plural": ""
+  },
+  {
+    "singular": "No explorers yet.",
+    "plural": ""
+  },
+  {
+    "singular": "No grammar attempts recorded yet.",
+    "plural": ""
+  },
+  {
+    "singular": "No grammar topics are available yet.",
+    "plural": ""
+  },
+  {
+    "singular": "No guided tours completed yet.",
+    "plural": ""
+  },
+  {
+    "singular": "No listening tasks are available yet.",
+    "plural": ""
+  },
+  {
+    "singular": "No matching body in this 3D scene",
+    "plural": ""
+  },
+  {
+    "singular": "No missions match this filter.",
+    "plural": ""
+  },
+  {
+    "singular": "No missions match this filter. Try another object or search term.",
+    "plural": ""
+  },
+  {
+    "singular": "No mistakes recorded yet. Your reviewed errors will appear here.",
+    "plural": ""
+  },
+  {
+    "singular": "No objects in this category.",
+    "plural": ""
+  },
+  {
+    "singular": "No paragraph plan for this task.",
+    "plural": ""
+  },
+  {
+    "singular": "No placement estimate yet.",
+    "plural": ""
+  },
+  {
+    "singular": "No projects found",
+    "plural": ""
+  },
+  {
+    "singular": "No projects have been published yet. Be the first to put your work on the map.",
+    "plural": ""
+  },
+  {
+    "singular": "No published projects yet.",
+    "plural": ""
+  },
+  {
+    "singular": "No quiz results saved yet.",
+    "plural": ""
+  },
+  {
+    "singular": "No retries recorded yet.",
+    "plural": ""
+  },
+  {
+    "singular": "No revision areas flagged yet. Keep practising to reveal them.",
+    "plural": ""
+  },
+  {
+    "singular": "No saved activity yet.",
+    "plural": ""
+  },
+  {
+    "singular": "No saved learning data yet. Complete a quiz or study an object to see your chart.",
+    "plural": ""
+  },
+  {
+    "singular": "No saved quiz attempts yet. Complete a quiz to see it here.",
+    "plural": ""
+  },
+  {
+    "singular": "No scored exercises yet. Your best results will appear here.",
+    "plural": ""
+  },
+  {
+    "singular": "No skill breakdown was recorded for this session.",
+    "plural": ""
+  },
+  {
+    "singular": "No speaking tasks are available yet.",
+    "plural": ""
+  },
+  {
+    "singular": "No tour stops are available right now.",
+    "plural": ""
+  },
+  {
+    "singular": "No vocabulary suggestions for this task.",
+    "plural": ""
+  },
+  {
+    "singular": "No writing self-assessments saved yet.",
+    "plural": ""
+  },
+  {
+    "singular": "No writing tasks are available yet.",
+    "plural": ""
+  },
+  {
+    "singular": "None",
+    "plural": ""
+  },
+  {
+    "singular": "Not found",
+    "plural": ""
+  },
+  {
+    "singular": "Not quite.",
+    "plural": ""
+  },
+  {
+    "singular": "Not saved — your message was not sent.",
+    "plural": ""
+  },
+  {
+    "singular": "Not started",
+    "plural": ""
+  },
+  {
+    "singular": "Not yet",
+    "plural": ""
+  },
+  {
+    "singular": "Not yet mastered",
+    "plural": ""
+  },
+  {
+    "singular": "Note title",
+    "plural": ""
+  },
+  {
+    "singular": "Nothing published yet.",
+    "plural": ""
+  },
+  {
+    "singular": "Nothing saved here yet. Use Save on an article, mission or deep-space object.",
+    "plural": ""
+  },
+  {
+    "singular": "O'qishni tushunish",
+    "plural": ""
+  },
+  {
+    "singular": "O'zbekcha tushuntirish",
+    "plural": ""
+  },
+  {
+    "singular": "OBJECT PROFILE",
+    "plural": ""
+  },
+  {
+    "singular": "OBJECT STUDIED",
+    "plural": ""
+  },
+  {
+    "singular": "OBJECTS",
+    "plural": ""
+  },
+  {
+    "singular": "ONLINE",
+    "plural": ""
+  },
+  {
+    "singular": "Objective answers are validated by NOVA's server. Writing and speaking tasks show a model answer and checklist for your own review; there is no automated AI scoring.",
+    "plural": ""
+  },
+  {
+    "singular": "Observatory",
+    "plural": ""
+  },
+  {
+    "singular": "Observe the Sun's magnetic field and polar regions in close detail, linking the surface to the solar wind.",
+    "plural": ""
+  },
+  {
+    "singular": "Observe the first galaxies, star-forming regions and exoplanet atmospheres in infrared light.",
+    "plural": ""
+  },
+  {
+    "singular": "Observe the universe from above Earth's atmosphere across visible and ultraviolet wavelengths.",
+    "plural": ""
+  },
+  {
+    "singular": "Olympus Mons rises about 22 km, nearly three times the height of Everest.",
+    "plural": ""
+  },
+  {
+    "singular": "One of the first confirmed black-hole candidates, pulling matter from a companion star.",
+    "plural": ""
+  },
+  {
+    "singular": "One space for every",
+    "plural": ""
+  },
+  {
+    "singular": "One timed, mixed-skill test for each CEFR level. Every answer is checked by the NOVA server before it counts.",
+    "plural": ""
+  },
+  {
+    "singular": "One-line summary",
+    "plural": ""
+  },
+  {
+    "singular": "Only %(remaining)s left for %(name)s.",
+    "plural": ""
+  },
+  {
+    "singular": "Open",
+    "plural": ""
+  },
+  {
+    "singular": "Open AI Studio",
+    "plural": ""
+  },
+  {
+    "singular": "Open challenge",
+    "plural": ""
+  },
+  {
+    "singular": "Open course",
+    "plural": ""
+  },
+  {
+    "singular": "Open daily practice",
+    "plural": ""
+  },
+  {
+    "singular": "Open dashboard",
+    "plural": ""
+  },
+  {
+    "singular": "Open in 3D Explorer",
+    "plural": ""
+  },
+  {
+    "singular": "Open lesson",
+    "plural": ""
+  },
+  {
+    "singular": "Open mistakes",
+    "plural": ""
+  },
+  {
+    "singular": "Open quiz",
+    "plural": ""
+  },
+  {
+    "singular": "Open section",
+    "plural": ""
+  },
+  {
+    "singular": "Open studio",
+    "plural": ""
+  },
+  {
+    "singular": "Open task",
+    "plural": ""
+  },
+  {
+    "singular": "Open test",
+    "plural": ""
+  },
+  {
+    "singular": "Open the target planet and record it as studied.",
+    "plural": ""
+  },
+  {
+    "singular": "Open these notes only after you have attempted the exercises.",
+    "plural": ""
+  },
+  {
+    "singular": "Open these notes only after you have tried the exercises above.",
+    "plural": ""
+  },
+  {
+    "singular": "Open topic",
+    "plural": ""
+  },
+  {
+    "singular": "Open unit",
+    "plural": ""
+  },
+  {
+    "singular": "Open your Space Hub",
+    "plural": ""
+  },
+  {
+    "singular": "Open your dashboard",
+    "plural": ""
+  },
+  {
+    "singular": "Opened the personal space learning platform.",
+    "plural": ""
+  },
+  {
+    "singular": "Orbit",
+    "plural": ""
+  },
+  {
+    "singular": "Orbit View",
+    "plural": ""
+  },
+  {
+    "singular": "Orbit paths: off",
+    "plural": ""
+  },
+  {
+    "singular": "Orbit paths: on",
+    "plural": ""
+  },
+  {
+    "singular": "Orbital Analyst",
+    "plural": ""
+  },
+  {
+    "singular": "Orbital period",
+    "plural": ""
+  },
+  {
+    "singular": "Origin Shard",
+    "plural": ""
+  },
+  {
+    "singular": "Original practice tasks for all four IELTS skill areas. Objective answers are checked on the server; writing and speaking use model answers and structured self-assessment.",
+    "plural": ""
+  },
+  {
+    "singular": "Orion Nebula",
+    "plural": ""
+  },
+  {
+    "singular": "Our barred spiral galaxy contains hundreds of billions of stars and a supermassive black hole at its centre.",
+    "plural": ""
+  },
+  {
+    "singular": "Our barred spiral galaxy: a disc of stars, gas and dust surrounding a central bar and black hole.",
+    "plural": ""
+  },
+  {
+    "singular": "Our ocean world: the only known planet with liquid surface water and life. A thin nitrogen-oxygen atmosphere and a magnetic field help sustain it.",
+    "plural": ""
+  },
+  {
+    "singular": "Outer core",
+    "plural": ""
+  },
+  {
+    "singular": "Overall curriculum progress",
+    "plural": ""
+  },
+  {
+    "singular": "Overall learning progress",
+    "plural": ""
+  },
+  {
+    "singular": "Overall mastery",
+    "plural": ""
+  },
+  {
+    "singular": "Overview",
+    "plural": ""
+  },
+  {
+    "singular": "Oxygen",
+    "plural": ""
+  },
+  {
+    "singular": "PNG, JPEG, WebP or GIF up to 3 MB and 4000 × 4000 pixels.",
+    "plural": ""
+  },
+  {
+    "singular": "POWERED BY %(model)s",
+    "plural": ""
+  },
+  {
+    "singular": "PROGRESS",
+    "plural": ""
+  },
+  {
+    "singular": "PROVIDER DISABLED",
+    "plural": ""
+  },
+  {
+    "singular": "Page %(number)s",
+    "plural": ""
+  },
+  {
+    "singular": "Page not found",
+    "plural": ""
+  },
+  {
+    "singular": "Pale ammonia-cloud bands high above Saturn's deep, slowly layered atmosphere.",
+    "plural": ""
+  },
+  {
+    "singular": "Paragraph plan",
+    "plural": ""
+  },
+  {
+    "singular": "Parker Solar Probe · Solar Orbiter · SOHO · Yohkoh · Ulysses",
+    "plural": ""
+  },
+  {
+    "singular": "Part",
+    "plural": ""
+  },
+  {
+    "singular": "Particle",
+    "plural": ""
+  },
+  {
+    "singular": "Particle Field",
+    "plural": ""
+  },
+  {
+    "singular": "Password",
+    "plural": ""
+  },
+  {
+    "singular": "Password changed",
+    "plural": ""
+  },
+  {
+    "singular": "Password confirmation",
+    "plural": ""
+  },
+  {
+    "singular": "Password updated",
+    "plural": ""
+  },
+  {
+    "singular": "Pattern",
+    "plural": ""
+  },
+  {
+    "singular": "Pause",
+    "plural": ""
+  },
+  {
+    "singular": "Pause or resume",
+    "plural": ""
+  },
+  {
+    "singular": "Perfect orbit — flawless navigation!",
+    "plural": ""
+  },
+  {
+    "singular": "Perseverance landed in Jezero Crater in 2021 carrying the Ingenuity helicopter and a system for caching rock samples.",
+    "plural": ""
+  },
+  {
+    "singular": "Personal Notes",
+    "plural": ""
+  },
+  {
+    "singular": "Personal command centre",
+    "plural": ""
+  },
+  {
+    "singular": "Personal note",
+    "plural": ""
+  },
+  {
+    "singular": "Personal space experience",
+    "plural": ""
+  },
+  {
+    "singular": "Phobos",
+    "plural": ""
+  },
+  {
+    "singular": "Phobos, Deimos",
+    "plural": ""
+  },
+  {
+    "singular": "Photosphere temperature",
+    "plural": ""
+  },
+  {
+    "singular": "Pick up where",
+    "plural": ""
+  },
+  {
+    "singular": "Placement",
+    "plural": ""
+  },
+  {
+    "singular": "Placement Result",
+    "plural": ""
+  },
+  {
+    "singular": "Placement estimate",
+    "plural": ""
+  },
+  {
+    "singular": "Placement score",
+    "plural": ""
+  },
+  {
+    "singular": "Plan, draft and review original writing tasks with model answers and transparent rubrics. NOVA does not pretend to grade essays with AI.",
+    "plural": ""
+  },
+  {
+    "singular": "Plan, draft, review",
+    "plural": ""
+  },
+  {
+    "singular": "Planet",
+    "plural": ""
+  },
+  {
+    "singular": "Planet Comparison",
+    "plural": ""
+  },
+  {
+    "singular": "Planet Explorer",
+    "plural": ""
+  },
+  {
+    "singular": "Planet maps",
+    "plural": ""
+  },
+  {
+    "singular": "Planet profile",
+    "plural": ""
+  },
+  {
+    "singular": "Planet surface unavailable",
+    "plural": ""
+  },
+  {
+    "singular": "Planet type",
+    "plural": ""
+  },
+  {
+    "singular": "Planet zoom level",
+    "plural": ""
+  },
+  {
+    "singular": "Platform",
+    "plural": ""
+  },
+  {
+    "singular": "Platform interactions",
+    "plural": ""
+  },
+  {
+    "singular": "Platinum",
+    "plural": ""
+  },
+  {
+    "singular": "Play again",
+    "plural": ""
+  },
+  {
+    "singular": "Play audio",
+    "plural": ""
+  },
+  {
+    "singular": "Play synthesized speech",
+    "plural": ""
+  },
+  {
+    "singular": "Playback is synthesized browser speech from a transcript, not a real recording.",
+    "plural": ""
+  },
+  {
+    "singular": "Please check the information and try again.",
+    "plural": ""
+  },
+  {
+    "singular": "Please go to the following page and choose a new password:",
+    "plural": ""
+  },
+  {
+    "singular": "Please use at most 8 tags.",
+    "plural": ""
+  },
+  {
+    "singular": "Positive",
+    "plural": ""
+  },
+  {
+    "singular": "Positive, negative and question forms",
+    "plural": ""
+  },
+  {
+    "singular": "Post comment",
+    "plural": ""
+  },
+  {
+    "singular": "Post-processing is unavailable on this device",
+    "plural": ""
+  },
+  {
+    "singular": "PostgreSQL ready",
+    "plural": ""
+  },
+  {
+    "singular": "Practice",
+    "plural": ""
+  },
+  {
+    "singular": "Practice after the lesson",
+    "plural": ""
+  },
+  {
+    "singular": "Practice after this topic",
+    "plural": ""
+  },
+  {
+    "singular": "Practice task",
+    "plural": ""
+  },
+  {
+    "singular": "Practice with original prompts and model responses. Listening uses clearly labelled browser-generated speech from transcripts; recording stays local to your browser.",
+    "plural": ""
+  },
+  {
+    "singular": "Predicted mathematically, discovered in 1846",
+    "plural": ""
+  },
+  {
+    "singular": "Preparing the route…",
+    "plural": ""
+  },
+  {
+    "singular": "Preparing the science deck…",
+    "plural": ""
+  },
+  {
+    "singular": "Prerequisites",
+    "plural": ""
+  },
+  {
+    "singular": "Previous",
+    "plural": ""
+  },
+  {
+    "singular": "Previous attempts",
+    "plural": ""
+  },
+  {
+    "singular": "Previous page",
+    "plural": ""
+  },
+  {
+    "singular": "Previous placement estimates",
+    "plural": ""
+  },
+  {
+    "singular": "Prism Nine",
+    "plural": ""
+  },
+  {
+    "singular": "Privacy and audio",
+    "plural": ""
+  },
+  {
+    "singular": "Profile",
+    "plural": ""
+  },
+  {
+    "singular": "Profile of %(username)s",
+    "plural": ""
+  },
+  {
+    "singular": "Profile updated",
+    "plural": ""
+  },
+  {
+    "singular": "Progress",
+    "plural": ""
+  },
+  {
+    "singular": "Progress you can",
+    "plural": ""
+  },
+  {
+    "singular": "Project",
+    "plural": ""
+  },
+  {
+    "singular": "Project Atlas",
+    "plural": ""
+  },
+  {
+    "singular": "Project atlas",
+    "plural": ""
+  },
+  {
+    "singular": "Project catalog",
+    "plural": ""
+  },
+  {
+    "singular": "Project details",
+    "plural": ""
+  },
+  {
+    "singular": "Project pages",
+    "plural": ""
+  },
+  {
+    "singular": "Project published to the NOVA catalog.",
+    "plural": ""
+  },
+  {
+    "singular": "Project title",
+    "plural": ""
+  },
+  {
+    "singular": "Project updated.",
+    "plural": ""
+  },
+  {
+    "singular": "Projects",
+    "plural": ""
+  },
+  {
+    "singular": "Projects indexed",
+    "plural": ""
+  },
+  {
+    "singular": "Prompt",
+    "plural": ""
+  },
+  {
+    "singular": "Prompt suggestions",
+    "plural": ""
+  },
+  {
+    "singular": "Pronounce",
+    "plural": ""
+  },
+  {
+    "singular": "Provided the only close-up observations of Uranus and Neptune and confirmed active Neptune winds.",
+    "plural": ""
+  },
+  {
+    "singular": "Public profile information changed",
+    "plural": ""
+  },
+  {
+    "singular": "Publication status",
+    "plural": ""
+  },
+  {
+    "singular": "Publish a project",
+    "plural": ""
+  },
+  {
+    "singular": "Publish five projects.",
+    "plural": ""
+  },
+  {
+    "singular": "Publish project",
+    "plural": ""
+  },
+  {
+    "singular": "Publish projects, explore the 3D world, earn badges and climb a leaderboard that rewards real work.",
+    "plural": ""
+  },
+  {
+    "singular": "Publish your first project.",
+    "plural": ""
+  },
+  {
+    "singular": "Publish your work",
+    "plural": ""
+  },
+  {
+    "singular": "Published",
+    "plural": ""
+  },
+  {
+    "singular": "Published %(date)s",
+    "plural": ""
+  },
+  {
+    "singular": "Published projects",
+    "plural": ""
+  },
+  {
+    "singular": "Published “%(title)s”",
+    "plural": ""
+  },
+  {
+    "singular": "QUALITY",
+    "plural": ""
+  },
+  {
+    "singular": "QUESTION",
+    "plural": ""
+  },
+  {
+    "singular": "Question",
+    "plural": ""
+  },
+  {
+    "singular": "Questions",
+    "plural": ""
+  },
+  {
+    "singular": "Quiz",
+    "plural": ""
+  },
+  {
+    "singular": "Quiz Champion",
+    "plural": ""
+  },
+  {
+    "singular": "Quiz accuracy",
+    "plural": ""
+  },
+  {
+    "singular": "Quiz attempts",
+    "plural": ""
+  },
+  {
+    "singular": "Quiz results",
+    "plural": ""
+  },
+  {
+    "singular": "Quiz scores",
+    "plural": ""
+  },
+  {
+    "singular": "REFRACTION",
+    "plural": ""
+  },
+  {
+    "singular": "RELATED OBJECTS",
+    "plural": ""
+  },
+  {
+    "singular": "REQUIREMENT",
+    "plural": ""
+  },
+  {
+    "singular": "ROCKY PLANET",
+    "plural": ""
+  },
+  {
+    "singular": "Radioactive decay",
+    "plural": ""
+  },
+  {
+    "singular": "Radiometric dating of meteorites places the Solar System's age at about 4.6 billion years.",
+    "plural": ""
+  },
+  {
+    "singular": "Rank",
+    "plural": ""
+  },
+  {
+    "singular": "Ranks reflect real activity — published work, sustained streaks, earned badges and XP from meaningful actions.",
+    "plural": ""
+  },
+  {
+    "singular": "Reach 1,000 XP.",
+    "plural": ""
+  },
+  {
+    "singular": "Read article",
+    "plural": ""
+  },
+  {
+    "singular": "Read at NASA",
+    "plural": ""
+  },
+  {
+    "singular": "Read encyclopedia article",
+    "plural": ""
+  },
+  {
+    "singular": "Read the transcript",
+    "plural": ""
+  },
+  {
+    "singular": "Read today's verified fact and log it.",
+    "plural": ""
+  },
+  {
+    "singular": "Reading Master",
+    "plural": ""
+  },
+  {
+    "singular": "Reading comprehension",
+    "plural": ""
+  },
+  {
+    "singular": "Reading passage",
+    "plural": ""
+  },
+  {
+    "singular": "Real AI, not theatre",
+    "plural": ""
+  },
+  {
+    "singular": "Real conversations, persisted locally and powered by your own provider key. No simulated intelligence, ever.",
+    "plural": ""
+  },
+  {
+    "singular": "Real progress",
+    "plural": ""
+  },
+  {
+    "singular": "Recent achievements",
+    "plural": ""
+  },
+  {
+    "singular": "Recent activity",
+    "plural": ""
+  },
+  {
+    "singular": "Recent writing history",
+    "plural": ""
+  },
+  {
+    "singular": "Record completion",
+    "plural": ""
+  },
+  {
+    "singular": "Recorder",
+    "plural": ""
+  },
+  {
+    "singular": "Recorder is ready.",
+    "plural": ""
+  },
+  {
+    "singular": "Recording stays in this browser and is discarded when you leave.",
+    "plural": ""
+  },
+  {
+    "singular": "Reference",
+    "plural": ""
+  },
+  {
+    "singular": "Refine your profile",
+    "plural": ""
+  },
+  {
+    "singular": "Refined a project brief",
+    "plural": ""
+  },
+  {
+    "singular": "Regions where gravity is so strong that nothing can escape once it crosses the event horizon.",
+    "plural": ""
+  },
+  {
+    "singular": "Relative scale and scientific values",
+    "plural": ""
+  },
+  {
+    "singular": "Remembered",
+    "plural": ""
+  },
+  {
+    "singular": "Remove",
+    "plural": ""
+  },
+  {
+    "singular": "Removed",
+    "plural": ""
+  },
+  {
+    "singular": "Removed from your library",
+    "plural": ""
+  },
+  {
+    "singular": "Rename %(title)s",
+    "plural": ""
+  },
+  {
+    "singular": "Rename conversation",
+    "plural": ""
+  },
+  {
+    "singular": "Render quality",
+    "plural": ""
+  },
+  {
+    "singular": "Repository URL (optional)",
+    "plural": ""
+  },
+  {
+    "singular": "Request a new link",
+    "plural": ""
+  },
+  {
+    "singular": "Required accuracy",
+    "plural": ""
+  },
+  {
+    "singular": "Required correct attempts",
+    "plural": ""
+  },
+  {
+    "singular": "Required only when changing your email address.",
+    "plural": ""
+  },
+  {
+    "singular": "Reset links are single-use and expire after one hour. Request a new one to continue.",
+    "plural": ""
+  },
+  {
+    "singular": "Reset order",
+    "plural": ""
+  },
+  {
+    "singular": "Reset password",
+    "plural": ""
+  },
+  {
+    "singular": "Reset view",
+    "plural": ""
+  },
+  {
+    "singular": "Reset your password",
+    "plural": ""
+  },
+  {
+    "singular": "Resolved",
+    "plural": ""
+  },
+  {
+    "singular": "Response",
+    "plural": ""
+  },
+  {
+    "singular": "Restart tour",
+    "plural": ""
+  },
+  {
+    "singular": "Result",
+    "plural": ""
+  },
+  {
+    "singular": "Resume",
+    "plural": ""
+  },
+  {
+    "singular": "Retention split",
+    "plural": ""
+  },
+  {
+    "singular": "Retries",
+    "plural": ""
+  },
+  {
+    "singular": "Retrieved",
+    "plural": ""
+  },
+  {
+    "singular": "Retry",
+    "plural": ""
+  },
+  {
+    "singular": "Retry history",
+    "plural": ""
+  },
+  {
+    "singular": "Retry saving",
+    "plural": ""
+  },
+  {
+    "singular": "Retry this lesson",
+    "plural": ""
+  },
+  {
+    "singular": "Return to overview",
+    "plural": ""
+  },
+  {
+    "singular": "Returned lunar rocks and proved that humans could work on another world.",
+    "plural": ""
+  },
+  {
+    "singular": "Reveal",
+    "plural": ""
+  },
+  {
+    "singular": "Revealed Pluto's mountains, nitrogen glaciers and the surprisingly complex shape of Arrokoth.",
+    "plural": ""
+  },
+  {
+    "singular": "Revealed detailed images of Jupiter and Saturn and became the first spacecraft to enter interstellar space.",
+    "plural": ""
+  },
+  {
+    "singular": "Review accuracy",
+    "plural": ""
+  },
+  {
+    "singular": "Review again",
+    "plural": ""
+  },
+  {
+    "singular": "Review mistakes",
+    "plural": ""
+  },
+  {
+    "singular": "Review queue",
+    "plural": ""
+  },
+  {
+    "singular": "Review vocabulary",
+    "plural": ""
+  },
+  {
+    "singular": "Reviewed correctly.",
+    "plural": ""
+  },
+  {
+    "singular": "Revision areas",
+    "plural": ""
+  },
+  {
+    "singular": "Right",
+    "plural": ""
+  },
+  {
+    "singular": "Rocky core",
+    "plural": ""
+  },
+  {
+    "singular": "Rocky crust",
+    "plural": ""
+  },
+  {
+    "singular": "Rocky remnants of early planet formation, mostly orbiting between Mars and Jupiter.",
+    "plural": ""
+  },
+  {
+    "singular": "Rotate a planet, zoom in and reveal the layers beneath its surface.",
+    "plural": ""
+  },
+  {
+    "singular": "Rotate object",
+    "plural": ""
+  },
+  {
+    "singular": "Rotate viewpoint",
+    "plural": ""
+  },
+  {
+    "singular": "Rotation period",
+    "plural": ""
+  },
+  {
+    "singular": "Rubric",
+    "plural": ""
+  },
+  {
+    "singular": "Rules",
+    "plural": ""
+  },
+  {
+    "singular": "Rules and formulas",
+    "plural": ""
+  },
+  {
+    "singular": "SCIENTIFIC CONTEXT",
+    "plural": ""
+  },
+  {
+    "singular": "SCIENTIFIC EXPLANATION",
+    "plural": ""
+  },
+  {
+    "singular": "SCORE",
+    "plural": ""
+  },
+  {
+    "singular": "SCROLL",
+    "plural": ""
+  },
+  {
+    "singular": "SECURE SESSION",
+    "plural": ""
+  },
+  {
+    "singular": "SELECTED BODIES",
+    "plural": ""
+  },
+  {
+    "singular": "SIGNAL",
+    "plural": ""
+  },
+  {
+    "singular": "SPACE",
+    "plural": ""
+  },
+  {
+    "singular": "STAR",
+    "plural": ""
+  },
+  {
+    "singular": "STATUS",
+    "plural": ""
+  },
+  {
+    "singular": "SUN INFORMATION",
+    "plural": ""
+  },
+  {
+    "singular": "SURFACE VIEW",
+    "plural": ""
+  },
+  {
+    "singular": "Sagittarius A*",
+    "plural": ""
+  },
+  {
+    "singular": "Satisfactory",
+    "plural": ""
+  },
+  {
+    "singular": "Saturn",
+    "plural": ""
+  },
+  {
+    "singular": "Saturn's average density is lower than water; its rings span hundreds of thousands of kilometres.",
+    "plural": ""
+  },
+  {
+    "singular": "Saturn's rings are made mostly of water ice particles ranging from dust to house-sized chunks.",
+    "plural": ""
+  },
+  {
+    "singular": "Save changes",
+    "plural": ""
+  },
+  {
+    "singular": "Save five English writing self-assessments.",
+    "plural": ""
+  },
+  {
+    "singular": "Save note",
+    "plural": ""
+  },
+  {
+    "singular": "Save self-assessment",
+    "plural": ""
+  },
+  {
+    "singular": "Save your reflection",
+    "plural": ""
+  },
+  {
+    "singular": "Saved",
+    "plural": ""
+  },
+  {
+    "singular": "Saved Articles",
+    "plural": ""
+  },
+  {
+    "singular": "Saved Discoveries",
+    "plural": ""
+  },
+  {
+    "singular": "Saved a real learning event in your NOVA space profile.",
+    "plural": ""
+  },
+  {
+    "singular": "Saved article",
+    "plural": ""
+  },
+  {
+    "singular": "Saved as studied",
+    "plural": ""
+  },
+  {
+    "singular": "Saved discovery",
+    "plural": ""
+  },
+  {
+    "singular": "Saved draft “%(title)s”",
+    "plural": ""
+  },
+  {
+    "singular": "Saved previously.",
+    "plural": ""
+  },
+  {
+    "singular": "Saved results could not be loaded.",
+    "plural": ""
+  },
+  {
+    "singular": "Saved to library",
+    "plural": ""
+  },
+  {
+    "singular": "Saved to your NOVA profile",
+    "plural": ""
+  },
+  {
+    "singular": "Saved to your library",
+    "plural": ""
+  },
+  {
+    "singular": "Saving result…",
+    "plural": ""
+  },
+  {
+    "singular": "Science feed temporarily unavailable",
+    "plural": ""
+  },
+  {
+    "singular": "Scientific source",
+    "plural": ""
+  },
+  {
+    "singular": "Score",
+    "plural": ""
+  },
+  {
+    "singular": "Score at least 80% in the Solar System Quiz today.",
+    "plural": ""
+  },
+  {
+    "singular": "Score at least 80% on all three quiz difficulties.",
+    "plural": ""
+  },
+  {
+    "singular": "Score at least 80% on any difficulty.",
+    "plural": ""
+  },
+  {
+    "singular": "Score at least 80% on two quiz difficulties.",
+    "plural": ""
+  },
+  {
+    "singular": "Score bands",
+    "plural": ""
+  },
+  {
+    "singular": "Scored %(score)s%% on %(difficulty)s",
+    "plural": ""
+  },
+  {
+    "singular": "Script",
+    "plural": ""
+  },
+  {
+    "singular": "Search articles, facts and objects",
+    "plural": ""
+  },
+  {
+    "singular": "Search conversations",
+    "plural": ""
+  },
+  {
+    "singular": "Search missions, targets or discoveries",
+    "plural": ""
+  },
+  {
+    "singular": "Search projects",
+    "plural": ""
+  },
+  {
+    "singular": "Search projects or technologies",
+    "plural": ""
+  },
+  {
+    "singular": "Search your library",
+    "plural": ""
+  },
+  {
+    "singular": "Section",
+    "plural": ""
+  },
+  {
+    "singular": "Secure by design",
+    "plural": ""
+  },
+  {
+    "singular": "See all mock tests",
+    "plural": ""
+  },
+  {
+    "singular": "See exactly where you are, what you finished today and which lesson comes next.",
+    "plural": ""
+  },
+  {
+    "singular": "See rankings",
+    "plural": ""
+  },
+  {
+    "singular": "Select a planet",
+    "plural": ""
+  },
+  {
+    "singular": "Select a planet or the Sun",
+    "plural": ""
+  },
+  {
+    "singular": "Select an answer before checking.",
+    "plural": ""
+  },
+  {
+    "singular": "Select at least two bodies to build a comparison.",
+    "plural": ""
+  },
+  {
+    "singular": "Selected work",
+    "plural": ""
+  },
+  {
+    "singular": "Self reported",
+    "plural": ""
+  },
+  {
+    "singular": "Self-assessment",
+    "plural": ""
+  },
+  {
+    "singular": "Self-assessment saved.",
+    "plural": ""
+  },
+  {
+    "singular": "Self-check: tick what you completed",
+    "plural": ""
+  },
+  {
+    "singular": "Send",
+    "plural": ""
+  },
+  {
+    "singular": "Send reset link",
+    "plural": ""
+  },
+  {
+    "singular": "Sent a message in “%(title)s”",
+    "plural": ""
+  },
+  {
+    "singular": "Sent a message via the API in “%(title)s”",
+    "plural": ""
+  },
+  {
+    "singular": "Server checked",
+    "plural": ""
+  },
+  {
+    "singular": "Server-side & honest",
+    "plural": ""
+  },
+  {
+    "singular": "Session",
+    "plural": ""
+  },
+  {
+    "singular": "Session expired. Please sign in again.",
+    "plural": ""
+  },
+  {
+    "singular": "Session started successfully",
+    "plural": ""
+  },
+  {
+    "singular": "Settings",
+    "plural": ""
+  },
+  {
+    "singular": "Seven",
+    "plural": ""
+  },
+  {
+    "singular": "Seven Earth-sized worlds orbiting a cool dwarf star, several of them in the habitable zone.",
+    "plural": ""
+  },
+  {
+    "singular": "Seven explorer milestones that unlock through real actions.",
+    "plural": ""
+  },
+  {
+    "singular": "Seven-Day Streak",
+    "plural": ""
+  },
+  {
+    "singular": "Several TRAPPIST-1 planets lie in the star's habitable zone and are targets for atmosphere studies.",
+    "plural": ""
+  },
+  {
+    "singular": "Share constructive feedback, questions and ideas with the creator.",
+    "plural": ""
+  },
+  {
+    "singular": "Share something you built",
+    "plural": ""
+  },
+  {
+    "singular": "Share what you built, how you approached it and what makes it interesting. Published projects appear in the public catalog.",
+    "plural": ""
+  },
+  {
+    "singular": "Show model answer",
+    "plural": ""
+  },
+  {
+    "singular": "Show result",
+    "plural": ""
+  },
+  {
+    "singular": "Show transcript",
+    "plural": ""
+  },
+  {
+    "singular": "Sign in",
+    "plural": ""
+  },
+  {
+    "singular": "Sign in to appreciate",
+    "plural": ""
+  },
+  {
+    "singular": "Sign in to bookmark articles.",
+    "plural": ""
+  },
+  {
+    "singular": "Sign in to complete daily challenges.",
+    "plural": ""
+  },
+  {
+    "singular": "Sign in to continue.",
+    "plural": ""
+  },
+  {
+    "singular": "Sign in to join the discussion",
+    "plural": ""
+  },
+  {
+    "singular": "Sign in to open your space profile",
+    "plural": ""
+  },
+  {
+    "singular": "Sign in to return to your dashboard, conversations and projects.",
+    "plural": ""
+  },
+  {
+    "singular": "Sign in to save deep-space discoveries.",
+    "plural": ""
+  },
+  {
+    "singular": "Sign in to save items to your library.",
+    "plural": ""
+  },
+  {
+    "singular": "Sign in to save results",
+    "plural": ""
+  },
+  {
+    "singular": "Sign in to see your badge progress.",
+    "plural": ""
+  },
+  {
+    "singular": "Sign in to see your learning analytics.",
+    "plural": ""
+  },
+  {
+    "singular": "Sign in to see your personal space data.",
+    "plural": ""
+  },
+  {
+    "singular": "Sign out",
+    "plural": ""
+  },
+  {
+    "singular": "Signed in",
+    "plural": ""
+  },
+  {
+    "singular": "Signed in to NOVA",
+    "plural": ""
+  },
+  {
+    "singular": "Silicate mantle",
+    "plural": ""
+  },
+  {
+    "singular": "Silver",
+    "plural": ""
+  },
+  {
+    "singular": "Simulation speed",
+    "plural": ""
+  },
+  {
+    "singular": "Sirius",
+    "plural": ""
+  },
+  {
+    "singular": "Sitemap",
+    "plural": ""
+  },
+  {
+    "singular": "Skill balance",
+    "plural": ""
+  },
+  {
+    "singular": "Skill coverage",
+    "plural": ""
+  },
+  {
+    "singular": "Skill scores",
+    "plural": ""
+  },
+  {
+    "singular": "Skills measured",
+    "plural": ""
+  },
+  {
+    "singular": "Skip to content",
+    "plural": ""
+  },
+  {
+    "singular": "Slow down a moment — message limit reached.",
+    "plural": ""
+  },
+  {
+    "singular": "Solar Quiz Rookie",
+    "plural": ""
+  },
+  {
+    "singular": "Solar System",
+    "plural": ""
+  },
+  {
+    "singular": "Solar System Master",
+    "plural": ""
+  },
+  {
+    "singular": "Solar System Quiz",
+    "plural": ""
+  },
+  {
+    "singular": "Solar System quiz completed",
+    "plural": ""
+  },
+  {
+    "singular": "Solar flares",
+    "plural": ""
+  },
+  {
+    "singular": "Solid iron core",
+    "plural": ""
+  },
+  {
+    "singular": "Something went wrong",
+    "plural": ""
+  },
+  {
+    "singular": "Something went wrong on our side. The incident has been logged — please try again in a moment.",
+    "plural": ""
+  },
+  {
+    "singular": "Sort by XP",
+    "plural": ""
+  },
+  {
+    "singular": "Sort by badges",
+    "plural": ""
+  },
+  {
+    "singular": "Sort by name",
+    "plural": ""
+  },
+  {
+    "singular": "Sort by projects",
+    "plural": ""
+  },
+  {
+    "singular": "Sort by streak",
+    "plural": ""
+  },
+  {
+    "singular": "Sort leaderboard",
+    "plural": ""
+  },
+  {
+    "singular": "Sort projects",
+    "plural": ""
+  },
+  {
+    "singular": "Source code",
+    "plural": ""
+  },
+  {
+    "singular": "Source: %(source)s",
+    "plural": ""
+  },
+  {
+    "singular": "Space Encyclopedia",
+    "plural": ""
+  },
+  {
+    "singular": "Space Exploration",
+    "plural": ""
+  },
+  {
+    "singular": "Space Hub",
+    "plural": ""
+  },
+  {
+    "singular": "Space Library",
+    "plural": ""
+  },
+  {
+    "singular": "Space Missions",
+    "plural": ""
+  },
+  {
+    "singular": "Space Traveler",
+    "plural": ""
+  },
+  {
+    "singular": "Space learning",
+    "plural": ""
+  },
+  {
+    "singular": "Space learning mastery",
+    "plural": ""
+  },
+  {
+    "singular": "Space missions",
+    "plural": ""
+  },
+  {
+    "singular": "Space quiz mastery",
+    "plural": ""
+  },
+  {
+    "singular": "Spatial Worlds",
+    "plural": ""
+  },
+  {
+    "singular": "Spatial experience",
+    "plural": ""
+  },
+  {
+    "singular": "Speaking",
+    "plural": ""
+  },
+  {
+    "singular": "Speaking & Listening Lab",
+    "plural": ""
+  },
+  {
+    "singular": "Speaking Lab",
+    "plural": ""
+  },
+  {
+    "singular": "Speaking prompt",
+    "plural": ""
+  },
+  {
+    "singular": "Speaking task",
+    "plural": ""
+  },
+  {
+    "singular": "Speaking tasks",
+    "plural": ""
+  },
+  {
+    "singular": "Speed",
+    "plural": ""
+  },
+  {
+    "singular": "Standby",
+    "plural": ""
+  },
+  {
+    "singular": "Star",
+    "plural": ""
+  },
+  {
+    "singular": "Star Field",
+    "plural": ""
+  },
+  {
+    "singular": "Stars",
+    "plural": ""
+  },
+  {
+    "singular": "Stars are born in gas clouds, burn hydrogen for most of their lives and end as dwarfs, neutron stars or black holes.",
+    "plural": ""
+  },
+  {
+    "singular": "Stars near Sagittarius A* orbit at extraordinary speeds, revealing the black hole's mass.",
+    "plural": ""
+  },
+  {
+    "singular": "Start an AI Studio conversation.",
+    "plural": ""
+  },
+  {
+    "singular": "Start building",
+    "plural": ""
+  },
+  {
+    "singular": "Start placement estimate",
+    "plural": ""
+  },
+  {
+    "singular": "Start quiz",
+    "plural": ""
+  },
+  {
+    "singular": "Start recording",
+    "plural": ""
+  },
+  {
+    "singular": "Start test",
+    "plural": ""
+  },
+  {
+    "singular": "Started",
+    "plural": ""
+  },
+  {
+    "singular": "Started an AI Studio session",
+    "plural": ""
+  },
+  {
+    "singular": "Status",
+    "plural": ""
+  },
+  {
+    "singular": "Still open",
+    "plural": ""
+  },
+  {
+    "singular": "Stop audio",
+    "plural": ""
+  },
+  {
+    "singular": "Stop recording",
+    "plural": ""
+  },
+  {
+    "singular": "Stop rotation",
+    "plural": ""
+  },
+  {
+    "singular": "Stored securely server-side",
+    "plural": ""
+  },
+  {
+    "singular": "Streak",
+    "plural": ""
+  },
+  {
+    "singular": "Strong",
+    "plural": ""
+  },
+  {
+    "singular": "Strong performance, explorer.",
+    "plural": ""
+  },
+  {
+    "singular": "Structure",
+    "plural": ""
+  },
+  {
+    "singular": "Structures",
+    "plural": ""
+  },
+  {
+    "singular": "Studied %(name)s",
+    "plural": ""
+  },
+  {
+    "singular": "Studied bodies",
+    "plural": ""
+  },
+  {
+    "singular": "Studied celestial body",
+    "plural": ""
+  },
+  {
+    "singular": "Studied deep-space object",
+    "plural": ""
+  },
+  {
+    "singular": "Study Saturn, its rings and its moons, with a dedicated landing on Titan by Huygens.",
+    "plural": ""
+  },
+  {
+    "singular": "Study all eight major planets.",
+    "plural": ""
+  },
+  {
+    "singular": "Study five deep-space objects in the Galaxy Explorer.",
+    "plural": ""
+  },
+  {
+    "singular": "Study the outer planets and then explore the boundary where the solar wind meets interstellar space.",
+    "plural": ""
+  },
+  {
+    "singular": "Study your first celestial body.",
+    "plural": ""
+  },
+  {
+    "singular": "Submit test",
+    "plural": ""
+  },
+  {
+    "singular": "Suggested time",
+    "plural": ""
+  },
+  {
+    "singular": "Summary",
+    "plural": ""
+  },
+  {
+    "singular": "Sun",
+    "plural": ""
+  },
+  {
+    "singular": "Sun Information",
+    "plural": ""
+  },
+  {
+    "singular": "Surface",
+    "plural": ""
+  },
+  {
+    "singular": "Surface gravity",
+    "plural": ""
+  },
+  {
+    "singular": "Survey Jupiter, Saturn, Uranus and Neptune in one grand tour of the outer planets.",
+    "plural": ""
+  },
+  {
+    "singular": "Switch to dark theme",
+    "plural": ""
+  },
+  {
+    "singular": "Switch to light theme",
+    "plural": ""
+  },
+  {
+    "singular": "Synthesized browser speech",
+    "plural": ""
+  },
+  {
+    "singular": "System",
+    "plural": ""
+  },
+  {
+    "singular": "Systems nominal",
+    "plural": ""
+  },
+  {
+    "singular": "TIME",
+    "plural": ""
+  },
+  {
+    "singular": "TODAY",
+    "plural": ""
+  },
+  {
+    "singular": "TOTAL XP",
+    "plural": ""
+  },
+  {
+    "singular": "TOUR STOPS",
+    "plural": ""
+  },
+  {
+    "singular": "TRAPPIST-1",
+    "plural": ""
+  },
+  {
+    "singular": "TRUSTED SOURCES",
+    "plural": ""
+  },
+  {
+    "singular": "TYPE",
+    "plural": ""
+  },
+  {
+    "singular": "Take a break in another space",
+    "plural": ""
+  },
+  {
+    "singular": "Take a look around",
+    "plural": ""
+  },
+  {
+    "singular": "Take placement",
+    "plural": ""
+  },
+  {
+    "singular": "Tap a card to reveal the translation. Then mark how well you remembered it.",
+    "plural": ""
+  },
+  {
+    "singular": "Tap the words in the correct order",
+    "plural": ""
+  },
+  {
+    "singular": "Task instructions",
+    "plural": ""
+  },
+  {
+    "singular": "Task saved.",
+    "plural": ""
+  },
+  {
+    "singular": "Tasks",
+    "plural": ""
+  },
+  {
+    "singular": "Technologies (comma separated)",
+    "plural": ""
+  },
+  {
+    "singular": "Ten",
+    "plural": ""
+  },
+  {
+    "singular": "Ten categories of verified knowledge with bookmarks and related objects.",
+    "plural": ""
+  },
+  {
+    "singular": "Ten vocabulary words, five grammar exercises, reading, listening, three writing tasks and one speaking prompt. Each task saves independently.",
+    "plural": ""
+  },
+  {
+    "singular": "Thanks for exploring with us,",
+    "plural": ""
+  },
+  {
+    "singular": "That action could not be completed.",
+    "plural": ""
+  },
+  {
+    "singular": "That explorer could not be found.",
+    "plural": ""
+  },
+  {
+    "singular": "The 1969 mission that landed the first humans on the Moon and returned scientific samples.",
+    "plural": ""
+  },
+  {
+    "singular": "The 3D World camera follows each stop automatically.",
+    "plural": ""
+  },
+  {
+    "singular": "The Great Red Spot is a giant storm in Jupiter's atmosphere observed for centuries.",
+    "plural": ""
+  },
+  {
+    "singular": "The Great Red Spot is a storm that has been observed for centuries.",
+    "plural": ""
+  },
+  {
+    "singular": "The Life of a Star",
+    "plural": ""
+  },
+  {
+    "singular": "The Milky Way",
+    "plural": ""
+  },
+  {
+    "singular": "The Moon",
+    "plural": ""
+  },
+  {
+    "singular": "The Moon is drifting away from Earth at roughly 3.8 centimetres per year.",
+    "plural": ""
+  },
+  {
+    "singular": "The NOVA World",
+    "plural": ""
+  },
+  {
+    "singular": "The NOVA team",
+    "plural": ""
+  },
+  {
+    "singular": "The Nexus",
+    "plural": ""
+  },
+  {
+    "singular": "The Solar System",
+    "plural": ""
+  },
+  {
+    "singular": "The Solar System has eight major planets, from Mercury to Neptune.",
+    "plural": ""
+  },
+  {
+    "singular": "The Sun",
+    "plural": ""
+  },
+  {
+    "singular": "The Sun completes one orbit around the galactic centre roughly every 230 million years.",
+    "plural": ""
+  },
+  {
+    "singular": "The Sun contains about 99.86% of the Solar System's mass. Its magnetic field produces sunspots, solar flares and coronal mass ejections on a roughly 11-year cycle.",
+    "plural": ""
+  },
+  {
+    "singular": "The Sun is a G-type main-sequence star that produces energy by nuclear fusion.",
+    "plural": ""
+  },
+  {
+    "singular": "The Sun is the centre of this system, so it has no orbital period around it.",
+    "plural": ""
+  },
+  {
+    "singular": "The Sun is the star at the centre of the Solar System. Its gravity holds the planets in orbit and its light powers Earth's climate and life.",
+    "plural": ""
+  },
+  {
+    "singular": "The Sun supplies almost all of Earth's energy. It drives weather, ocean currents, photosynthesis and the temperature range that makes liquid water possible.",
+    "plural": ""
+  },
+  {
+    "singular": "The Sun, eight planets, their moons and smaller bodies bound together by gravity about 4.6 billion years ago.",
+    "plural": ""
+  },
+  {
+    "singular": "The Trapezium cluster at its centre illuminates the surrounding gas and dust.",
+    "plural": ""
+  },
+  {
+    "singular": "The atlas is waiting",
+    "plural": ""
+  },
+  {
+    "singular": "The brightest star in Earth's night sky is a binary system about 8.6 light-years away.",
+    "plural": ""
+  },
+  {
+    "singular": "The core reaches about 15 million °C, hot enough for hydrogen fusion.",
+    "plural": ""
+  },
+  {
+    "singular": "The course language is English. Uzbek explanations are provided to help you understand each rule.",
+    "plural": ""
+  },
+  {
+    "singular": "The dense central region. It may be metallic or rocky and helps generate magnetic fields on some planets.",
+    "plural": ""
+  },
+  {
+    "singular": "The expanding wreckage of a supernova recorded by astronomers in the year 1054.",
+    "plural": ""
+  },
+  {
+    "singular": "The exploration modules could not be loaded.",
+    "plural": ""
+  },
+  {
+    "singular": "The first object rendered in NOVA. Kept here as a reminder of where the world began.",
+    "plural": ""
+  },
+  {
+    "singular": "The four inner planets are rocky; the four outer planets are giants of gas and ice.",
+    "plural": ""
+  },
+  {
+    "singular": "The future rewards",
+    "plural": ""
+  },
+  {
+    "singular": "The largest asteroid, Ceres, is also classified as a dwarf planet.",
+    "plural": ""
+  },
+  {
+    "singular": "The largest planet, a gas giant with banded clouds and the Great Red Spot, a storm larger than Earth.",
+    "plural": ""
+  },
+  {
+    "singular": "The most distant planet, a deep-blue ice giant with the fastest winds measured in the solar system.",
+    "plural": ""
+  },
+  {
+    "singular": "The nearest known exoplanet to Earth, orbiting the red dwarf Proxima Centauri.",
+    "plural": ""
+  },
+  {
+    "singular": "The nearest large spiral galaxy lies about 2.5 million light-years away and is approaching the Milky Way.",
+    "plural": ""
+  },
+  {
+    "singular": "The page you're looking for has moved, never existed, or is outside the mapped universe.",
+    "plural": ""
+  },
+  {
+    "singular": "The phases of the Moon",
+    "plural": ""
+  },
+  {
+    "singular": "The planet surface could not be loaded. Check your connection and try again.",
+    "plural": ""
+  },
+  {
+    "singular": "The platform",
+    "plural": ""
+  },
+  {
+    "singular": "The red planet, home to ancient riverbeds, polar ice and the tallest volcano in the solar system.",
+    "plural": ""
+  },
+  {
+    "singular": "The remains of a supernova whose central neutron star pulses across the electromagnetic spectrum.",
+    "plural": ""
+  },
+  {
+    "singular": "The request failed.",
+    "plural": ""
+  },
+  {
+    "singular": "The science feed could not be loaded right now.",
+    "plural": ""
+  },
+  {
+    "singular": "The smallest planet and the closest to the Sun, with a cratered surface and almost no atmosphere.",
+    "plural": ""
+  },
+  {
+    "singular": "The supermassive black hole at the centre of our galaxy, about four million solar masses.",
+    "plural": ""
+  },
+  {
+    "singular": "The supermassive black hole at the centre of the Milky Way has a mass of about four million Suns.",
+    "plural": ""
+  },
+  {
+    "singular": "The visible outer shell. Rocky planets have solid crust, while giant planets fade gradually into deeper atmospheric layers.",
+    "plural": ""
+  },
+  {
+    "singular": "There is no real audio file or human recording.",
+    "plural": ""
+  },
+  {
+    "singular": "There is no real audio recording. Playback is generated in your browser from the transcript shown below.",
+    "plural": ""
+  },
+  {
+    "singular": "There is no real audio recording; playback is generated in your browser from a transcript.",
+    "plural": ""
+  },
+  {
+    "singular": "Thin carbon dioxide atmosphere over iron-oxide-rich basaltic crust",
+    "plural": ""
+  },
+  {
+    "singular": "Think with NOVA",
+    "plural": ""
+  },
+  {
+    "singular": "This conversation belongs to another user.",
+    "plural": ""
+  },
+  {
+    "singular": "This coordinate doesn't exist.",
+    "plural": ""
+  },
+  {
+    "singular": "This email is already in use.",
+    "plural": ""
+  },
+  {
+    "singular": "This explorer is still writing their story.",
+    "plural": ""
+  },
+  {
+    "singular": "This information is visible to other explorers across NOVA.",
+    "plural": ""
+  },
+  {
+    "singular": "This is an honest self-assessment. NOVA does not claim AI grading for writing or speaking.",
+    "plural": ""
+  },
+  {
+    "singular": "This is an original NOVA estimate, not an official CEFR certificate.",
+    "plural": ""
+  },
+  {
+    "singular": "This is not an official certificate",
+    "plural": ""
+  },
+  {
+    "singular": "This lab is not available.",
+    "plural": ""
+  },
+  {
+    "singular": "This lesson was already completed.",
+    "plural": ""
+  },
+  {
+    "singular": "This link has expired",
+    "plural": ""
+  },
+  {
+    "singular": "This placement session is not available.",
+    "plural": ""
+  },
+  {
+    "singular": "This placement test is an original adaptive estimate created by NOVA. It is not an official CEFR certificate, not an internationally recognised score, and not a substitute for a teacher's assessment.",
+    "plural": ""
+  },
+  {
+    "singular": "This result is shown on this device only. Sign in to save it and earn XP.",
+    "plural": ""
+  },
+  {
+    "singular": "This reward does not match the submitted exercise.",
+    "plural": ""
+  },
+  {
+    "singular": "This reward does not match the submitted task.",
+    "plural": ""
+  },
+  {
+    "singular": "This reward does not match the submitted word.",
+    "plural": ""
+  },
+  {
+    "singular": "This task is not part of today's plan.",
+    "plural": ""
+  },
+  {
+    "singular": "This topic has no prerequisites.",
+    "plural": ""
+  },
+  {
+    "singular": "This week",
+    "plural": ""
+  },
+  {
+    "singular": "Time remaining",
+    "plural": ""
+  },
+  {
+    "singular": "Time spent",
+    "plural": ""
+  },
+  {
+    "singular": "Tinglash amaliyoti",
+    "plural": ""
+  },
+  {
+    "singular": "Titan",
+    "plural": ""
+  },
+  {
+    "singular": "Titan, Enceladus, Rhea, Iapetus",
+    "plural": ""
+  },
+  {
+    "singular": "Title A–Z",
+    "plural": ""
+  },
+  {
+    "singular": "Title must be between 1 and 140 characters.",
+    "plural": ""
+  },
+  {
+    "singular": "Today's English plan",
+    "plural": ""
+  },
+  {
+    "singular": "Today's exploration task is finished.",
+    "plural": ""
+  },
+  {
+    "singular": "Today's vocabulary quiz",
+    "plural": ""
+  },
+  {
+    "singular": "Toggle labels",
+    "plural": ""
+  },
+  {
+    "singular": "Toggle menu",
+    "plural": ""
+  },
+  {
+    "singular": "Too many comments. Try again shortly.",
+    "plural": ""
+  },
+  {
+    "singular": "Too many sign-in attempts. Try again in a few minutes.",
+    "plural": ""
+  },
+  {
+    "singular": "Topic details",
+    "plural": ""
+  },
+  {
+    "singular": "Topic introduction",
+    "plural": ""
+  },
+  {
+    "singular": "Topic mastery",
+    "plural": ""
+  },
+  {
+    "singular": "Topic mastery score",
+    "plural": ""
+  },
+  {
+    "singular": "Topic summary",
+    "plural": ""
+  },
+  {
+    "singular": "Topic vocabulary",
+    "plural": ""
+  },
+  {
+    "singular": "Topics mastered",
+    "plural": ""
+  },
+  {
+    "singular": "Topics studied",
+    "plural": ""
+  },
+  {
+    "singular": "Total XP",
+    "plural": ""
+  },
+  {
+    "singular": "Total recorded",
+    "plural": ""
+  },
+  {
+    "singular": "Touch",
+    "plural": ""
+  },
+  {
+    "singular": "Tour complete",
+    "plural": ""
+  },
+  {
+    "singular": "Tour completions",
+    "plural": ""
+  },
+  {
+    "singular": "Tour paused",
+    "plural": ""
+  },
+  {
+    "singular": "Track real learning progress, save discoveries, complete daily challenges and explore the galaxy in the NOVA Space Hub.",
+    "plural": ""
+  },
+  {
+    "singular": "Track real progress, save discoveries, practise daily and travel beyond the planets.",
+    "plural": ""
+  },
+  {
+    "singular": "Tracked retries",
+    "plural": ""
+  },
+  {
+    "singular": "Tracked words",
+    "plural": ""
+  },
+  {
+    "singular": "Transcript",
+    "plural": ""
+  },
+  {
+    "singular": "Translation",
+    "plural": ""
+  },
+  {
+    "singular": "Travel from the Sun to Neptune with a scientific guide at every stop.",
+    "plural": ""
+  },
+  {
+    "singular": "Travel through the Sun's corona to investigate how the solar wind is heated and accelerated.",
+    "plural": ""
+  },
+  {
+    "singular": "Triton",
+    "plural": ""
+  },
+  {
+    "singular": "Triton, Nereid",
+    "plural": ""
+  },
+  {
+    "singular": "True",
+    "plural": ""
+  },
+  {
+    "singular": "Try a different search term or category — or be the first to publish something in this space.",
+    "plural": ""
+  },
+  {
+    "singular": "Try again",
+    "plural": ""
+  },
+  {
+    "singular": "Try again.",
+    "plural": ""
+  },
+  {
+    "singular": "Try another object or search term.",
+    "plural": ""
+  },
+  {
+    "singular": "Try demo",
+    "plural": ""
+  },
+  {
+    "singular": "Type",
+    "plural": ""
+  },
+  {
+    "singular": "Unit",
+    "plural": ""
+  },
+  {
+    "singular": "Units",
+    "plural": ""
+  },
+  {
+    "singular": "Unknown English course.",
+    "plural": ""
+  },
+  {
+    "singular": "Unknown English lesson.",
+    "plural": ""
+  },
+  {
+    "singular": "Unknown English level.",
+    "plural": ""
+  },
+  {
+    "singular": "Unknown English unit.",
+    "plural": ""
+  },
+  {
+    "singular": "Unknown exam task.",
+    "plural": ""
+  },
+  {
+    "singular": "Unknown grammar topic.",
+    "plural": ""
+  },
+  {
+    "singular": "Unknown lab task.",
+    "plural": ""
+  },
+  {
+    "singular": "Unknown lab type.",
+    "plural": ""
+  },
+  {
+    "singular": "Unknown lesson.",
+    "plural": ""
+  },
+  {
+    "singular": "Unknown mock test.",
+    "plural": ""
+  },
+  {
+    "singular": "Unknown objective exercise.",
+    "plural": ""
+  },
+  {
+    "singular": "Unknown placement question.",
+    "plural": ""
+  },
+  {
+    "singular": "Unknown placement result.",
+    "plural": ""
+  },
+  {
+    "singular": "Unknown preparation area.",
+    "plural": ""
+  },
+  {
+    "singular": "Unknown preparation section.",
+    "plural": ""
+  },
+  {
+    "singular": "Unknown prompt.",
+    "plural": ""
+  },
+  {
+    "singular": "Unknown reflection type.",
+    "plural": ""
+  },
+  {
+    "singular": "Unknown vocabulary status.",
+    "plural": ""
+  },
+  {
+    "singular": "Unknown vocabulary word.",
+    "plural": ""
+  },
+  {
+    "singular": "Unknown writing task.",
+    "plural": ""
+  },
+  {
+    "singular": "Update password",
+    "plural": ""
+  },
+  {
+    "singular": "Updated public profile",
+    "plural": ""
+  },
+  {
+    "singular": "Upload a valid PNG, JPEG, WebP or GIF image.",
+    "plural": ""
+  },
+  {
+    "singular": "Uranus",
+    "plural": ""
+  },
+  {
+    "singular": "Usage notes",
+    "plural": ""
+  },
+  {
+    "singular": "Use AI Studio with your own API key. Conversations are saved, searchable and never faked.",
+    "plural": ""
+  },
+  {
+    "singular": "Use a strong password you have not used before.",
+    "plural": ""
+  },
+  {
+    "singular": "Used for secure password recovery.",
+    "plural": ""
+  },
+  {
+    "singular": "User",
+    "plural": ""
+  },
+  {
+    "singular": "User activities",
+    "plural": ""
+  },
+  {
+    "singular": "Username",
+    "plural": ""
+  },
+  {
+    "singular": "Uzbek",
+    "plural": ""
+  },
+  {
+    "singular": "Uzbek guidance",
+    "plural": ""
+  },
+  {
+    "singular": "Venera 7 · Magellan · Akatsuki",
+    "plural": ""
+  },
+  {
+    "singular": "Venus",
+    "plural": ""
+  },
+  {
+    "singular": "Venus rotates once in about 243 Earth days, slower than it orbits the Sun.",
+    "plural": ""
+  },
+  {
+    "singular": "Venus spins backwards so slowly that its day is longer than its year.",
+    "plural": ""
+  },
+  {
+    "singular": "Verified missions that transformed our understanding of the Solar System and beyond.",
+    "plural": ""
+  },
+  {
+    "singular": "Verified source",
+    "plural": ""
+  },
+  {
+    "singular": "View all",
+    "plural": ""
+  },
+  {
+    "singular": "View dashboard",
+    "plural": ""
+  },
+  {
+    "singular": "View level",
+    "plural": ""
+  },
+  {
+    "singular": "View profile",
+    "plural": ""
+  },
+  {
+    "singular": "View result",
+    "plural": ""
+  },
+  {
+    "singular": "Views",
+    "plural": ""
+  },
+  {
+    "singular": "Viking 1 · Curiosity · Perseverance",
+    "plural": ""
+  },
+  {
+    "singular": "Vocabulary",
+    "plural": ""
+  },
+  {
+    "singular": "Vocabulary %(index)s: %(word)s",
+    "plural": ""
+  },
+  {
+    "singular": "Vocabulary Builder",
+    "plural": ""
+  },
+  {
+    "singular": "Vocabulary progress",
+    "plural": ""
+  },
+  {
+    "singular": "Vocabulary trainer",
+    "plural": ""
+  },
+  {
+    "singular": "Voyager 1",
+    "plural": ""
+  },
+  {
+    "singular": "Voyager 1 · Galileo · Juno · Europa Clipper",
+    "plural": ""
+  },
+  {
+    "singular": "Voyager 2",
+    "plural": ""
+  },
+  {
+    "singular": "Voyager 2 (flyby)",
+    "plural": ""
+  },
+  {
+    "singular": "Voyager 2 is the only spacecraft to have visited all four giant planets.",
+    "plural": ""
+  },
+  {
+    "singular": "Voyager 2 · Cassini–Huygens",
+    "plural": ""
+  },
+  {
+    "singular": "WHY",
+    "plural": ""
+  },
+  {
+    "singular": "We are inside the Milky Way; its centre lies about 26,000 light-years away.",
+    "plural": ""
+  },
+  {
+    "singular": "We could not load this section.",
+    "plural": ""
+  },
+  {
+    "singular": "We could not save this attempt.",
+    "plural": ""
+  },
+  {
+    "singular": "We could not save this attempt. Your score is shown, but no result or XP was recorded.",
+    "plural": ""
+  },
+  {
+    "singular": "Weak",
+    "plural": ""
+  },
+  {
+    "singular": "Website",
+    "plural": ""
+  },
+  {
+    "singular": "Weekly activity",
+    "plural": ""
+  },
+  {
+    "singular": "Weekly learning statistics",
+    "plural": ""
+  },
+  {
+    "singular": "Welcome back",
+    "plural": ""
+  },
+  {
+    "singular": "Welcome back,",
+    "plural": ""
+  },
+  {
+    "singular": "Welcome back, %(name)s.",
+    "plural": ""
+  },
+  {
+    "singular": "Welcome to NOVA. Your account is ready.",
+    "plural": ""
+  },
+  {
+    "singular": "What did you do well and what will you improve?",
+    "plural": ""
+  },
+  {
+    "singular": "What is the approximate age of the Solar System?",
+    "plural": ""
+  },
+  {
+    "singular": "What is the approximate temperature of the Sun's core?",
+    "plural": ""
+  },
+  {
+    "singular": "What is the main element in the Sun?",
+    "plural": ""
+  },
+  {
+    "singular": "What is the main energy source of a star like the Sun?",
+    "plural": ""
+  },
+  {
+    "singular": "What kind of object is the Sun?",
+    "plural": ""
+  },
+  {
+    "singular": "What mainly causes seasons on Earth?",
+    "plural": ""
+  },
+  {
+    "singular": "What this estimate cannot tell you",
+    "plural": ""
+  },
+  {
+    "singular": "What went well and what will you improve?",
+    "plural": ""
+  },
+  {
+    "singular": "What you said",
+    "plural": ""
+  },
+  {
+    "singular": "Which is the largest moon in the Solar System?",
+    "plural": ""
+  },
+  {
+    "singular": "Which is the largest planet in the Solar System?",
+    "plural": ""
+  },
+  {
+    "singular": "Which mission first landed humans on the Moon?",
+    "plural": ""
+  },
+  {
+    "singular": "Which moon emits plumes of water vapour from an icy ocean?",
+    "plural": ""
+  },
+  {
+    "singular": "Which planet has the Great Red Spot?",
+    "plural": ""
+  },
+  {
+    "singular": "Which planet has the fastest measured winds?",
+    "plural": ""
+  },
+  {
+    "singular": "Which planet has the slowest rotation around its axis?",
+    "plural": ""
+  },
+  {
+    "singular": "Which planet is best known for its bright ring system?",
+    "plural": ""
+  },
+  {
+    "singular": "Which planet is closest to the Sun?",
+    "plural": ""
+  },
+  {
+    "singular": "Which planet is known as the Red Planet?",
+    "plural": ""
+  },
+  {
+    "singular": "Which spacecraft first flew by both Uranus and Neptune?",
+    "plural": ""
+  },
+  {
+    "singular": "Why",
+    "plural": ""
+  },
+  {
+    "singular": "Winds on Neptune can exceed 2,000 km/h despite its great distance from the Sun.",
+    "plural": ""
+  },
+  {
+    "singular": "Winds on Neptune can exceed 2,000 km/h, the fastest in the solar system.",
+    "plural": ""
+  },
+  {
+    "singular": "Word",
+    "plural": ""
+  },
+  {
+    "singular": "Work worth",
+    "plural": ""
+  },
+  {
+    "singular": "Write a comment first.",
+    "plural": ""
+  },
+  {
+    "singular": "Write or describe your response here...",
+    "plural": ""
+  },
+  {
+    "singular": "Write the answers in order, separated by commas",
+    "plural": ""
+  },
+  {
+    "singular": "Write your draft in your own words. This editor is a local drafting aid; nothing here is graded by AI.",
+    "plural": ""
+  },
+  {
+    "singular": "Write your essay here...",
+    "plural": ""
+  },
+  {
+    "singular": "Write your response before saving.",
+    "plural": ""
+  },
+  {
+    "singular": "Writing",
+    "plural": ""
+  },
+  {
+    "singular": "Writing Lab",
+    "plural": ""
+  },
+  {
+    "singular": "Writing Progress",
+    "plural": ""
+  },
+  {
+    "singular": "Writing scores shown here are your own honest self-assessments, not AI grading.",
+    "plural": ""
+  },
+  {
+    "singular": "Writing task",
+    "plural": ""
+  },
+  {
+    "singular": "Writing task %(index)s",
+    "plural": ""
+  },
+  {
+    "singular": "Writing tasks",
+    "plural": ""
+  },
+  {
+    "singular": "Wrong",
+    "plural": ""
+  },
+  {
+    "singular": "XP",
+    "plural": ""
+  },
+  {
+    "singular": "XP earned",
+    "plural": ""
+  },
+  {
+    "singular": "You",
+    "plural": ""
+  },
+  {
+    "singular": "You are receiving this email because you requested a password reset for your NOVA account.",
+    "plural": ""
+  },
+  {
+    "singular": "You can compare up to three bodies at once.",
+    "plural": ""
+  },
+  {
+    "singular": "You don't have permission to delete this project.",
+    "plural": ""
+  },
+  {
+    "singular": "You don't have permission to edit this project.",
+    "plural": ""
+  },
+  {
+    "singular": "You have been signed out.",
+    "plural": ""
+  },
+  {
+    "singular": "You have not practiced this topic yet.",
+    "plural": ""
+  },
+  {
+    "singular": "You have not taken a placement estimate yet.",
+    "plural": ""
+  },
+  {
+    "singular": "You reached the end of the Sun-to-Neptune route.",
+    "plural": ""
+  },
+  {
+    "singular": "You travelled from the Sun to Neptune and revisited the eight planets. The camera is now at the edge of the planetary system.",
+    "plural": ""
+  },
+  {
+    "singular": "Your English learning dashboard",
+    "plural": ""
+  },
+  {
+    "singular": "Your activity will appear here once you start exploring.",
+    "plural": ""
+  },
+  {
+    "singular": "Your answer",
+    "plural": ""
+  },
+  {
+    "singular": "Your browser or device doesn't support WebGL. The rest of NOVA — including AI Studio and the project catalog — is fully available.",
+    "plural": ""
+  },
+  {
+    "singular": "Your collection",
+    "plural": ""
+  },
+  {
+    "singular": "Your comment",
+    "plural": ""
+  },
+  {
+    "singular": "Your comment was added.",
+    "plural": ""
+  },
+  {
+    "singular": "Your essay",
+    "plural": ""
+  },
+  {
+    "singular": "Your journey starts with one observation. Open the Encyclopedia or Galaxy Explorer to record your first discovery.",
+    "plural": ""
+  },
+  {
+    "singular": "Your level is estimated from server-checked answers only. Listening questions use clearly labelled browser-synthesized speech from transcripts; there are no real audio recordings.",
+    "plural": ""
+  },
+  {
+    "singular": "Your mastery",
+    "plural": ""
+  },
+  {
+    "singular": "Your mission control for learning space",
+    "plural": ""
+  },
+  {
+    "singular": "Your mistakes",
+    "plural": ""
+  },
+  {
+    "singular": "Your next move",
+    "plural": ""
+  },
+  {
+    "singular": "Your note",
+    "plural": ""
+  },
+  {
+    "singular": "Your password has been reset. Sign in with your new credentials to continue.",
+    "plural": ""
+  },
+  {
+    "singular": "Your password was changed successfully.",
+    "plural": ""
+  },
+  {
+    "singular": "Your placement estimate",
+    "plural": ""
+  },
+  {
+    "singular": "Your previous submissions",
+    "plural": ""
+  },
+  {
+    "singular": "Your profile has been updated.",
+    "plural": ""
+  },
+  {
+    "singular": "Your profile, library, challenges and learning analytics are saved to your NOVA account.",
+    "plural": ""
+  },
+  {
+    "singular": "Your progress, from real data",
+    "plural": ""
+  },
+  {
+    "singular": "Your projects",
+    "plural": ""
+  },
+  {
+    "singular": "Your reflection",
+    "plural": ""
+  },
+  {
+    "singular": "Your response was saved.",
+    "plural": ""
+  },
+  {
+    "singular": "Your saved results",
+    "plural": ""
+  },
+  {
+    "singular": "Your score is a private self-assessment. NOVA does not claim AI grading for these labs.",
+    "plural": ""
+  },
+  {
+    "singular": "Your score is shown, but no result or XP was recorded.",
+    "plural": ""
+  },
+  {
+    "singular": "Your self-assessments",
+    "plural": ""
+  },
+  {
+    "singular": "Your timeline",
+    "plural": ""
+  },
+  {
+    "singular": "Your username, in case you've forgotten:",
+    "plural": ""
+  },
+  {
+    "singular": "Your written answer",
+    "plural": ""
+  },
+  {
+    "singular": "Yozish vazifasi %(index)s",
+    "plural": ""
+  },
+  {
+    "singular": "Zoom",
+    "plural": ""
+  },
+  {
+    "singular": "Zoom in & out",
+    "plural": ""
+  },
+  {
+    "singular": "actually measure.",
+    "plural": ""
+  },
+  {
+    "singular": "adaptive estimate",
+    "plural": ""
+  },
+  {
+    "singular": "approximately 15 million°C",
+    "plural": ""
+  },
+  {
+    "singular": "approximately 4.6 billion years",
+    "plural": ""
+  },
+  {
+    "singular": "approximately 5,500°C",
+    "plural": ""
+  },
+  {
+    "singular": "approximately 8 minutes 20 seconds",
+    "plural": ""
+  },
+  {
+    "singular": "assessed exercises",
+    "plural": ""
+  },
+  {
+    "singular": "best %(days)s days",
+    "plural": ""
+  },
+  {
+    "singular": "billion km",
+    "plural": ""
+  },
+  {
+    "singular": "by",
+    "plural": ""
+  },
+  {
+    "singular": "by %(owner)s",
+    "plural": ""
+  },
+  {
+    "singular": "cards",
+    "plural": ""
+  },
+  {
+    "singular": "catalog words",
+    "plural": ""
+  },
+  {
+    "singular": "chase.",
+    "plural": ""
+  },
+  {
+    "singular": "chosen",
+    "plural": ""
+  },
+  {
+    "singular": "consecutive days",
+    "plural": ""
+  },
+  {
+    "singular": "consecutive study days",
+    "plural": ""
+  },
+  {
+    "singular": "correct",
+    "plural": ""
+  },
+  {
+    "singular": "correct answers",
+    "plural": ""
+  },
+  {
+    "singular": "correct attempts",
+    "plural": ""
+  },
+  {
+    "singular": "correct practice attempts",
+    "plural": ""
+  },
+  {
+    "singular": "corrected in a later attempt",
+    "plural": ""
+  },
+  {
+    "singular": "creation.",
+    "plural": ""
+  },
+  {
+    "singular": "days",
+    "plural": ""
+  },
+  {
+    "singular": "earned from today's tasks",
+    "plural": ""
+  },
+  {
+    "singular": "email address",
+    "plural": ""
+  },
+  {
+    "singular": "exercises",
+    "plural": ""
+  },
+  {
+    "singular": "finished lessons in the curriculum",
+    "plural": ""
+  },
+  {
+    "singular": "h",
+    "plural": ""
+  },
+  {
+    "singular": "hours",
+    "plural": ""
+  },
+  {
+    "singular": "in catalog",
+    "plural": ""
+  },
+  {
+    "singular": "kg",
+    "plural": ""
+  },
+  {
+    "singular": "kind of thinking.",
+    "plural": ""
+  },
+  {
+    "singular": "km",
+    "plural": ""
+  },
+  {
+    "singular": "left",
+    "plural": ""
+  },
+  {
+    "singular": "lessons",
+    "plural": ""
+  },
+  {
+    "singular": "lessons completed",
+    "plural": ""
+  },
+  {
+    "singular": "light-years",
+    "plural": ""
+  },
+  {
+    "singular": "linked lessons",
+    "plural": ""
+  },
+  {
+    "singular": "looking at.",
+    "plural": ""
+  },
+  {
+    "singular": "m/s²",
+    "plural": ""
+  },
+  {
+    "singular": "mainly hydrogen and helium",
+    "plural": ""
+  },
+  {
+    "singular": "mastered",
+    "plural": ""
+  },
+  {
+    "singular": "mastery",
+    "plural": ""
+  },
+  {
+    "singular": "million km",
+    "plural": ""
+  },
+  {
+    "singular": "min",
+    "plural": ""
+  },
+  {
+    "singular": "missions shown",
+    "plural": ""
+  },
+  {
+    "singular": "mistake entries in your account",
+    "plural": ""
+  },
+  {
+    "singular": "mistakes with a retry history",
+    "plural": ""
+  },
+  {
+    "singular": "not configured",
+    "plural": ""
+  },
+  {
+    "singular": "not yet mastered",
+    "plural": ""
+  },
+  {
+    "singular": "of",
+    "plural": ""
+  },
+  {
+    "singular": "open",
+    "plural": ""
+  },
+  {
+    "singular": "out of",
+    "plural": ""
+  },
+  {
+    "singular": "pts",
+    "plural": ""
+  },
+  {
+    "singular": "recorded exercise attempts",
+    "plural": ""
+  },
+  {
+    "singular": "rendered.",
+    "plural": ""
+  },
+  {
+    "singular": "resolved",
+    "plural": ""
+  },
+  {
+    "singular": "retrograde",
+    "plural": ""
+  },
+  {
+    "singular": "sec",
+    "plural": ""
+  },
+  {
+    "singular": "still need a correct retry",
+    "plural": ""
+  },
+  {
+    "singular": "tasks completed today",
+    "plural": ""
+  },
+  {
+    "singular": "the curious.",
+    "plural": ""
+  },
+  {
+    "singular": "topics mastered",
+    "plural": ""
+  },
+  {
+    "singular": "what's next.",
+    "plural": ""
+  },
+  {
+    "singular": "words",
+    "plural": ""
+  },
+  {
+    "singular": "words due for review",
+    "plural": ""
+  },
+  {
+    "singular": "words learned",
+    "plural": ""
+  },
+  {
+    "singular": "words tracked",
+    "plural": ""
+  },
+  {
+    "singular": "years",
+    "plural": ""
+  },
+  {
+    "singular": "you left off.",
+    "plural": ""
+  },
+  {
+    "singular": "°C",
+    "plural": ""
+  },
+  {
+    "singular": "— NOVA MANIFESTO, 01",
+    "plural": ""
+  },
+  {
+    "singular": "— NOVA MANIFESTO, 02",
+    "plural": ""
+  },
+  {
+    "singular": "“%(title)s” was deleted.",
+    "plural": ""
+  },
+  {
+    "singular": "“%(word)s” so'zining o'zbekcha ma'nosini tanlang.",
+    "plural": ""
+  },
+  {
+    "singular": "“Intelligence is not a destination. It's a workspace.”",
+    "plural": ""
+  },
+  {
+    "singular": "“The best way to predict the future is to build a place for it.”",
+    "plural": ""
+  }
+]

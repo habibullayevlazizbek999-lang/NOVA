@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+{% load static i18n %}
+
+{% block body_class %}english-academy-page{% endblock %}
+{% block nav_english %}is-active{% endblock %}
+
+{% block title %}{% block english_title %}{% trans "English Academy" %}{% endblock %} — NOVA{% endblock %}
+{% block og_title %}{% block english_og_title %}{% trans "NOVA English Academy" %}{% endblock %}{% endblock %}
+{% block meta_description %}{% trans "A structured CEFR English curriculum with grammar, vocabulary, daily practice, IELTS and exam preparation inside NOVA." %}{% endblock %}
+{% block og_description %}{% trans "Learn English with a complete A1 to C1 academy, server-validated exercises and honest progress tracking." %}{% endblock %}
+
+{% block head %}
+  <link rel="stylesheet" href="{% static 'css/english-academy.css' %}?v=20261120c">
+{% endblock %}
+
+{% block content %}
+  <section class="english-hero">
+    <div class="english-orb english-orb--one" aria-hidden="true"></div>
+    <div class="english-orb english-orb--two" aria-hidden="true"></div>
+    <div class="container english-hero__inner">
+      <div class="english-hero__copy">
+        <span class="english-kicker">NOVA / ENGLISH ACADEMY</span>
+        <h1>{% block english_heading %}{% trans "English Academy" %}{% endblock %}</h1>
+        <p>{% block english_lede %}{% trans "Build real English ability, one measured lesson at a time." %}{% endblock %}</p>
+      </div>
+      <div class="english-hero__mark" aria-hidden="true">
+        <span>A1</span><span>A2</span><span>B1</span><span>B2</span><span>C1</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="english-subnav-wrap">
+    <div class="container english-subnav-shell">
+      <button type="button" class="english-subnav__arrow english-subnav__arrow--prev" data-subnav-prev aria-label="{% trans 'Previous' %}">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <nav class="english-subnav" aria-label="{% trans 'English Academy navigation' %}">
+        <a href="{% url 'english:dashboard' %}" class="{% if page_key == 'dashboard' %}is-active{% endif %}">{% trans "Dashboard" %}</a>
+        <a href="{% url 'english:curriculum' %}" class="{% if page_key == 'curriculum' %}is-active{% endif %}">{% trans "Curriculum" %}</a>
+        <a href="{% url 'english:daily' %}" class="{% if page_key == 'daily' %}is-active{% endif %}">{% trans "Daily Practice" %}</a>
+        <a href="{% url 'english:vocabulary' %}" class="{% if page_key == 'vocabulary' %}is-active{% endif %}">{% trans "Vocabulary" %}</a>
+        <a href="{% url 'english:ielts' %}" class="{% if page_key == 'ielts' %}is-active{% endif %}">IELTS</a>
+        <a href="{% url 'english:cefr' %}" class="{% if page_key == 'cefr' %}is-active{% endif %}">CEFR</a>
+        <a href="{% url 'english:mock_tests' %}" class="{% if page_key == 'mock' %}is-active{% endif %}">{% trans "Mock Tests" %}</a>
+        <a href="{% url 'english:grammar_master' %}" class="{% if page_key == 'grammar' %}is-active{% endif %}">{% trans "Grammar Master" %}</a>
+        <a href="{% url 'english:placement' %}" class="{% if page_key == 'placement' %}is-active{% endif %}">{% trans "Placement" %}</a>
+        <a href="{% url 'english:mistakes' %}" class="{% if page_key == 'mistakes' %}is-active{% endif %}">{% trans "Mistakes" %}</a>
+        <a href="{% url 'english:analytics' %}" class="{% if page_key == 'analytics' %}is-active{% endif %}">{% trans "Analytics" %}</a>
+        <a href="{% url 'english:writing_lab' %}" class="{% if page_key == 'writing_lab' %}is-active{% endif %}">{% trans "Writing Lab" %}</a>
+        <a href="{% url 'english:speaking_lab' %}" class="{% if page_key == 'speaking_lab' %}is-active{% endif %}">{% trans "Speaking Lab" %}</a>
+      </nav>
+      <button type="button" class="english-subnav__arrow english-subnav__arrow--next" data-subnav-next aria-label="{% trans 'Next' %}">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="container english-main">
+    {% csrf_token %}
+    {% block english_content %}{% endblock %}
+  </div>
+{% endblock %}
+
+{% block scripts %}
+  <script src="{% static 'js/english.js' %}?v=20261120e"></script>
+{% endblock %}

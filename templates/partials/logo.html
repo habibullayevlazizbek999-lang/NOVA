@@ -1,0 +1,12 @@
+<svg class="nova-mark{% if size %} nova-mark--{{ size }}{% endif %}" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="novaGrad{{ logo_id|default:'main' }}" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7DE8FF"/>
+      <stop offset="0.48" stop-color="#6D8CFF"/>
+      <stop offset="1" stop-color="#B26BFF"/>
+    </linearGradient>
+  </defs>
+  <path d="M24 2.8 43.2 13.7v20.6L24 45.2 4.8 34.3V13.7L24 2.8Z" stroke="url(#novaGrad{{ logo_id|default:'main' }})" stroke-width="1.4" opacity="0.5"/>
+  <path d="M14.5 33.2V14.8L33.5 33.2V14.8" stroke="url(#novaGrad{{ logo_id|default:'main' }})" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="24" cy="24" r="1.9" fill="#EAF4FF"/>
+</svg>

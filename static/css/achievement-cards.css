@@ -1,0 +1,48 @@
+/* ==========================================================================
+   NOVA — achievement card copy
+   Additive styles for server-rendered achievement cards. Uses theme tokens
+   only so titles and descriptions stay readable in dark and light themes.
+   ========================================================================== */
+
+.badge-card h3,
+.badge-card h4 {
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.badge-card p {
+  overflow-wrap: anywhere;
+}
+
+.badge-glyph {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 1.55em;
+  height: 1.55em;
+  margin-right: 6px;
+  border: 1px solid var(--tier-border, var(--line));
+  border-radius: 0.45em;
+  background: var(--tier-bg, var(--surface-tint));
+  color: var(--tier-color, var(--cyan));
+  font-size: 0.72em;
+  line-height: 1;
+  vertical-align: middle;
+}
+
+.badge-mini {
+  align-content: start;
+}
+
+.badge-mini span:last-child,
+.badge-progress-row > div span:first-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  line-height: 1.35;
+}
+
+@media (max-width: 640px) {
+  .badge-grid {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  }
+}

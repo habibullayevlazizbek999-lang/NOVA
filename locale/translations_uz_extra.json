@@ -1,0 +1,154 @@
+{
+  "%(count)s day": {
+    "translation": "%(count)s kun",
+    "plural": ["%(count)s kun", "%(count)s kun"]
+  },
+  "%(count)s message": {
+    "translation": "%(count)s xabar",
+    "plural": ["%(count)s xabar", "%(count)s xabar"]
+  },
+  "%(label)s: %(count)s activities": {
+    "translation": "%(label)s: %(count)s faoliyat"
+  },
+  "%(time)s ago": {
+    "translation": "%(time)s oldin"
+  },
+  "<strong>AI is not configured on this server.</strong> Add <code>AI_API_KEY</code> to your <code>.env</code> file and restart Django to enable responses. NOVA will never pretend an API call happened. See <code>.env.example</code> for details.": {
+    "translation": "<strong>AI ushbu serverda sozlanmagan.</strong> Javob berishni yoqish uchun <code>.env</code> faylingizga <code>AI_API_KEY</code> qoʻshing va Django serverini qayta ishga tushiring. NOVA hech qachon API chaqiruvi yuz bergandek koʻrsatmaydi. Tafsilotlar uchun <code>.env.example</code> fayliga qarang."
+  },
+  "AWAITING CONFIGURATION": {
+    "translation": "SOZLASHNI KUTMOQDA"
+  },
+  "Activity pages": {
+    "translation": "Faoliyat sahifalari"
+  },
+  "Ask a question, explore an idea or bring a problem. Your conversation is saved to your account.": {
+    "translation": "Savol bering, fikrni oʻrganing yoki muammoni taqdim eting. Suhbatingiz hisobingizga saqlanadi."
+  },
+  "Begin a thought.": {
+    "translation": "Fikringizni boshlang."
+  },
+  "Connected": {
+    "translation": "Ulangan"
+  },
+  "Critique my approach": {
+    "translation": "Mening yondashuvimni tanqid qiling"
+  },
+  "Delete %(title)s": {
+    "translation": "%(title)sni oʻchirish"
+  },
+  "Delete conversation": {
+    "translation": "Suhbatni oʻchirish"
+  },
+  "Earned %(date)s": {
+    "translation": "%(date)s da qoʻlga kiritildi"
+  },
+  "Edit profile": {
+    "translation": "Profilni tahrirlash"
+  },
+  "Edit project": {
+    "translation": "Loyihani tahrirlash"
+  },
+  "Every badge has been earned. Remarkable.": {
+    "translation": "Barcha nishonlar qoʻlga kiritildi. Ajoyib."
+  },
+  "Explain a concept simply": {
+    "translation": "Tushunchani sodda tushuntirib bering"
+  },
+  "Get started": {
+    "translation": "Boshlang"
+  },
+  "Help me plan a project": {
+    "translation": "Loyihani rejalashtirishimga yordam bering"
+  },
+  "Level %(level)s · %(badges)s badges": {
+    "translation": "%(level)s-daraja · %(badges)s nishon"
+  },
+  "Like %(title)s": {
+    "translation": "%(title)sni yoqtirish"
+  },
+  "Manage": {
+    "translation": "Boshqarish"
+  },
+  "More in %(category)s": {
+    "translation": "%(category)s boʻyicha yana"
+  },
+  "NOVA is an immersive platform for intelligent tools, spatial experiences and ambitious builders.": {
+    "translation": "NOVA — aqlli vositalar, fazoviy tajribalar va ulugʻvor yaratuvchilar uchun qamrab oluvchi platforma."
+  },
+  "No activity recorded yet.": {
+    "translation": "Hali hech qanday faoliyat qayd etilmagan."
+  },
+  "No badges earned yet.": {
+    "translation": "Hali hech qanday nishon qoʻlga kiritilmagan."
+  },
+  "No badges yet. Publishing your first project is a great place to start.": {
+    "translation": "Hali nishon yoʻq. Birinchi loyihangizni nashr etish — boshlash uchun ajoyib joy."
+  },
+  "No conversations yet. Start one below.": {
+    "translation": "Hali suhbat yoʻq. Pastda birini boshlang."
+  },
+  "No explorers yet.": {
+    "translation": "Hali tadqiqotchilar yoʻq."
+  },
+  "No projects found": {
+    "translation": "Loyihalar topilmadi"
+  },
+  "No projects have been published yet. Be the first to put your work on the map.": {
+    "translation": "Hali hech qanday loyiha nashr etilmagan. Ishingizni xaritaga joylashtirgan birinchi shaxs boʻling."
+  },
+  "No published projects yet.": {
+    "translation": "Hali nashr etilgan loyihalar yoʻq."
+  },
+  "Nothing published yet.": {
+    "translation": "Hali hech narsa nashr etilmagan."
+  },
+  "Open dashboard": {
+    "translation": "Boshqaruv panelini ochish"
+  },
+  "Open your dashboard": {
+    "translation": "Boshqaruv panelingizni ochish"
+  },
+  "POWERED BY %(model)s": {
+    "translation": "%(model)s QUVVATI BILAN"
+  },
+  "Publish project": {
+    "translation": "Loyihani nashr etish"
+  },
+  "Publish your work": {
+    "translation": "Ishingizni nashr eting"
+  },
+  "Sign in to appreciate": {
+    "translation": "Yoqtirish uchun tizimga kiring"
+  },
+  "Sign out": {
+    "translation": "Tizimdan chiqish"
+  },
+  "Standby": {
+    "translation": "Kutish holati"
+  },
+  "Take a look around": {
+    "translation": "Atrofga nazar tashlang"
+  },
+  "The atlas is waiting": {
+    "translation": "Atlas sizni kutmoqda"
+  },
+  "This explorer is still writing their story.": {
+    "translation": "Bu tadqiqotchi hali oʻz hikoyasini yozmoqda."
+  },
+  "Try a different search term or category — or be the first to publish something in this space.": {
+    "translation": "Boshqa qidiruv soʻzi yoki kategoriyani sinab koʻring — yoki ushbu sohada birinchi boʻlib biror narsa nashr eting."
+  },
+  "Your activity will appear here once you start exploring.": {
+    "translation": "Tadqiqotni boshlaganingizdan soʻng faoliyatingiz bu yerda paydo boʻladi."
+  },
+  "Your collection": {
+    "translation": "Toʻplamingiz"
+  },
+  "by %(owner)s": {
+    "translation": "%(owner)s tomonidan"
+  },
+  "not configured": {
+    "translation": "sozlanmagan"
+  }
+}

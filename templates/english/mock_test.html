@@ -1,0 +1,79 @@
+{% extends "english/base.html" %}
+{% load i18n %}
+
+{% block english_title %}{{ test.title_display }}{% endblock %}
+{% block english_heading %}{{ test.title_display }}{% endblock %}
+{% block english_lede %}{{ test.description_display }}{% endblock %}
+
+{% block english_content %}
+  <nav class="english-breadcrumb" aria-label="{% trans 'Breadcrumb' %}">
+    <a href="{% url 'english:mock_tests' %}">{% trans "Mock Tests" %}</a><span>/</span><span>{{ test.level }}</span>
+  </nav>
+
+  <section class="english-card english-mock-hero">
+    <div>
+      <span class="english-label">{% trans "Time remaining" %}</span>
+      <strong class="english-big-number" data-exam-timer="{{ test.duration_minutes|default:30 }}" data-timer-display>--:--</strong>
+    </div>
+    <div>
+      <span class="english-label">{% trans "Suggested time" %}</span>
+      <strong class="english-big-number">{{ test.duration_minutes }} {% trans "min" %}</strong>
+    </div>
+    <div>
+      <span class="english-label">{% trans "Questions" %}</span>
+      <strong class="english-big-number">{{ exercises|length }}</strong>
+    </div>
+    <div class="english-vocab-task__actions">
+      <button class="btn btn--primary" type="button" data-mock-submit data-mock-id="{{ test.id }}">{% trans "Submit test" %}</button>
+      <button class="btn btn--ghost btn--sm" type="button" data-check-mock>{% trans "Check answers only" %}</button>
+    </div>
+    <p class="english-feedback" data-mock-feedback aria-live="polite"></p>
+  </section>
+
+  <div class="english-exam-items">
+    {% for item in exercises %}
+      <section class="english-card english-exam-item">
+        {% if item.listening %}
+          <p class="english-muted" role="note">{% trans "Any listening playback in this test is synthesized browser speech generated from a transcript; there is no real audio recording." %}</p>
+        {% endif %}
+        {% include "english/partials/exercise.html" with exercise=item number=forloop.counter %}
+      </section>
+    {% endfor %}
+  </div>
+
+  {% if history %}
+    <section class="english-section">
+      <div class="english-section__head">
+        <div>
+          <span class="english-label">{% trans "History" %}</span>
+          <h2>{% trans "Previous attempts" %}</h2>
+        </div>
+        <span class="english-pill">{{ history|length }}</span>
+      </div>
+      <div class="english-card">
+        <div class="english-table-wrap">
+          <table class="english-table">
+            <thead>
+              <tr>
+                <th scope="col">{% trans "Completed" %}</th>
+                <th scope="col">{% trans "Score" %}</th>
+                <th scope="col">{% trans "Correct answers" %}</th>
+                <th scope="col">{% trans "Time spent" %}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for attempt in history %}
+                <tr>
+                  <td>{{ attempt.completed_at }}</td>
+                  <td><strong>{{ attempt.score }} / {{ attempt.max_score }}</strong></td>
+                  <td>{{ attempt.correct_count }} / {{ attempt.total_count }}</td>
+                  <td>{{ attempt.elapsed_seconds }} {% trans "sec" %}</td>
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  {% endif %}
+{% endblock %}

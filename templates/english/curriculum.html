@@ -1,0 +1,61 @@
+{% extends "english/base.html" %}
+{% load content_i18n %}
+{% load i18n %}
+
+{% block english_title %}{% trans "English Curriculum" %}{% endblock %}
+{% block english_heading %}{% trans "Complete CEFR curriculum" %}{% endblock %}
+{% block english_lede %}{% trans "Five levels, fifteen courses, thirty units and eighty-four substantive lessons from A1 to C1." %}{% endblock %}
+
+{% block english_content %}
+  <section class="english-count-strip">
+    <div><strong>{{ counts.levels }}</strong><span>{% trans "CEFR levels" %}</span></div>
+    <div><strong>{{ counts.courses }}</strong><span>{% trans "Courses" %}</span></div>
+    <div><strong>{{ counts.units }}</strong><span>{% trans "Units" %}</span></div>
+    <div><strong>{{ counts.lessons }}</strong><span>{% trans "Lessons" %}</span></div>
+    <div><strong>{{ counts.exercises }}</strong><span>{% trans "Exercises" %}</span></div>
+  </section>
+
+  <div class="english-level-grid">
+    {% for level in levels %}
+      <section class="english-card english-level-panel">
+        <div class="english-card__top">
+          <span class="english-level-badge">{{ level.code }}</span>
+          <span class="english-pill">{{ level.lessons_done }} / {{ level.lessons_total }}</span>
+        </div>
+        <h2>{{ level.name_display }}</h2>
+        <p class="english-muted">{{ level.description_display }}</p>
+        <div class="english-progress"><span style="width: {{ level.percent }}%"></span></div>
+
+        <div class="english-course-mini-list">
+          {% for course in level.courses %}
+            <a href="{% url 'english:course_detail' course_id=course.id %}">
+              <span class="english-course-index">0{{ course.order }}</span>
+              <span class="english-course-mini__body">
+                <strong>{{ course.title_display }}</strong>
+                <small>{{ course.done }} / {{ course.total }} {% trans "lessons" %}</small>
+                <span class="english-progress english-progress--thin"><span style="width: {{ course.percent }}%"></span></span>
+              </span>
+              <span aria-hidden="true">→</span>
+            </a>
+          {% endfor %}
+        </div>
+        <a class="english-text-link" href="{% url 'english:level_detail' level_code=level.code %}">
+          {% trans "View level" %} →
+        </a>
+      </section>
+    {% endfor %}
+  </div>
+
+  <section class="english-card english-skill-summary">
+    <span class="english-label">{% trans "Skill balance" %}</span>
+    <h2>{% trans "Every part of English, in one path" %}</h2>
+    <div class="english-skill-cloud english-skill-cloud--large">
+      {% for skill, count in skill_counts.lessons.items %}
+        <span>{{ skill }} <strong>{{ count }}</strong></span>
+      {% endfor %}
+    </div>
+    <p class="english-muted">
+      {% trans "Each lesson includes an introduction, Uzbek explanation, English rules, structures, examples, common mistakes, practice exercises and homework." as lesson_note %}{{ lesson_note|content_text }}
+    </p>
+  </section>
+{% endblock %}

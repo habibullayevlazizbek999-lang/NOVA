@@ -1,0 +1,151 @@
+{% load i18n %}
+{% load content_i18n %}
+{% with ex=exercise.data %}
+<article class="english-exercise" data-exercise-card data-exercise-id="{{ ex.id }}" data-type="{{ ex.type }}" data-task-key="{{ task_key|default:'' }}">
+  <div class="english-exercise__head">
+    <div>
+      <span class="english-label">{% if number %}{% trans "Exercise" %} {{ number }} · {% endif %}{{ ex.type|exercise_type_label }}</span>
+      {% with prompt_primary=ex.prompt|content_text prompt_secondary=ex|content_display:"prompt" %}
+      <h3>{{ prompt_primary }}</h3>
+      {% if prompt_secondary and prompt_secondary != prompt_primary %}<p class="english-exercise__uz">{{ prompt_secondary }}</p>{% endif %}
+      {% endwith %}
+    </div>
+    <span class="english-pill">{{ ex.points }} {% trans "pts" %}</span>
+  </div>
+
+  {% if exercise.reading %}
+    <div class="english-source-text">
+      <span class="english-label">{% trans "Reading passage" %}</span>
+      <h4>{{ exercise.reading.title_display }}</h4>
+      <p>{{ exercise.reading.text|content_text }}</p>
+      <small>{{ exercise.reading.word_count }} {% trans "words" %}</small>
+    </div>
+  {% endif %}
+
+  {% if exercise.listening %}
+    <div class="english-source-text english-source-text--audio">
+      <span class="english-label">{% trans "Listening script" %}</span>
+      <h4>{{ exercise.listening.title_display }}</h4>
+      {% with tts_id=ex.id|stringformat:"s" %}
+        {{ exercise.listening.tts_text|json_script:tts_id }}
+      {% endwith %}
+      <button class="english-audio-btn" type="button" data-tts-target="{{ ex.id }}">
+        <span aria-hidden="true">▶</span> {% trans "Play audio" %}
+      </button>
+      <details class="english-details">
+        <summary>{% trans "Show transcript" %}</summary>
+        <p>{{ exercise.listening.transcript|content_text }}</p>
+      </details>
+    </div>
+  {% endif %}
+
+  {% if ex.type == 'writing_self' or ex.type == 'speaking_self' %}
+    <div class="english-self-task" data-self-form data-kind="{% if ex.type == 'writing_self' %}writing{% else %}speaking{% endif %}" data-prompt-id="{{ ex.id }}">
+      <div class="english-model-box">
+        <details>
+          <summary>{% trans "Model answer and checklist" %}</summary>
+          <p><strong>{% trans "Model answer" %}:</strong> {{ ex.model_answer|content_text }}</p>
+          <p><strong>{% trans "Uzbek guidance" as guidance_label %}{{ guidance_label|content_text }}:</strong> {{ ex|content_display:"guidance" }}</p>
+          <ul class="english-checklist">
+            {% for item in ex.checklist|content_list %}<li>{{ item }}</li>{% endfor %}
+          </ul>
+        </details>
+      </div>
+
+      <label class="english-field">
+        <span>{% if ex.type == 'writing_self' %}{% trans "Your written answer" %}{% else %}{% trans "What you said" %}{% endif %}</span>
+        <textarea data-self-reflection rows="4" maxlength="2000" placeholder="{% trans 'Write or describe your response here...' %}"></textarea>
+      </label>
+
+      <fieldset class="english-check-fieldset">
+        <legend>{% trans "Self-check: tick what you completed" %}</legend>
+        {% for item in ex.checklist %}
+          <label><input type="checkbox" data-self-check value="{{ item }}"> {{ item|content_text }}</label>
+        {% endfor %}
+      </fieldset>
+
+      <label class="english-field english-field--inline">
+        <span>{% trans "My honest score" %}</span>
+        <select data-self-score>
+          <option value="5">5 — {% trans "Excellent" %}</option>
+          <option value="4">4 — {% trans "Good" %}</option>
+          <option value="3" selected>3 — {% trans "Satisfactory" %}</option>
+          <option value="2">2 — {% trans "Needs work" %}</option>
+          <option value="1">1 — {% trans "Not yet" %}</option>
+        </select>
+      </label>
+
+      <button class="btn btn--primary btn--sm" type="button" data-self-submit {% if task_key %}data-task-key="{{ task_key }}"{% endif %}>
+        {% trans "Save self-assessment" %}
+      </button>
+      <p class="english-feedback" data-feedback aria-live="polite">
+        {% if exercise.attempt %}{% trans "Saved previously." %}{% endif %}
+      </p>
+    </div>
+  {% else %}
+    <form class="english-exercise__form" data-exercise-form novalidate>
+      {% if ex.type == 'multiple_choice' or ex.type == 'vocabulary_test' or ex.type == 'reading_comprehension' %}
+        <div class="english-options">
+          {% for option in ex.options %}
+            <label class="english-option">
+              <input type="radio" name="answer" value="{{ option.value }}">
+              <span>{{ option.label }}</span>
+            </label>
+          {% endfor %}
+        </div>
+      {% elif ex.type == 'true_false' %}
+        <div class="english-options english-options--row">
+          <label class="english-option"><input type="radio" name="answer" value="true"> <span>{% trans "True" %}</span></label>
+          <label class="english-option"><input type="radio" name="answer" value="false"> <span>{% trans "False" %}</span></label>
+        </div>
+      {% elif ex.type == 'fill_blanks' or ex.type == 'translation' or ex.type == 'grammar_correction' %}
+        <label class="english-field">
+          <span>
+            {% if ex.answer_shape == 'list' %}{% trans "Write the answers in order, separated by commas" %}{% else %}{% trans "Your answer" %}{% endif %}
+          </span>
+          {% if ex.answer_shape == 'list' %}
+            <input type="text" data-answer-input data-split="comma" autocomplete="off" placeholder="a, a, the">
+          {% else %}
+            <textarea data-answer-input rows="2" autocomplete="off"></textarea>
+          {% endif %}
+        </label>
+      {% elif ex.type == 'sentence_ordering' %}
+        <div class="english-order" data-order-widget data-order='[]'>
+          <div class="english-token-bank">
+            {% for token in ex.tokens %}
+              <button class="english-token" type="button" data-token-button data-value="{{ token.value }}">{{ token.label }}</button>
+            {% endfor %}
+          </div>
+          <div class="english-order-target" data-order-target aria-live="polite">
+            <span class="english-order-empty">{% trans "Tap the words in the correct order" %}</span>
+          </div>
+          <button class="english-link-button" type="button" data-reset-order>{% trans "Reset order" %}</button>
+        </div>
+      {% elif ex.type == 'matching' %}
+        <div class="english-matching">
+          {% for pair in ex.pairs %}
+            <div class="english-match-row" data-match-left="{{ pair.left }}">
+              <span class="english-match-left">{{ pair.left }}</span>
+              <select class="english-match-select" aria-label="{{ pair.left }}">
+                <option value="">{% trans "Choose..." %}</option>
+                {% for option in ex.pairs %}
+                  <option value="{{ option.right }}">{{ option.right|content_text }}</option>
+                {% endfor %}
+              </select>
+            </div>
+          {% endfor %}
+        </div>
+      {% endif %}
+
+      <div class="english-exercise__actions">
+        <button class="btn btn--primary btn--sm" type="submit" data-check-exercise>{% trans "Check answer" %}</button>
+        <span class="english-feedback {% if exercise.attempt and exercise.attempt.is_correct %}is-correct{% elif exercise.attempt %}is-incorrect{% endif %}" data-feedback aria-live="polite">
+          {% if exercise.attempt %}
+            {% if exercise.attempt.is_correct %}{% trans "Correct" %}{% else %}{% trans "Try again" %}{% endif %} — {{ exercise.attempt.feedback_display|default:exercise.attempt.feedback }}
+          {% endif %}
+        </span>
+      </div>
+    </form>
+  {% endif %}
+</article>
+{% endwith %}

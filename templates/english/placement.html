@@ -1,0 +1,138 @@
+{% extends "english/base.html" %}
+{% load i18n %}
+{% load content_i18n %}
+
+{% block english_title %}{% trans "Adaptive Placement" %}{% endblock %}
+{% block english_heading %}{% trans "English placement estimate" %}{% endblock %}
+{% block english_lede %}{% trans "An original adaptive estimate of your current level, built from the NOVA question bank." %}{% endblock %}
+
+{% block english_content %}
+  <section class="english-card english-note-card">
+    <span class="english-label">{% trans "Important" %}</span>
+    <h2>{% trans "This is not an official certificate" %}</h2>
+    <p>{% trans "This placement test is an original adaptive estimate created by NOVA. It is not an official CEFR certificate, not an internationally recognised score, and not a substitute for a teacher's assessment." %}</p>
+    <p>{% trans "Your level is estimated from server-checked answers only. Listening questions use clearly labelled browser-synthesized speech from transcripts; there are no real audio recordings." %}</p>
+    <form data-placement-start data-csrf-safe>
+      {% csrf_token %}
+      <button class="btn btn--primary" type="submit">{% trans "Start placement estimate" %}</button>
+    </form>
+    <p class="english-feedback" data-placement-feedback aria-live="polite"></p>
+  </section>
+
+  <section class="english-section">
+    <div class="english-section__head">
+      <div>
+        <span class="english-label">{% trans "How it works" %}</span>
+        <h2>{% trans "Adaptive scoring" %}</h2>
+      </div>
+    </div>
+    <div class="english-card english-prose">
+      {% if config.adaptive_rules %}
+        <ul class="english-checklist">
+          <li>{{ config.adaptive_rules.correct|content_display:"rule" }}</li>
+          <li>{{ config.adaptive_rules.incorrect|content_display:"rule" }}</li>
+          <li>{{ config.adaptive_rules.streak|content_display:"rule" }}</li>
+          <li>{{ config.adaptive_rules|content_display:"skill_rotation" }}</li>
+        </ul>
+        <p class="english-stat-caption">
+          {% trans "Difficulty range" %}: {{ config.adaptive_rules.min_difficulty }}–{{ config.adaptive_rules.max_difficulty }}
+        </p>
+      {% endif %}
+
+      {% if config.skills %}
+        <h3>{% trans "Skills measured" %}</h3>
+        <div class="english-badge-list">
+          {% for key, skill in config.skills.items %}
+            <span class="english-pill">{{ skill|content_display:"label" }} · ×{{ skill.weight }}</span>
+          {% endfor %}
+        </div>
+      {% endif %}
+
+      {% if config.thresholds %}
+        <h3>{% trans "Score bands" %}</h3>
+        <div class="english-table-wrap">
+          <table class="english-table">
+            <thead>
+              <tr>
+                <th scope="col">{% trans "Maximum score" %}</th>
+                <th scope="col">{% trans "Level" %}</th>
+                <th scope="col">{% trans "Description" %}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for threshold in config.thresholds %}
+                <tr>
+                  <td>{{ threshold.max_score }}</td>
+                  <td><strong>{{ threshold.level }}</strong></td>
+                  <td>{{ threshold|content_display:"label" }}</td>
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      {% endif %}
+    </div>
+  </section>
+
+  {% if config|content_display:"limitations" %}
+    <section class="english-section">
+      <div class="english-section__head">
+        <div>
+          <span class="english-label">{% trans "Limits" %}</span>
+          <h2>{% trans "What this estimate cannot tell you" %}</h2>
+        </div>
+      </div>
+      <div class="english-card english-prose">
+        <ul class="english-checklist">
+          {% for item in config|content_display:"limitations"|content_list %}<li>{{ item }}</li>{% endfor %}
+        </ul>
+      </div>
+    </section>
+  {% endif %}
+
+  <section class="english-section">
+    <div class="english-section__head">
+      <div>
+        <span class="english-label">{% trans "History" %}</span>
+        <h2>{% trans "Previous placement estimates" %}</h2>
+      </div>
+      <a class="english-text-link" href="{% url 'english:dashboard' %}">{% trans "Dashboard" %} →</a>
+    </div>
+    <div class="english-card">
+      {% if sessions %}
+        <div class="english-table-wrap">
+          <table class="english-table">
+            <thead>
+              <tr>
+                <th scope="col">{% trans "Started" %}</th>
+                <th scope="col">{% trans "Status" %}</th>
+                <th scope="col">{% trans "Estimated level" %}</th>
+                <th scope="col">{% trans "Score" %}</th>
+                <th scope="col">{% trans "Result" %}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for session in sessions %}
+                <tr>
+                  <td>{{ session.started_at }}</td>
+                  <td>{{ session.get_status_display }}</td>
+                  <td>{{ session.estimated_level|default:"—" }}</td>
+                  <td>{{ session.score }} / {{ session.max_score }}</td>
+                  <td>
+                    {% if session.status == 'completed' %}
+                      <a href="{% url 'english:placement_result' session_id=session.id %}">{% trans "View result" %} →</a>
+                    {% else %}
+                      <span class="english-muted">{% trans "In progress" %}</span>
+                    {% endif %}
+                  </td>
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      {% else %}
+        <p class="english-muted">{% trans "You have not taken a placement estimate yet." %}</p>
+      {% endif %}
+    </div>
+  </section>
+{% endblock %}

@@ -1,0 +1,110 @@
+{% extends "english/base.html" %}
+{% load i18n %}
+{% load content_i18n %}
+
+{% block english_title %}{% trans "Daily English Practice" %}{% endblock %}
+{% block english_heading %}{% trans "Today's English plan" %}{% endblock %}
+{% block english_lede %}{% trans "Ten vocabulary words, five grammar exercises, reading, listening, three writing tasks and one speaking prompt. Each task saves independently." %}{% endblock %}
+
+{% block english_content %}
+  <section class="english-daily-summary">
+    <div class="english-card english-goal-card">
+      <span class="english-label">{% trans "Daily goal" %}</span>
+      <div class="english-goal-ring" style="--goal: {{ summary.goal_percent }}%"><span>{{ summary.goal_percent }}%</span></div>
+      <strong>{{ summary.completed }} / {{ summary.total }}</strong>
+      <p class="english-muted">{% trans "tasks completed today" %}</p>
+      <div class="english-progress"><span style="width: {% widthratio summary.completed summary.total 100 %}%"></span></div>
+    </div>
+    <div class="english-card english-stat-tile">
+      <span class="english-label">{% trans "Accuracy" %}</span>
+      <strong class="english-big-number">{{ summary.accuracy }}%</strong>
+      <p class="english-muted">{{ summary.correct }} {% trans "correct answers" %}</p>
+    </div>
+    <div class="english-card english-stat-tile">
+      <span class="english-label">{% trans "Current streak" %}</span>
+      <strong class="english-big-number">{{ streak }}</strong>
+      <p class="english-muted">{% trans "consecutive days" %}</p>
+    </div>
+    <div class="english-card english-stat-tile">
+      <span class="english-label">{% trans "Daily XP" %}</span>
+      <strong class="english-big-number">{{ summary.xp }}</strong>
+      <p class="english-muted">{% trans "earned from today's tasks" %}</p>
+    </div>
+  </section>
+
+  <section class="english-card english-week-card">
+    <span class="english-label">{% trans "Last seven days" %}</span>
+    <div class="english-week-chart english-week-chart--compact">
+      {% for day in weekly %}
+        <div class="english-week-day {% if forloop.last %}is-today{% endif %}">
+          <div class="english-week-bar-wrap"><div class="english-week-bar" style="height: {{ day.completed|default:0 }}px"></div></div>
+          <span class="english-week-label">{{ day.label }}</span>
+          <strong>{{ day.completed }}</strong>
+        </div>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="english-daily-list">
+    {% for task in plan.tasks %}
+      <article class="english-daily-block" id="task-{{ forloop.counter }}">
+        <div class="english-daily-block__head">
+          <span class="english-task-number">{{ forloop.counter }}</span>
+          <div>
+            <span class="english-label">{{ task.type }}</span>
+            <h2>{{ task.display_title }}</h2>
+          </div>
+          {% if task.completed %}
+            <span class="english-complete-badge">✓ {% trans "Done" %}</span>
+          {% else %}
+            <span class="english-pill english-pill--amber">{{ task.points }} {% trans "pts" %}</span>
+          {% endif %}
+        </div>
+
+        {% if task.type == 'vocab' %}
+          <div class="english-card english-vocab-task" data-vocab-task data-word-id="{{ task.target_id }}" data-task-key="{{ task.key }}">
+            <div class="english-vocab-task__word">
+              <span class="english-pronunciation">{{ task.word.pronunciation }}</span>
+              <h3>{{ task.word.word }}</h3>
+              <small>{{ task.word.part_of_speech }}</small>
+            </div>
+            <div class="english-vocab-task__body">
+              <p><strong>{% trans "Uzbek" as uzbek_label %}{{ uzbek_label|content_text }}:</strong> {{ task.word|vocab_gloss }}</p>
+              <p><strong>{% trans "Example" %}:</strong> {{ task.word.example }}</p>
+              <p class="english-muted">{{ task.word|vocab_example }}</p>
+              {% if task.quiz %}
+                <form class="english-vocab-quiz" data-vocab-quiz data-word-id="{{ task.quiz.word_id|default:task.target_id }}" data-task-key="{{ task.key }}">
+                  <fieldset class="english-check-fieldset">
+                    <legend>{{ task.quiz.prompt|content_text }}</legend>
+                    {% if task.quiz|content_display:"prompt" %}<p class="english-muted">{{ task.quiz|content_display:"prompt" }}</p>{% endif %}
+                    <div class="english-options">
+                      {% for option in task.quiz.options %}
+                        <label class="english-option">
+                          <input type="radio" name="answer" value="{{ option.value }}">
+                          <span>{{ option.label }}</span>
+                        </label>
+                      {% endfor %}
+                    </div>
+                  </fieldset>
+                  <div class="english-vocab-task__actions">
+                    <button class="english-audio-btn" type="button" data-speak-word data-text="{{ task.word.word }}">
+                      <span aria-hidden="true">▶</span> {% trans "Pronounce" %}
+                    </button>
+                    <button class="btn btn--primary btn--sm" type="submit" data-vocab-review>{% trans "Check answer" %}</button>
+                  </div>
+                </form>
+              {% endif %}
+              <p class="english-feedback" data-feedback aria-live="polite">
+                {% if task.completed %}{% if task.correct %}{% trans "Reviewed correctly." %}{% else %}{% trans "Marked for more practice." %}{% endif %}{% endif %}
+              </p>
+            </div>
+          </div>
+        {% elif task.exercise %}
+          {% include "english/partials/exercise.html" with exercise=task.exercise task_key=task.key %}
+        {% elif task.exercise_view %}
+          {% include "english/partials/exercise.html" with exercise=task.exercise_view task_key=task.key %}
+        {% endif %}
+      </article>
+    {% endfor %}
+  </section>
+{% endblock %}

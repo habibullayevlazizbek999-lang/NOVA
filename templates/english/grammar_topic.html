@@ -1,0 +1,260 @@
+{% extends "english/base.html" %}
+{% load i18n %}
+{% load content_i18n %}
+
+{% block english_title %}{{ topic.title }}{% endblock %}
+{% block english_heading %}{{ topic.title }}{% endblock %}
+{% block english_lede %}{{ topic|content_display:"title" }} · {{ topic.level }} · {{ topic|content_display:"summary" }}{% endblock %}
+
+{% block english_content %}
+  <nav class="english-breadcrumb" aria-label="{% trans 'Breadcrumb' %}">
+    <a href="{% url 'english:grammar_master' %}">{% trans "Grammar Master" %}</a><span>/</span>
+    <span>{{ topic.level }}</span><span>/</span><span>{{ topic.title }}</span>
+  </nav>
+
+  <section class="english-card english-lesson-hero">
+    <div>
+      <span class="english-label">{{ topic.level }} · {% trans "Grammar topic" %}</span>
+      <h2>{{ topic.title }}</h2>
+      <p class="english-muted">{{ topic|content_display:"title" }}</p>
+    </div>
+    <div class="english-lesson-hero__action">
+      {% if mastery.mastered %}
+        <span class="english-pill english-pill--mint">✓ {% trans "Mastered" %}</span>
+      {% else %}
+        <span class="english-pill english-pill--amber">{% trans "Not yet mastered" %}</span>
+      {% endif %}
+      <span class="english-pill">{{ mastery.mastery_score|default:0 }}% {% trans "mastery" %}</span>
+    </div>
+  </section>
+
+  <div class="english-card-grid" style="margin-top: 24px;">
+    <section class="english-card english-prose">
+      <span class="english-label">{% trans "Progress" %}</span>
+      <h2>{% trans "Your mastery" %}</h2>
+      <div class="english-progress" role="img" aria-label="{% trans 'Mastery score' %}">
+        <span style="width: {{ mastery.mastery_score|default:0 }}%"></span>
+      </div>
+      <p class="english-stat-caption">
+        {{ mastery.correct_attempts|default:0 }} / {{ mastery.total_attempts|default:0 }} {% trans "correct practice attempts" %}
+      </p>
+      {% if mastery.last_practiced_at %}
+        <p class="english-muted">{% trans "Last practiced" %}: {{ mastery.last_practiced_at }}</p>
+      {% else %}
+        <p class="english-muted">{% trans "You have not practiced this topic yet." %}</p>
+      {% endif %}
+      {% if topic.mastery %}
+        <ul class="english-checklist">
+          <li>{% trans "Required correct attempts" %}: {{ topic.mastery.required_correct }}</li>
+          <li>{% trans "Required accuracy" %}: {{ topic.mastery.required_accuracy }}%</li>
+          <li>{% trans "Minimum practice levels" %}: {{ topic.mastery.min_levels }}</li>
+        </ul>
+      {% endif %}
+    </section>
+
+    <section class="english-card english-prose">
+      <span class="english-label">{% trans "Access" %}</span>
+      <h2>{% trans "Prerequisites" %}</h2>
+      {% if prerequisites %}
+        <ul class="english-checklist">
+          {% for item in prerequisites %}
+            <li>
+              {% if item.mastered %}✓{% else %}○{% endif %}
+              {% if item.id %}
+                <a href="{% url 'english:grammar_topic' topic_id=item.id %}">{{ item.title }}</a>
+              {% else %}
+                {{ item.title }}
+              {% endif %}
+              — {% if item.mastered %}{% trans "mastered" %}{% else %}{% trans "not yet mastered" %}{% endif %}
+            </li>
+          {% endfor %}
+        </ul>
+      {% else %}
+        <p class="english-muted">{% trans "This topic has no prerequisites." %}</p>
+      {% endif %}
+    </section>
+  </div>
+
+  <div class="english-lesson-layout" style="margin-top: 24px;">
+    <div class="english-lesson-main">
+      <section class="english-card english-prose">
+        <span class="english-label">01 / {% trans "Summary" %}</span>
+        <h2>{% trans "Topic summary" %}</h2>
+        <div class="english-uz-note"><p>{{ topic|content_display:"summary" }}</p></div>
+      </section>
+
+      <section class="english-card english-prose">
+        <span class="english-label">02 / {% trans "Rules" %}</span>
+        <h2>{% trans "English rules" %}</h2>
+        <ul class="english-rule-list">
+          {% for rule in topic.rules_en|content_list %}<li>{{ rule }}</li>{% endfor %}
+        </ul>
+      </section>
+
+      <section class="english-card english-prose">
+        <span class="english-label">03 / {% trans "Formulas" %}</span>
+        <h2>{% trans "Formula table" %}</h2>
+        <div class="english-table-wrap">
+          <table class="english-table">
+            <thead>
+              <tr>
+                <th scope="col">{% trans "Form" %}</th>
+                <th scope="col">{% trans "Pattern" %}</th>
+                <th scope="col">{% trans "Example" %}</th>
+                <th scope="col">{% trans "Uzbek" as uzbek_col %}{{ uzbek_col|content_text }}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for row in topic.formula_table %}
+                <tr>
+                  <td>{{ row.form }}</td>
+                  <td><code>{{ row.pattern }}</code></td>
+                  <td class="is-right">{{ row.example }}</td>
+                  <td>{{ row|content_display:"example" }}</td>
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="english-card english-prose">
+        <span class="english-label">04 / {% trans "Examples" %}</span>
+        <h2>{% trans "Examples with Uzbek translations" as examples_heading %}{{ examples_heading|content_text }}</h2>
+        <div class="english-example-list">
+          {% for example in topic.examples %}
+            <div>
+              <p class="english-example-en">{{ example.en }}</p>
+              <p class="english-example-uz">{{ example.uz|content_text }}</p>
+            </div>
+          {% endfor %}
+        </div>
+      </section>
+
+      <section class="english-card english-prose">
+        <span class="english-label">05 / {% trans "Mistakes" %}</span>
+        <h2>{% trans "Common mistakes" %}</h2>
+        <div class="english-table-wrap">
+          <table class="english-table">
+            <thead>
+              <tr>
+                <th scope="col">{% trans "Wrong" %}</th>
+                <th scope="col">{% trans "Right" %}</th>
+                <th scope="col">{% trans "Why" %}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for mistake in topic.common_mistakes %}
+                <tr>
+                  <td class="is-wrong">{{ mistake.wrong }}</td>
+                  <td class="is-right">{{ mistake.right }}</td>
+                  <td>{{ mistake|content_display:"why" }}</td>
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      {% if topic.exceptions %}
+        <section class="english-card english-prose">
+          <span class="english-label">06 / {% trans "Exceptions" %}</span>
+          <h2>{% trans "Exceptions and special cases" %}</h2>
+          <div class="english-table-wrap">
+            <table class="english-table">
+              <thead>
+                <tr>
+                  <th scope="col">{% trans "Case" %}</th>
+                  <th scope="col">{% trans "Explanation" %}</th>
+                  <th scope="col">{% trans "Example" %}</th>
+                  <th scope="col">{% trans "Uzbek" as uzbek_col %}{{ uzbek_col|content_text }}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {% for note in topic.exceptions %}
+                  <tr>
+                    <td><strong>{{ note|content_display:"title" }}</strong></td>
+                    <td>{{ note|content_display:"detail" }}</td>
+                    <td class="is-right">{{ note.example }}</td>
+                    <td>{{ note|content_display:"example" }}</td>
+                  </tr>
+                {% endfor %}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      {% endif %}
+
+      {% if topic.homework %}
+        <section class="english-card english-prose">
+          <span class="english-label">07 / {% trans "Homework" %}</span>
+          <h2>{% trans "Practice after this topic" %}</h2>
+          <ol class="english-homework-list">
+            {% for task in topic.homework %}
+              <li>
+                {% if task.task %}
+                  <strong>{{ task.task }}</strong>
+                  {% if task.answer_guidance %}<p class="english-muted">{{ task.answer_guidance|content_text }}</p>{% endif %}
+                {% else %}
+                  {{ task }}
+                {% endif %}
+              </li>
+            {% endfor %}
+          </ol>
+        </section>
+      {% endif %}
+
+      {% if practice %}
+        <section class="english-exercises">
+          <div class="english-section__head">
+            <div>
+              <span class="english-label">08 / {% trans "Practice" %}</span>
+              <h2>{% trans "Answer-key-free practice" %}</h2>
+            </div>
+          </div>
+          {% for level, items in practice.items %}
+            {% if items %}
+              <div class="english-section">
+                <div class="english-section__head">
+                  <div>
+                    <span class="english-label">{% trans "Level" %}</span>
+                    <h3>{{ level|title }}</h3>
+                  </div>
+                  <span class="english-pill">{{ items|length }} {% trans "exercises" %}</span>
+                </div>
+                <div class="english-exam-items">
+                  {% for item in items %}
+                    {% if item %}
+                      <section class="english-card english-exam-item">
+                        {% include "english/partials/exercise.html" with exercise=item number=forloop.counter %}
+                      </section>
+                    {% endif %}
+                  {% endfor %}
+                </div>
+              </div>
+            {% endif %}
+          {% endfor %}
+        </section>
+      {% endif %}
+    </div>
+
+    <aside class="english-lesson-side">
+      <div class="english-card english-side-card">
+        <span class="english-label">{% trans "Topic details" %}</span>
+        <ul class="english-checklist">
+          <li>{{ topic.level }}</li>
+          <li>{{ topic.lesson_ids|length }} {% trans "linked lessons" %}</li>
+          <li>{{ topic.exercise_ids|length }} {% trans "assessed exercises" %}</li>
+        </ul>
+        <a class="english-text-link" href="{% url 'english:grammar_master' %}">{% trans "All grammar topics" %} →</a>
+      </div>
+      {% if summary %}
+        <div class="english-card english-side-card">
+          <span class="english-label">{% trans "Academy progress" %}</span>
+          <p>{% trans "Topics mastered" %}: {{ summary.mastered }} / {{ summary.total }}</p>
+          <div class="english-progress"><span style="width: {{ summary.percent }}%"></span></div>
+        </div>
+      {% endif %}
+    </aside>
+  </div>
+{% endblock %}

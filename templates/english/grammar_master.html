@@ -1,0 +1,76 @@
+{% extends "english/base.html" %}
+{% load i18n %}
+{% load content_i18n %}
+
+{% block english_title %}{% trans "Grammar Master" %}{% endblock %}
+{% block english_heading %}{% trans "Grammar Master" %}{% endblock %}
+{% block english_lede %}{% trans "Master every grammar topic with level-based practice, transparent mastery rules and prerequisite tracking." %}{% endblock %}
+
+{% block english_content %}
+  <section class="english-card english-level-hero">
+    <div>
+      <span class="english-label">{% trans "Overall mastery" %}</span>
+      <h2>{{ mastered }} / {{ total }} {% trans "topics mastered" %}</h2>
+      <p class="english-muted">{% trans "Mastery is calculated only from correct, server-checked practice attempts." %}</p>
+    </div>
+    <strong class="english-big-number">{{ percent }}%</strong>
+    <div class="english-progress english-progress--large" role="img" aria-label="{% trans 'Grammar mastery progress' %}">
+      <span style="width: {{ percent }}%"></span>
+    </div>
+  </section>
+
+  {% if topics %}
+    {% for row in topics %}
+      {% ifchanged row.topic.level %}
+        <section class="english-section">
+          <div class="english-section__head">
+            <div>
+              <span class="english-label">{% trans "CEFR level" %}</span>
+              <h2>{{ row.topic.level }}</h2>
+            </div>
+          </div>
+        </section>
+        <div class="english-card-grid">
+      {% endifchanged %}
+          <article class="english-card english-course-card">
+            <div class="english-card__top">
+              <span class="english-label">{{ row.topic.level }}</span>
+              {% if row.state.mastered %}
+                <span class="english-pill english-pill--mint">✓ {% trans "Mastered" %}</span>
+              {% else %}
+                <span class="english-pill english-pill--amber">{% trans "Not yet" %}</span>
+              {% endif %}
+            </div>
+            <h2><a href="{% url 'english:grammar_topic' topic_id=row.topic.id %}">{{ row.topic.title }}</a></h2>
+            <p class="english-muted">{{ row.topic|content_display:"title" }}</p>
+            <p class="english-muted">{{ row.topic|content_display:"summary"|truncatechars:180  }}</p>
+
+            <div class="english-progress" role="img" aria-label="{% trans 'Topic mastery score' %}">
+              <span style="width: {{ row.state.mastery_score }}%"></span>
+            </div>
+            <p class="english-stat-caption">
+              {{ row.state.mastery_score }}% · {{ row.state.correct_attempts }} / {{ row.state.total_attempts }} {% trans "correct attempts" %}
+            </p>
+
+            {% if row.prerequisites %}
+              <div class="english-badge-list" aria-label="{% trans 'Prerequisites' %}">
+                {% for prerequisite in row.prerequisites %}
+                  <span class="english-pill {% if prerequisite.mastered %}english-pill--mint{% else %}english-pill--amber{% endif %}">
+                    {% if prerequisite.mastered %}✓{% else %}○{% endif %} {{ prerequisite.title }}
+                  </span>
+                {% endfor %}
+              </div>
+            {% endif %}
+
+            <a class="btn btn--primary" href="{% url 'english:grammar_topic' topic_id=row.topic.id %}">
+              {% trans "Open topic" %} <span aria-hidden="true">→</span>
+            </a>
+          </article>
+      {% ifchanged row.topic.level %}
+        </div>
+      {% endifchanged %}
+    {% endfor %}
+  {% else %}
+    <p class="english-muted">{% trans "No grammar topics are available yet." %}</p>
+  {% endif %}
+{% endblock %}

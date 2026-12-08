@@ -1,0 +1,48 @@
+{% extends "english/base.html" %}
+{% load i18n %}
+
+{% block english_title %}{{ course.title_display }}{% endblock %}
+{% block english_heading %}{{ course.title_display }}{% endblock %}
+{% block english_lede %}{{ course.description_display }}{% endblock %}
+
+{% block english_content %}
+  <nav class="english-breadcrumb" aria-label="{% trans 'Breadcrumb' %}">
+    <a href="{% url 'english:curriculum' %}">{% trans "Curriculum" %}</a><span>/</span>
+    <a href="{% url 'english:level_detail' level_code=course.level %}">{{ course.level }}</a><span>/</span>
+    <span>{{ course.title_display }}</span>
+  </nav>
+
+  <section class="english-card english-course-hero">
+    <div>
+      <span class="english-label">{% trans "Course progress" %}</span>
+      <strong class="english-big-number">{{ progress.percent }}%</strong>
+      <p class="english-muted">{{ progress.done }} / {{ progress.total }} {% trans "lessons completed" %}</p>
+    </div>
+    <div class="english-progress english-progress--large"><span style="width: {{ progress.percent }}%"></span></div>
+  </section>
+
+  <div class="english-unit-list">
+    {% for unit in units %}
+      <section class="english-card english-unit-card">
+        <div class="english-unit-card__head">
+          <div>
+            <span class="english-label">{% trans "Unit" %} {{ unit.order }}</span>
+            <h2>{{ unit.title_display }}</h2>
+          </div>
+          <a class="english-text-link" href="{% url 'english:unit_detail' unit_id=unit.id %}">{% trans "Open unit" %} →</a>
+        </div>
+        <div class="english-lesson-grid">
+          {% for lesson in unit.lessons %}
+            <a class="english-lesson-tile {% if lesson.completed %}is-complete{% endif %}" href="{% url 'english:lesson_detail' lesson_id=lesson.id %}">
+              <span class="english-lesson-skill">{{ lesson.skill_display }}</span>
+              <strong>{{ lesson.title_display }}</strong>
+              <span class="english-lesson-status">
+                {% if lesson.completed %}{% trans "Completed" %}{% else %}{{ lesson.xp }} XP{% endif %}
+              </span>
+            </a>
+          {% endfor %}
+        </div>
+      </section>
+    {% endfor %}
+  </div>
+{% endblock %}

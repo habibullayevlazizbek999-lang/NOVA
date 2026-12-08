@@ -1,0 +1,155 @@
+{% load static i18n %}
+<!DOCTYPE html>
+<html lang="{{ current_language }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050914">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="{% block meta_description %}{% trans 'NOVA is an immersive platform for intelligent tools, spatial experiences and ambitious builders.' %}{% endblock %}">
+  <title>{% block title %}NOVA — {% trans "Intelligence, rendered." %}{% endblock %}</title>
+  <link rel="canonical" href="{{ canonical_url }}">
+  {% for lang in LANGUAGES %}<link rel="alternate" hreflang="{{ lang.code }}" href="{{ lang.absolute_url }}">{% endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ absolute_alternate_urls.en }}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ site_name }}">
+  <meta property="og:title" content="{% block og_title %}NOVA — {% trans "Intelligence, rendered." %}{% endblock %}">
+  <meta property="og:description" content="{% block og_description %}{% trans 'NOVA is an immersive platform for intelligent tools, spatial experiences and ambitious builders.' %}{% endblock %}">
+  <meta property="og:url" content="{{ canonical_url }}">
+  <meta property="og:image" content="{{ og_image_url }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="{% static 'images/nova-mark.svg' %}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      document.documentElement.classList.add('js');
+      var theme = 'dark';
+      try {
+        var saved = localStorage.getItem('nova-theme');
+        if (saved === 'light' || saved === 'dark') theme = saved;
+        else if (window.matchMedia('(prefers-color-scheme: light)').matches) theme = 'light';
+      } catch (error) { theme = 'dark'; }
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+  <link rel="stylesheet" href="{% static 'css/main.css' %}">
+  <link rel="stylesheet" href="{% static 'css/pages.css' %}?v=20261122c">
+  <link rel="stylesheet" href="{% static 'css/theme.css' %}?v=20261121k">
+  {% block head %}{% endblock %}
+  <link rel="stylesheet" href="{% static 'css/responsive.css' %}?v=20261121l">
+</head>
+<body class="{% block body_class %}{% endblock %}">
+  <a class="skip-link" href="#main">{% trans "Skip to content" %}</a>
+
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-core">
+      {% include "partials/logo.html" with logo_id="loader" size="lg" %}
+      <div class="preloader-text">{% trans "INITIALIZING" %} <span>NOVA</span></div>
+      <div class="preloader-track"><span></span></div>
+    </div>
+  </div>
+
+  <div class="ambient-glow ambient-glow--one" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow--two" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-shell">
+      <a class="brand" href="{% url 'core:home' %}" aria-label="{% trans 'NOVA home' %}">
+        {% include "partials/logo.html" with logo_id="nav" %}
+        <span class="brand-word">NOVA<span class="brand-dot">.</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="{% trans 'Main navigation' %}">
+        <a href="{% url 'core:home' %}" class="{% block nav_home %}{% endblock %}">{% trans "Overview" %}</a>
+        <a href="{% url 'ai_assistant:studio' %}" class="{% block nav_studio %}{% endblock %}">{% trans "AI Studio" %}</a>
+        <a href="{% url 'core:world' %}" class="{% block nav_world %}{% endblock %}">{% trans "3D World" %}</a>
+        <a href="{% url 'english:dashboard' %}" class="{% block nav_english %}{% endblock %}">{% trans "English Academy" %}</a>
+        <a href="{% url 'core:space_hub' %}" class="{% block nav_space %}{% endblock %}">{% trans "Space Hub" %}</a>
+        <a href="{% url 'projects:list' %}" class="{% block nav_projects %}{% endblock %}">{% trans "Projects" %}</a>
+        <a href="{% url 'achievements:leaderboard' %}" class="{% block nav_leaderboard %}{% endblock %}">{% trans "Leaderboard" %}</a>
+
+        <div class="nav-mobile">
+          <span class="nav-mobile__label">{% trans "Language" %}</span>
+          {% include "partials/language_switcher.html" with switcher_class="nav-mobile__langs" %}
+
+          <div class="nav-mobile__divider"></div>
+          <span class="nav-mobile__label">{% trans "Account" %}</span>
+          {% if request.user.is_authenticated %}
+            <a href="{% url 'dashboard:index' %}" class="{% if request.resolver_match.namespace == 'dashboard' %}is-active{% endif %}">{% trans "Dashboard" %}</a>
+            <a href="{% url 'accounts:profile' username=request.user.username %}" class="{% if request.resolver_match.namespace == 'accounts' and request.resolver_match.url_name == 'profile' %}is-active{% endif %}">{% trans "My profile" %}</a>
+            <a href="{% url 'accounts:activity' %}" class="{% if request.resolver_match.url_name == 'activity' %}is-active{% endif %}">{% trans "Activity log" %}</a>
+            <a href="{% url 'accounts:profile_edit' %}" class="{% if request.resolver_match.url_name == 'profile_edit' %}is-active{% endif %}">{% trans "Settings" %}</a>
+            <form action="{% url 'accounts:logout' %}" method="post">
+              {% csrf_token %}
+              <button class="nav-mobile__signout" type="submit">{% trans "Sign out" %}</button>
+            </form>
+          {% else %}
+            <a href="{% url 'accounts:login' %}">{% trans "Sign in" %}</a>
+            <a href="{% url 'accounts:register' %}">{% trans "Get started" %} ↗</a>
+          {% endif %}
+        </div>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-button theme-toggle" id="themeToggle" type="button"
+          data-label-light="{% trans 'Switch to light theme' %}"
+          data-label-dark="{% trans 'Switch to dark theme' %}"
+          aria-label="{% trans 'Switch to light theme' %}"
+          title="{% trans 'Switch to light theme' %}">
+          <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+        </button>
+        {% include "partials/language_switcher.html" %}
+        {% include "partials/language_switcher.html" with switcher_class="language-switcher--mobile" %}
+        {% if request.user.is_authenticated %}
+          <a class="nav-user" href="{% url 'dashboard:index' %}" title="{% trans 'Open dashboard' %}">
+            <span class="nav-avatar">{{ request.user.profile.initials }}</span>
+            <span class="nav-user-label">{{ request.user.first_name|default:request.user.username }}</span>
+          </a>
+          <form action="{% url 'accounts:logout' %}" method="post" class="logout-form">
+            {% csrf_token %}
+            <button class="icon-button" type="submit" title="{% trans 'Sign out' %}" aria-label="{% trans 'Sign out' %}">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M10 17l5-5-5-5M15 12H3M12 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"/></svg>
+            </button>
+          </form>
+        {% else %}
+          <a class="nav-signin" href="{% url 'accounts:login' %}">{% trans "Sign in" %}</a>
+          <a class="btn btn--sm btn--primary" href="{% url 'accounts:register' %}">{% trans "Get started" %} <span aria-hidden="true">↗</span></a>
+        {% endif %}
+        <button class="nav-toggle" id="navToggle" aria-label="{% trans 'Toggle menu' %}" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    {% block content %}{% endblock %}
+  </main>
+
+  {% include "partials/footer.html" %}
+
+  <div class="toast-stack" id="toastStack" aria-live="polite">
+    {% for message in messages %}
+      <div class="toast toast--{{ message.tags|default:'info' }}">
+        <span class="toast-mark" aria-hidden="true">{{ message.tags|default:'info'|slice:':1'|upper }}</span>
+        <span>{{ message }}</span>
+      </div>
+    {% endfor %}
+  </div>
+
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <script src="{% static 'js/core.js' %}?v=20261122e"></script>
+  {{ i18n_strings|json_script:"nova-i18n" }}
+  <script>
+    window.NOVA = window.NOVA || {};
+    window.NOVA.i18n = JSON.parse(document.getElementById("nova-i18n").textContent);
+    window.NOVA.languagePrefix = "{{ language_prefix }}";
+  </script>
+  {% block vendor %}{% endblock %}
+  {% block scripts %}{% endblock %}
+</body>
+</html>

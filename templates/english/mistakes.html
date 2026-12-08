@@ -1,0 +1,164 @@
+{% extends "english/base.html" %}
+{% load i18n %}
+{% load content_i18n %}
+
+{% block english_title %}{% trans "Mistake Review" %}{% endblock %}
+{% block english_heading %}{% trans "Learn from your mistakes" %}{% endblock %}
+{% block english_lede %}{% trans "Every item below comes from a real, server-checked incorrect answer. Review the explanation and retry the lesson." %}{% endblock %}
+
+{% block english_content %}
+  <div class="english-overview">
+    <article class="english-card english-stat-tile">
+      <span class="english-label">{% trans "Open mistakes" %}</span>
+      <strong class="english-big-number">{{ open_count }}</strong>
+      <p class="english-muted">{% trans "still need a correct retry" %}</p>
+    </article>
+    <article class="english-card english-stat-tile">
+      <span class="english-label">{% trans "Resolved" %}</span>
+      <strong class="english-big-number">{{ resolved_count }}</strong>
+      <p class="english-muted">{% trans "corrected in a later attempt" %}</p>
+    </article>
+    <article class="english-card english-stat-tile">
+      <span class="english-label">{% trans "Tracked retries" %}</span>
+      <strong class="english-big-number">{{ improvement|length }}</strong>
+      <p class="english-muted">{% trans "mistakes with a retry history" %}</p>
+    </article>
+    <article class="english-card english-stat-tile">
+      <span class="english-label">{% trans "Total recorded" %}</span>
+      <strong class="english-big-number">{{ rows|length }}</strong>
+      <p class="english-muted">{% trans "mistake entries in your account" %}</p>
+    </article>
+  </div>
+
+  {% if improvement %}
+    <section class="english-section">
+      <div class="english-section__head">
+        <div>
+          <span class="english-label">{% trans "Real progress" %}</span>
+          <h2>{% trans "Improvement summary" %}</h2>
+        </div>
+      </div>
+      <div class="english-card">
+        <div class="english-table-wrap">
+          <table class="english-table">
+            <thead>
+              <tr>
+                <th scope="col">{% trans "Question" %}</th>
+                <th scope="col">{% trans "Retries" %}</th>
+                <th scope="col">{% trans "Correct retries" %}</th>
+                <th scope="col">{% trans "Status" %}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for item in improvement %}
+                <tr>
+                  <td>{{ item.question|content_text|truncatechars:110  }}</td>
+                  <td>{{ item.retry_count }}</td>
+                  <td>{{ item.correct_retry_count }}</td>
+                  <td>
+                    {% if item.resolved %}
+                      <span class="english-pill english-pill--mint">{% trans "Resolved" %}</span>
+                    {% else %}
+                      <span class="english-pill english-pill--amber">{% trans "Still open" %}</span>
+                    {% endif %}
+                  </td>
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  {% endif %}
+
+  <section class="english-section">
+    <div class="english-section__head">
+      <div>
+        <span class="english-label">{% trans "Review queue" %}</span>
+        <h2>{% trans "Your mistakes" %}</h2>
+      </div>
+      <a class="english-text-link" href="{% url 'english:analytics' %}">{% trans "Analytics" %} →</a>
+    </div>
+
+    {% if rows %}
+      <div class="english-stack">
+        {% for row in rows %}
+          <article class="english-card">
+            <div class="english-card__top">
+              <div>
+                <span class="english-label">{{ row.entry.skill|default:"—" }} · {{ row.entry.exercise_id }}</span>
+                <h2>{{ row.question|content_text }}</h2>
+                {% if row|content_display:"question" %}<p class="english-muted">{{ row|content_display:"question" }}</p>{% endif %}
+              </div>
+              {% if row.entry.resolved %}
+                <span class="english-pill english-pill--mint">✓ {% trans "Resolved" %}</span>
+              {% else %}
+                <span class="english-pill english-pill--amber">{% trans "Open" %}</span>
+              {% endif %}
+            </div>
+
+            <div class="english-uz-note">
+              <strong>{% trans "Explanation" %}</strong>
+              <p>{{ row.entry|content_display:"explanation"|default:_("No explanation was recorded for this item.")  }}</p>
+            </div>
+
+            <div class="english-table-wrap" style="margin-top: 16px;">
+              <table class="english-table">
+                <thead>
+                  <tr>
+                    <th scope="col">{% trans "Correct answer" %}</th>
+                    <th scope="col">{% trans "Also accepted" %}</th>
+                    <th scope="col">{% trans "Lesson" %}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="is-right">{{ row.correct_answer }}</td>
+                    <td>
+                      {% if row.acceptable %}
+                        {% for answer in row.acceptable %}<span class="english-pill">{{ answer }}</span> {% endfor %}
+                      {% else %}
+                        <span class="english-muted">—</span>
+                      {% endif %}
+                    </td>
+                    <td>{{ row.lesson_title }}</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <details class="english-details">
+              <summary>{% trans "Retry history" %} ({{ row.events|length }})</summary>
+              {% if row.events %}
+                <ul class="english-checklist">
+                  {% for event in row.events %}
+                    <li>
+                      {{ event.created_at }} —
+                      {% if event.is_correct %}{% trans "Correct" %}{% else %}{% trans "Incorrect" %}{% endif %}
+                    </li>
+                  {% endfor %}
+                </ul>
+              {% else %}
+                <p>{% trans "No retries recorded yet." %}</p>
+              {% endif %}
+            </details>
+
+            <p class="english-stat-caption">
+              {% trans "Attempts" %}: {{ row.entry.retry_count }} · {% trans "Correct retries" %}: {{ row.entry.correct_retry_count }}
+            </p>
+
+            {% if row.entry.lesson_id %}
+              <a class="btn btn--primary btn--sm" href="{% url 'english:lesson_detail' lesson_id=row.entry.lesson_id %}">
+                {% trans "Retry this lesson" %} →
+              </a>
+            {% endif %}
+          </article>
+        {% endfor %}
+      </div>
+    {% else %}
+      <div class="english-card">
+        <p class="english-muted">{% trans "No mistakes recorded yet. Your reviewed errors will appear here." %}</p>
+      </div>
+    {% endif %}
+  </section>
+{% endblock %}

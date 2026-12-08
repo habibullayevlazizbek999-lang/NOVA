@@ -1,0 +1,140 @@
+{% extends "base.html" %}
+{% load static i18n %}
+{% block title %}{{ project.title }} — NOVA{% endblock %}
+{% block body_class %}page-project-detail{% endblock %}
+{% block nav_projects %}is-active{% endblock %}
+
+{% block content %}
+<section class="section section--top-nav">
+  <div class="container container--wide">
+    <a href="{% url 'projects:list' %}" class="btn btn--subtle btn--sm" style="margin-bottom:20px">← {% trans "Back to catalog" %}</a>
+
+    <div class="detail-hero" style="--accent: {{ project.category.accent }}">
+      {% if project.cover %}<img src="{{ project.cover.url }}" alt="{% blocktrans with title=project.title %}{{ title }} cover{% endblocktrans %}" width="1200" height="675">{% endif %}
+      <div class="detail-hero-content">
+        <span class="pill pill--blue">{{ project.category.name }}</span>
+        <h1>{{ project.title }}</h1>
+        <p>{{ project.summary }}</p>
+        <div class="detail-meta">
+          <span>{% trans "by" %} <a href="{% url 'accounts:profile' username=project.owner.username %}" style="color:#cbd9ff">{{ project.owner.username }}</a></span>
+          <span>·</span>
+          <span>{{ project.get_difficulty_display }}</span>
+          <span>·</span>
+          <span>{% blocktrans with count=project.views %}{{ count }} views{% endblocktrans %}</span>
+          <span>·</span>
+          <span>{% blocktrans with date=project.published_at|default:project.created_at|date:"M d, Y" %}Published {{ date }}{% endblocktrans %}</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="detail-layout">
+      <article class="card detail-content">
+        <h2>{% trans "About this project" %}</h2>
+        <p>{{ project.description|linebreaksbr }}</p>
+        {% if project.tag_list %}
+          <div class="tag-row" style="margin-top:24px">{% for tag in project.tag_list %}<span class="tag">{{ tag }}</span>{% endfor %}</div>
+        {% endif %}
+        {% if project.demo_url or project.repo_url %}
+          <div class="detail-links">
+            {% if project.demo_url %}<a class="btn btn--primary btn--sm" href="{{ project.demo_url }}" target="_blank" rel="noopener noreferrer">{% trans "Live demo" %} ↗</a>{% endif %}
+            {% if project.repo_url %}<a class="btn btn--ghost btn--sm" href="{{ project.repo_url }}" target="_blank" rel="noopener noreferrer">{% trans "Source code" %} ↗</a>{% endif %}
+          </div>
+        {% endif %}
+      </article>
+
+      <aside class="detail-side">
+        <div class="card panel">
+          <h3>{% trans "Project details" %}</h3>
+          <div class="detail-stat"><span>{% trans "Category" %}</span><strong>{{ project.category.name }}</strong></div>
+          <div class="detail-stat"><span>{% trans "Difficulty" %}</span><strong>{{ project.get_difficulty_display }}</strong></div>
+          <div class="detail-stat"><span>{% trans "Views" %}</span><strong>{{ project.views }}</strong></div>
+          <div class="detail-stat"><span>{% trans "Appreciation" %}</span><strong>{{ like_count }}</strong></div>
+          {% if request.user.is_authenticated %}
+            <button class="btn btn--ghost btn--block" style="margin-top:18px" data-like-url="{% url 'projects:like' slug=project.slug %}" data-liked="{% if liked %}true{% else %}false{% endif %}" aria-pressed="{% if liked %}true{% else %}false{% endif %}">
+              <span>{% if liked %}♥ {% trans "Liked" %}{% else %}♡ {% trans "Appreciate" %}{% endif %}</span> <span class="like-count">{{ like_count }}</span>
+            </button>
+          {% else %}
+            <a class="btn btn--ghost btn--block" style="margin-top:18px" href="{% url 'accounts:login' %}">{% trans "Sign in to appreciate" %}</a>
+          {% endif %}
+        </div>
+
+        {% if request.user == project.owner or request.user.is_staff %}
+          <div class="card panel">
+            <h3>{% trans "Manage" %}</h3>
+            <a class="btn btn--ghost btn--sm btn--block" href="{% url 'projects:edit' slug=project.slug %}">{% trans "Edit project" %}</a>
+            <form method="post" action="{% url 'projects:delete' slug=project.slug %}" class="delete-project-form" data-confirm="{% blocktrans with title=project.title %}Delete {{ title }} permanently?{% endblocktrans %}">
+              {% csrf_token %}
+              <button class="btn btn--danger btn--sm btn--block" type="submit">{% trans "Delete project" %}</button>
+            </form>
+          </div>
+        {% endif %}
+
+        <div class="card panel">
+          <h3>{% trans "Creator" %}</h3>
+          <div class="leader-user">
+            <span class="nav-avatar">{{ project.owner.profile.initials }}</span>
+            <div><strong>{{ project.owner.profile.display_name }}</strong><small>@{{ project.owner.username }}</small></div>
+          </div>
+          <p class="muted" style="font-size:.8rem;margin-top:12px">{{ project.owner.profile.headline }}</p>
+          <a class="btn btn--subtle btn--sm" href="{% url 'accounts:profile' username=project.owner.username %}">{% trans "View profile" %} →</a>
+        </div>
+      </aside>
+    </div>
+
+    <section class="card comments-panel" id="comments" style="margin-top:48px">
+      <div class="section-head" style="margin-bottom:24px">
+        <h2 style="font-size:1.6rem">{% trans "Discussion" %} <span class="comment-count">{{ comments|length }}</span></h2>
+        <p>{% trans "Share constructive feedback, questions and ideas with the creator." %}</p>
+      </div>
+
+      {% if comments %}
+        <div class="comment-list">
+          {% for comment in comments %}
+            <article class="comment">
+              <span class="nav-avatar">{{ comment.author.profile.initials }}</span>
+              <div class="comment-body">
+                <div class="comment-head">
+                  <a href="{% url 'accounts:profile' username=comment.author.username %}">{{ comment.author.profile.display_name }}</a>
+                  <time datetime="{{ comment.created_at|date:'c' }}">{{ comment.created_at|date:"M d, Y H:i" }}</time>
+                </div>
+                <p>{{ comment.body|linebreaksbr }}</p>
+              </div>
+            </article>
+          {% endfor %}
+        </div>
+      {% else %}
+        <p class="dim">{% trans "No comments yet. Start the conversation." %}</p>
+      {% endif %}
+
+      {% if request.user.is_authenticated %}
+        <form method="post" action="{% url 'projects:comment' slug=project.slug %}" class="comment-form">
+          {% csrf_token %}
+          {{ comment_form.body }}
+          {% if comment_form.body.errors %}<div class="form-errors" role="alert">{{ comment_form.body.errors }}</div>{% endif %}
+          <button class="btn btn--primary btn--sm" type="submit">{% trans "Post comment" %} <span aria-hidden="true">↑</span></button>
+        </form>
+      {% else %}
+        <a class="btn btn--ghost btn--sm" href="{% url 'accounts:login' %}">{% trans "Sign in to join the discussion" %}</a>
+      {% endif %}
+    </section>
+
+    {% if related %}
+      <div style="margin-top:64px">
+        <div class="section-head" style="margin-bottom:26px"><h2 style="font-size:1.6rem">{% blocktrans with category=project.category.name %}More in {{ category }}{% endblocktrans %}</h2></div>
+        <div class="showcase-grid">
+          {% for item in related %}
+            <a href="{{ item.get_absolute_url }}" class="card showcase-card">
+              <div class="showcase-cover">{% if item.cover %}<img src="{{ item.cover.url }}" alt="" loading="lazy" width="1200" height="675">{% endif %}<span class="showcase-cat">{{ item.category.name }}</span></div>
+              <div class="showcase-body"><h3>{{ item.title }}</h3><p>{{ item.summary }}</p></div>
+            </a>
+          {% endfor %}
+        </div>
+      </div>
+    {% endif %}
+  </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="{% static 'js/projects.js' %}"></script>
+{% endblock %}

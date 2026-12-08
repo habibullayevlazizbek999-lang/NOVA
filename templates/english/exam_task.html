@@ -1,0 +1,202 @@
+{% extends "english/base.html" %}
+{% load i18n %}
+{% load content_i18n %}
+
+{% block english_title %}{{ task.title }}{% endblock %}
+{% block english_heading %}{{ task.title }}{% endblock %}
+{% block english_lede %}{{ task|content_display:"title" }}{% endblock %}
+
+{% block english_content %}
+  <nav class="english-breadcrumb" aria-label="{% trans 'Breadcrumb' %}">
+    <a href="{% url 'english:ielts' %}">IELTS / CEFR</a><span>/</span>
+    <span>{% if task.section %}{{ task.section }}{% else %}{{ task.skill }}{% endif %}</span><span>/</span><span>{{ task.title }}</span>
+  </nav>
+
+  <section class="english-card english-mock-hero">
+    <div>
+      <span class="english-label">{% trans "Time remaining" %}</span>
+      <strong class="english-big-number" data-exam-timer="{{ task.duration_seconds }}" data-timer-display>--:--</strong>
+    </div>
+    <div>
+      <span class="english-label">{% trans "Suggested time" %}</span>
+      <strong class="english-big-number">{{ task.duration_seconds }} {% trans "sec" %}</strong>
+    </div>
+    <div>
+      <span class="english-label">{% trans "Section" %}</span>
+      <strong class="english-pill">{% if task.section %}{{ task.section }}{% else %}{{ task.skill }}{% endif %}</strong>
+    </div>
+  </section>
+
+  {% if task|content_display:"audio_note" %}
+    <section class="english-card english-note-card" style="margin-top: 20px;">
+      <span class="english-label">{% trans "Audio notice" %}</span>
+      <p>{{ task|content_display:"audio_note" }}</p>
+      <p class="english-badge-list"><span class="english-pill english-pill--amber">{{ audio_label_uz|content_text }}</span></p>
+      <p class="english-muted">{% trans "There is no real audio recording; playback is generated in your browser from a transcript." %}</p>
+    </section>
+  {% endif %}
+
+  <section class="english-card english-prose" style="margin-top: 20px;">
+    <span class="english-label">{% trans "Instructions" %}</span>
+    <h2>{% trans "Task instructions" %}</h2>
+    <p>{{ task|content_display:"instructions"|default:_("Follow the prompt and use only the material supplied in this task.")  }}</p>
+    <div class="english-uz-note">
+      <strong>{% trans "Prompt" %}</strong>
+      <p>{{ task.prompt|content_text }}</p>
+      <p class="english-muted">{{ task|content_display:"prompt" }}</p>
+    </div>
+  </section>
+
+  {% if task.views %}
+    <section class="english-exam-items">
+      {% for item in task.views %}
+        <section class="english-card english-exam-item">
+          {% if item.listening %}
+            <p class="english-muted" role="note">{% trans "Listening playback here is synthesized browser speech from a transcript, not a real recording." %}</p>
+          {% endif %}
+          {% include "english/partials/exercise.html" with exercise=item number=forloop.counter %}
+        </section>
+      {% endfor %}
+    </section>
+  {% endif %}
+
+  <div class="english-two-col" style="margin-top: 30px;">
+    <section class="english-section">
+      <div class="english-section__head">
+        <div>
+          <span class="english-label">{% trans "Reference" %}</span>
+          <h2>{% trans "Model answer and checklist" %}</h2>
+        </div>
+      </div>
+      <div class="english-card english-prose">
+        <div class="english-model-box">
+          <details>
+            <summary>{% trans "Show model answer" %}</summary>
+            <p>{{ task.model_answer|content_text }}</p>
+          </details>
+        </div>
+        <ul class="english-checklist">
+          {% for item in task.checklist|content_list %}<li>{{ item }}</li>{% endfor %}
+        </ul>
+      </div>
+    </section>
+
+    <section class="english-section">
+      <div class="english-section__head">
+        <div>
+          <span class="english-label">{% trans "Rubric" %}</span>
+          <h2>{% trans "Band descriptors" %}</h2>
+        </div>
+      </div>
+      <div class="english-card">
+        <div class="english-table-wrap">
+          <table class="english-table">
+            <thead>
+              <tr>
+                <th scope="col">{% trans "Criterion" %}</th>
+                <th scope="col">{% trans "Uzbek" as uzbek_col %}{{ uzbek_col|content_text }}</th>
+                <th scope="col">{% trans "Band 6" %}</th>
+                <th scope="col">{% trans "Band 7" %}</th>
+                <th scope="col">{% trans "Band 8" %}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for row in task.rubric %}
+                <tr>
+                  <td><strong>{{ row.criterion|content_text }}</strong></td>
+                  <td>{{ row|content_display:"criterion" }}</td>
+                  <td>{{ row.band_6|content_text }}</td>
+                  <td>{{ row.band_7|content_text }}</td>
+                  <td>{{ row.band_8|content_text }}</td>
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  {% if task.answer_explanations %}
+    <section class="english-section">
+      <div class="english-section__head">
+        <div>
+          <span class="english-label">{% trans "After practice" %}</span>
+          <h2>{% trans "Answer explanations" %}</h2>
+        </div>
+      </div>
+      <div class="english-card english-prose">
+        <p class="english-muted">{% trans "Open these notes only after you have attempted the exercises." %}</p>
+        {% for exercise_id, notes in task.answer_explanations.items %}
+          <details class="english-details">
+            <summary>{{ exercise_id }}</summary>
+            <p>{{ notes.correct }}</p>
+            <p>{{ notes.incorrect }}</p>
+          </details>
+        {% endfor %}
+      </div>
+    </section>
+  {% endif %}
+
+  <section class="english-section">
+    <div class="english-section__head">
+      <div>
+        <span class="english-label">{% trans "Self-assessment" %}</span>
+        <h2>{% trans "Save your reflection" %}</h2>
+      </div>
+    </div>
+    <div class="english-card">
+      <form class="english-self-task" data-lab-form data-submit-url="{% url 'english:exam_task_complete' task_id=task.id %}">
+        {% csrf_token %}
+        <label class="english-field">
+          <span>{% trans "Your reflection" %}</span>
+          <textarea name="reflection" data-self-reflection data-lab-reflection rows="4" maxlength="4000" placeholder="{% trans 'What went well and what will you improve?' %}"></textarea>
+        </label>
+
+        <fieldset class="english-check-fieldset">
+          <legend>{% trans "Self-check: tick what you completed" %}</legend>
+          {% for item in task.checklist %}
+            <label><input type="checkbox" name="checklist" value="{{ item }}" data-self-check data-lab-check> {{ item|content_text }}</label>
+          {% endfor %}
+        </fieldset>
+
+        <label class="english-field english-field--inline">
+          <span>{% trans "My honest score" %}</span>
+          <select name="score" data-self-score data-lab-score>
+            <option value="5">5 — {% trans "Excellent" %}</option>
+            <option value="4">4 — {% trans "Good" %}</option>
+            <option value="3" selected>3 — {% trans "Satisfactory" %}</option>
+            <option value="2">2 — {% trans "Needs work" %}</option>
+            <option value="1">1 — {% trans "Not yet" %}</option>
+          </select>
+        </label>
+
+        <input type="hidden" name="elapsed_seconds" data-elapsed value="0">
+        <button class="btn btn--primary" type="submit" data-lab-submit>{% trans "Save self-assessment" %}</button>
+        <p class="english-feedback" data-feedback data-lab-feedback aria-live="polite"></p>
+      </form>
+      <p class="english-muted">{% trans "This is an honest self-assessment. NOVA does not claim AI grading for writing or speaking." %}</p>
+    </div>
+  </section>
+
+  {% if history %}
+    <section class="english-section">
+      <div class="english-section__head">
+        <div>
+          <span class="english-label">{% trans "History" %}</span>
+          <h2>{% trans "Your previous submissions" %}</h2>
+        </div>
+      </div>
+      <div class="english-card">
+        <ul class="english-score-list">
+          {% for item in history %}
+            <li>
+              <span>{{ item.title|default:item.item_id|truncatechars:80 }} <small>{{ item.created_at|date:"d M Y H:i" }}</small></span>
+              <strong>{% if item.self_score %}{{ item.self_score }}/5{% else %}—{% endif %}</strong>
+            </li>
+          {% endfor %}
+        </ul>
+      </div>
+    </section>
+  {% endif %}
+{% endblock %}

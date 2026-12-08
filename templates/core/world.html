@@ -1,0 +1,425 @@
+﻿{% extends "base.html" %}
+{% load static i18n %}
+{% block title %}{% trans "3D World" %} вЂ” NOVA{% endblock %}
+{% block meta_description %}{% trans "Explore an interactive solar system with eight planets, orbital paths and scientific profiles in the NOVA 3D World." %}{% endblock %}
+{% block body_class %}page-world{% endblock %}
+{% block nav_world %}is-active{% endblock %}
+
+{% block vendor %}
+<script src="{% static 'vendor/three.min.js' %}"></script>
+{% endblock %}
+
+{% block content %}
+<section class="world-shell" id="worldShell">
+  <canvas id="worldCanvas" class="world-canvas" tabindex="0" role="application" aria-label="{% trans 'Interactive solar system with a selectable Sun and planets' %}"></canvas>
+  <div class="world-crosshair" aria-hidden="true"></div>
+
+  <div class="world-overlay">
+    <div class="world-top">
+      <div class="world-title">
+        <span class="eyebrow">{% trans "Spatial experience" %} / 01</span>
+        <h1 data-i18n="worldTitle">{% trans "The NOVA World" %}</h1>
+        <p>{% trans "Explore a scientific solar system of eight planets, orbital paths and detailed planetary profiles. Every object responds to your presence." %}</p>
+        <p><a class="world-inline-link" href="{% url 'core:space_hub' %}">{% trans "Open your Space Hub" %} в†—</a></p>
+      </div>
+      <div class="world-hud">
+        <div class="world-hud-row"><span>FPS</span><strong id="hudFps">вЂ”</strong></div>
+        <div class="world-hud-row"><span>{% trans "OBJECTS" %}</span><strong id="hudObjects">вЂ”</strong></div>
+        <div class="world-hud-row"><span>{% trans "MODE" %}</span><strong id="hudMode">{% trans "Desktop" %}</strong></div>
+        <div class="world-hud-row"><span>{% trans "QUALITY" %}</span><strong id="hudQuality">{% trans "High" %}</strong></div>
+      </div>
+    </div>
+
+    <div class="world-help">
+      <div class="world-help-row"><kbd>{% trans "DRAG" %}</kbd><span>{% trans "Rotate viewpoint" %}</span></div>
+      <div class="world-help-row"><kbd>{% trans "SCROLL" %}</kbd><span>{% trans "Zoom in & out" %}</span></div>
+      <div class="world-help-row"><kbd>{% trans "CLICK" %}</kbd><span>{% trans "Select a planet or the Sun" %}</span></div>
+      <div class="world-help-row"><kbd>F</kbd><span>{% trans "Focus selected object" %}</span></div>
+      <div class="world-help-row"><kbd>L</kbd><span>{% trans "Toggle labels" %}</span></div>
+      <div class="world-help-row"><kbd>{% trans "SPACE" %}</kbd><span>{% trans "Pause or resume" %}</span></div>
+    </div>
+
+    <div class="world-info glass" id="worldInfo" aria-live="polite">
+      <span class="pill pill--blue" id="infoTier">{% trans "CELESTIAL BODY" %}</span>
+      <h3 id="infoTitle">{% trans "Sun" %}</h3>
+      <p id="infoDescription">{% trans "Click a planet to reveal its scientific profile. Drag to orbit the camera." %}</p>
+      <div class="world-info-section">{% trans "KEY MEASUREMENTS" %}</div>
+      <dl class="world-info-grid">
+        <div><dt>{% trans "Diameter" %}</dt><dd id="infoDiameter">вЂ”</dd></div>
+        <div><dt>{% trans "Distance from Sun" %}</dt><dd id="infoDistance">вЂ”</dd></div>
+        <div><dt>{% trans "Orbital period" %}</dt><dd id="infoPeriod">вЂ”</dd></div>
+        <div><dt>{% trans "Known moons" %}</dt><dd id="infoMoons">вЂ”</dd></div>
+        <div><dt>{% trans "Mean temperature" %}</dt><dd id="infoTemperature">вЂ”</dd></div>
+        <div><dt>{% trans "Mass (Earth = 1)" %}</dt><dd id="infoMass">вЂ”</dd></div>
+        <div><dt>{% trans "Surface gravity" %}</dt><dd id="infoGravity">вЂ”</dd></div>
+        <div><dt>{% trans "Rotation period" %}</dt><dd id="infoDay">вЂ”</dd></div>
+        <div><dt>{% trans "Axial tilt" %}</dt><dd id="infoTilt">вЂ”</dd></div>
+      </dl>
+      <div class="world-info-section">{% trans "SCIENTIFIC CONTEXT" %}</div>
+      <dl class="world-info-grid world-info-grid--wide">
+        <div><dt>{% trans "Composition" %}</dt><dd id="infoComposition">вЂ”</dd></div>
+        <div><dt>{% trans "Major moons" %}</dt><dd id="infoMoonsDetail">вЂ”</dd></div>
+        <div><dt>{% trans "Exploration" %}</dt><dd id="infoExploration">вЂ”</dd></div>
+        <div><dt>{% trans "Discovery" %}</dt><dd id="infoDiscovery">вЂ”</dd></div>
+      </dl>
+      <p class="world-fact"><strong>{% trans "Did you know?" %}</strong> <span id="infoFact">вЂ”</span></p>
+      <p class="world-scale-note">{% trans "Display scale: planet sizes, orbital distances and speeds are visualised independently for clarity. The scientific values above use real measurements." %}</p>
+      <p class="world-credit">{% trans "Planet maps" %}: <a href="https://www.solarsystemscope.com/textures/" target="_blank" rel="noopener noreferrer">Solar System Scope</a> В· CC BY 4.0 В· <a href="{% static 'textures/planets/CREDITS.md' %}" target="_blank" rel="noopener noreferrer">{% trans "Credits" %}</a></p>
+    </div>
+
+    <section class="world-info world-info--sun glass" id="sunInfo" aria-label="{% trans 'Sun Information' %}" aria-live="polite" hidden>
+      <span class="pill pill--amber" id="sunTier">{% trans "STAR" %}</span>
+      <h3 id="sunTitle">{% trans "Sun" %}</h3>
+      <p id="sunDescription">{% trans "The Sun is the star at the centre of the Solar System. Its gravity holds the planets in orbit and its light powers Earth's climate and life." %}</p>
+      <div class="world-info-section">{% trans "SUN INFORMATION" %}</div>
+      <dl class="world-info-grid">
+        <div><dt>{% trans "Type" %}</dt><dd id="sunType">вЂ”</dd></div>
+        <div><dt>{% trans "Diameter" %}</dt><dd id="sunDiameter">вЂ”</dd></div>
+        <div><dt>{% trans "Mass" %}</dt><dd id="sunMass">вЂ”</dd></div>
+        <div><dt>{% trans "Surface gravity" %}</dt><dd id="sunGravity">вЂ”</dd></div>
+        <div><dt>{% trans "Photosphere temperature" %}</dt><dd id="sunPhotosphere">вЂ”</dd></div>
+        <div><dt>{% trans "Core temperature" %}</dt><dd id="sunCore">вЂ”</dd></div>
+        <div><dt>{% trans "Age" %}</dt><dd id="sunAge">вЂ”</dd></div>
+        <div><dt>{% trans "Composition" %}</dt><dd id="sunComposition">вЂ”</dd></div>
+        <div><dt>{% trans "Light travel time to Earth" %}</dt><dd id="sunLightTime">вЂ”</dd></div>
+      </dl>
+      <div class="world-info-section">{% trans "SCIENTIFIC CONTEXT" %}</div>
+      <dl class="world-info-grid world-info-grid--wide">
+        <div><dt>{% trans "Importance" %}</dt><dd id="sunImportance">вЂ”</dd></div>
+        <div><dt>{% trans "Structure" %}</dt><dd id="sunStructure">вЂ”</dd></div>
+        <div><dt>{% trans "Energy generation" %}</dt><dd id="sunEnergy">вЂ”</dd></div>
+        <div><dt>{% trans "Interesting facts" %}</dt><dd id="sunFacts">вЂ”</dd></div>
+        <div><dt>{% trans "Space missions" %}</dt><dd id="sunMissions">вЂ”</dd></div>
+      </dl>
+      <p class="world-fact"><strong>{% trans "Did you know?" %}</strong> <span id="sunFact">вЂ”</span></p>
+      <p class="world-scale-note">{% trans "Display scale: planet sizes, orbital distances and speeds are visualised independently for clarity. The scientific values above use real measurements." %}</p>
+      <p class="world-credit">{% trans "Planet maps" %}: <a href="https://www.solarsystemscope.com/textures/" target="_blank" rel="noopener noreferrer">Solar System Scope</a> В· CC BY 4.0 В· <a href="{% static 'textures/planets/CREDITS.md' %}" target="_blank" rel="noopener noreferrer">{% trans "Credits" %}</a></p>
+    </section>
+
+    <div class="world-toolbar" role="toolbar" aria-label="{% trans '3D controls' %}">
+      <div class="world-toolbar-row">
+        <button class="world-info-toggle" id="worldInfoToggle" type="button" data-sheet-toggle="worldInfo" aria-controls="worldInfo" aria-expanded="false">{% trans "Planet profile" %}</button>
+        <button class="world-btn is-active" data-scene="nexus" type="button" aria-pressed="true">{% trans "Solar System" %}</button>
+        <button class="world-btn" data-scene="orbit" type="button" aria-pressed="false">{% trans "Orbit" %}</button>
+        <button class="world-btn" data-scene="field" type="button" aria-pressed="false">{% trans "Particle Field" %}</button>
+        <button class="world-btn" id="worldReset" type="button">{% trans "Reset view" %}</button>
+        <button class="world-btn" id="worldQuality" type="button">{% trans "Eco mode: off" %}</button>
+      </div>
+      <div class="world-toolbar-row world-toolbar-row--secondary">
+        <label class="world-select">
+          <span>{% trans "Environment" %}</span>
+          <select id="worldEnvironment">
+            <option value="space">{% trans "Deep space" %}</option>
+            <option value="nebula">{% trans "Nebula" %}</option>
+            <option value="observatory">{% trans "Observatory" %}</option>
+          </select>
+        </label>
+        <button class="world-btn" id="worldPlay" type="button" aria-pressed="false">{% trans "Pause" %}</button>
+        <button class="world-btn" id="worldRotate" type="button" aria-pressed="false">{% trans "Rotate object" %}</button>
+        <button class="world-btn" id="worldGravity" type="button" aria-pressed="false">{% trans "Orbit paths: off" %}</button>
+        <button class="world-btn" id="worldBloom" type="button" aria-pressed="true">{% trans "Bloom: on" %}</button>
+      </div>
+      <div class="world-toolbar-row world-toolbar-row--solar">
+        <label class="world-select world-select--planet">
+          <span>{% trans "Planet" %}</span>
+          <select id="worldPlanet">
+            <option value="">{% trans "Select a planet" %}</option>
+            <option value="sun">{% trans "Sun" %}</option>
+            <option value="mercury">{% trans "Mercury" %}</option>
+            <option value="venus">{% trans "Venus" %}</option>
+            <option value="earth">{% trans "Earth" %}</option>
+            <option value="mars">{% trans "Mars" %}</option>
+            <option value="jupiter">{% trans "Jupiter" %}</option>
+            <option value="saturn">{% trans "Saturn" %}</option>
+            <option value="uranus">{% trans "Uranus" %}</option>
+            <option value="neptune">{% trans "Neptune" %}</option>
+          </select>
+        </label>
+        <button class="world-btn" id="worldFocus" type="button">{% trans "Focus planet" %}</button>
+        <button class="world-btn is-active" id="worldLabelsToggle" type="button" aria-pressed="true">{% trans "Labels: on" %}</button>
+        <label class="world-range">
+          <span>{% trans "Speed" %}</span>
+          <input id="worldSpeed" type="range" min="0.1" max="5" step="0.1" value="1" aria-label="{% trans 'Simulation speed' %}">
+          <strong id="worldSpeedValue">1Г—</strong>
+        </label>
+      </div>
+    </div>
+  </div>
+
+  <div class="world-fallback" id="worldFallback">
+    <div class="container" style="padding-top:140px">
+      <div class="empty-state">
+        <h3>{% trans "3D is unavailable here" %}</h3>
+        <p>{% trans "Your browser or device doesn't support WebGL. The rest of NOVA вЂ” including AI Studio and the project catalog вЂ” is fully available." %}</p>
+        <a href="{% url 'core:home' %}" class="btn btn--primary">{% trans "Return to overview" %}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="space-hub" id="spaceHub" data-authenticated="{% if user.is_authenticated %}true{% else %}false{% endif %}" aria-labelledby="spaceHubTitle">
+  <div class="container">
+    <header class="space-hub-heading">
+      <span class="eyebrow">{% trans "Interactive science deck" %} / 02</span>
+      <h2 id="spaceHubTitle">{% trans "Explore the universe, layer by layer" %}</h2>
+      <p>{% trans "Compare worlds, follow real missions, inspect planetary layers, test your knowledge and take a guided tour." %}</p>
+    </header>
+
+    <div class="space-hub-status" id="hubStatus" role="status" aria-live="polite">
+      <span class="hub-spinner" aria-hidden="true"></span>
+      <span id="hubStatusText">{% trans "Preparing the science deckвЂ¦" %}</span>
+    </div>
+
+    <div class="empty-state" id="hubError" hidden>
+      <h3>{% trans "The exploration modules could not be loaded." %}</h3>
+      <button class="btn btn--primary" id="hubRetry" type="button">{% trans "Try again" %}</button>
+    </div>
+
+    <nav class="space-tabs" role="tablist" aria-label="{% trans 'Exploration modules' %}">
+      <button class="space-tab is-active" data-module="compare" role="tab" type="button" aria-selected="true" aria-controls="module-compare">{% trans "Comparison" %}</button>
+      <button class="space-tab" data-module="missions" role="tab" type="button" aria-selected="false" aria-controls="module-missions">{% trans "Missions" %}</button>
+      <button class="space-tab" data-module="explorer" role="tab" type="button" aria-selected="false" aria-controls="module-explorer" data-i18n="explorerTab">{% trans "3D Explorer" %}</button>
+      <button class="space-tab" data-module="quiz" role="tab" type="button" aria-selected="false" aria-controls="module-quiz">{% trans "Quiz" %}</button>
+      <button class="space-tab" data-module="tours" role="tab" type="button" aria-selected="false" aria-controls="module-tours">{% trans "Guided Tours" %}</button>
+    </nav>
+
+    <div class="space-panels">
+      <section class="space-panel is-active" id="module-compare" data-module-panel="compare" role="tabpanel">
+        <div class="module-head">
+          <div>
+            <span class="eyebrow">{% trans "Planet Comparison" %} / 01</span>
+            <h3>{% trans "Planet Comparison" %}</h3>
+            <p>{% trans "Choose two or three bodies and explore their measured properties side by side." %}</p>
+          </div>
+        </div>
+        <div class="glass compare-config">
+          <div class="compare-config-block">
+            <span class="module-label">{% trans "SELECTED BODIES" %}</span>
+            <div class="object-chips" id="compareChoices"></div>
+            <p class="module-note" id="compareCount" aria-live="polite"></p>
+          </div>
+          <div class="compare-config-block">
+            <span class="module-label">{% trans "COMPARE METRIC" %}</span>
+            <div class="segmented" id="compareMetrics"></div>
+          </div>
+        </div>
+        <div class="empty-state" id="compareEmpty" hidden>
+          <h3>{% trans "Select at least two bodies to build a comparison." %}</h3>
+          <p>{% trans "You can compare up to three bodies at once." %}</p>
+        </div>
+        <div class="compare-layout" id="compareContent" hidden>
+          <div class="glass compare-chart-card">
+            <div class="card-heading">
+              <h4>{% trans "Interactive measurement chart" %}</h4>
+              <span class="pill pill--blue" id="compareMetricName">{% trans "Diameter" %}</span>
+            </div>
+            <div class="compare-chart" id="compareChart"></div>
+            <p class="module-note">{% trans "Bars use a logarithmic scale so very different magnitudes remain readable." %}</p>
+            <p class="module-note" id="compareSunNote" hidden>{% trans "The Sun is the centre of this system, so it has no orbital period around it." %}</p>
+          </div>
+          <div class="glass compare-visual-card">
+            <div class="card-heading">
+              <h4>{% trans "Relative scale and scientific values" %}</h4>
+            </div>
+            <div class="compare-visual" id="compareVisual"></div>
+            <div class="compare-table" id="compareTable"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="space-panel" id="module-missions" data-module-panel="missions" role="tabpanel" hidden>
+        <div class="module-head">
+          <div>
+            <span class="eyebrow">{% trans "Space Missions" %} / 02</span>
+            <h3>{% trans "Space Missions" %}</h3>
+            <p>{% trans "Verified missions that transformed our understanding of the Solar System and beyond." %}</p>
+          </div>
+        </div>
+        <div class="glass mission-controls">
+          <label class="mission-search">
+            <span class="sr-only">{% trans "Search missions, targets or discoveries" %}</span>
+            <input id="missionSearch" type="search" autocomplete="off" placeholder="{% trans 'Search missions, targets or discoveries' %}">
+          </label>
+          <div>
+            <span class="module-label">{% trans "FILTER BY OBJECT" %}</span>
+            <div class="filter-row" id="missionFilters"></div>
+          </div>
+          <span class="mission-count" id="missionCount" aria-live="polite"></span>
+        </div>
+        <div class="module-loading" id="missionLoading">{% trans "Loading missionsвЂ¦" %}</div>
+        <div class="mission-grid" id="missionGrid"></div>
+        <div class="empty-state" id="missionEmpty" hidden>
+          <h3>{% trans "No missions match this filter." %}</h3>
+          <p>{% trans "Try another object or search term." %}</p>
+        </div>
+      </section>
+
+      <section class="space-panel" id="module-explorer" data-module-panel="explorer" role="tabpanel" hidden>
+        <div class="module-head">
+          <div>
+            <span class="eyebrow">{% trans "3D Planet Explorer" %} / 03</span>
+            <h3>{% trans "3D Planet Explorer" %}</h3>
+            <p data-i18n="explorerSubtitle">{% trans "Rotate a planet, zoom in and reveal the layers beneath its surface." %}</p>
+          </div>
+        </div>
+        <div class="explorer-layout">
+          <div class="glass explorer-stage">
+            <canvas id="explorerCanvas" tabindex="0" role="img" aria-label="{% trans 'Interactive 3D planet model' %}" data-i18n-aria="explorerCanvasAria"></canvas>
+            <div class="explorer-readout">
+              <span class="eyebrow" data-i18n="explorerLive">LIVE</span>
+              <strong id="explorerReadoutName">Earth</strong>
+              <span id="explorerReadoutType">ROCKY PLANET</span>
+            </div>
+            <div class="explorer-status" aria-hidden="true"><span></span><span>3D</span></div>
+            <div class="module-loading explorer-loading" id="explorerLoading" data-i18n="explorerLoading" hidden>{% trans "Loading planet surfaceвЂ¦" %}</div>
+            <div class="empty-state explorer-error" id="explorerError" hidden>
+              <h3 data-i18n="explorerError">{% trans "3D rendering is unavailable on this device." %}</h3>
+              <p data-i18n="explorerTextureError" hidden>{% trans "The planet surface could not be loaded. Check your connection and try again." %}</p>
+              <button class="btn btn--primary" id="explorerRetry" type="button" data-i18n="explorerRetry">{% trans "Retry" %}</button>
+            </div>
+            <p class="explorer-hint" data-i18n="explorerHint">{% trans "Drag to rotate В· scroll or pinch to zoom" %}</p>
+          </div>
+          <div class="glass explorer-console">
+            <div class="explorer-console-head">
+              <span class="module-label" data-i18n="explorerControls">CONTROLS</span>
+              <span class="explorer-mode" id="explorerMode">CROSS-SECTION</span>
+            </div>
+            <label class="explorer-field">
+              <span class="module-label" data-i18n="explorerSelectPlanet">{% trans "Planet" %}</span>
+              <select id="explorerPlanet"></select>
+            </label>
+            <div class="explorer-field">
+              <span class="module-label" data-i18n="explorerLayer">{% trans "LAYER" %}</span>
+              <div class="layer-list" id="explorerLayers"></div>
+            </div>
+            <div class="explorer-actions">
+              <button class="world-btn" id="explorerRotate" type="button" aria-pressed="false">{% trans "Auto-rotate" %}</button>
+              <button class="world-btn" id="explorerReset" type="button" data-i18n="explorerReset">{% trans "Reset view" %}</button>
+            </div>
+            <label class="explorer-zoom">
+              <span data-i18n="explorerZoom">{% trans "Zoom" %}</span>
+              <input id="explorerZoom" type="range" min="3" max="8" step="0.1" value="6" aria-label="{% trans 'Planet zoom level' %}" data-i18n-aria="explorerZoomLevel">
+            </label>
+            <section class="explorer-profile">
+              <div class="explorer-profile-head">
+                <span class="module-label" data-i18n="explorerProfileLabel">{% trans "Planet profile" %}</span>
+                <h4 id="explorerPlanetName">Earth</h4>
+                <span class="explorer-type" id="explorerPlanetType">ROCKY PLANET</span>
+              </div>
+              <dl class="explorer-stats" id="explorerStats"></dl>
+            </section>
+            <section class="explorer-info" id="explorerLayerInfo" aria-live="polite">
+              <span class="module-label" data-i18n="explorerLayerInfo">{% trans "LAYER INFORMATION" %}</span>
+              <h4>{% trans "Atmosphere" %}</h4>
+              <p>{% trans "A thin envelope of gases held by gravity. It regulates temperature, carries weather and, on some worlds, shields the surface from radiation." %}</p>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <section class="space-panel" id="module-quiz" data-module-panel="quiz" role="tabpanel" hidden>
+        <div class="module-head">
+          <div>
+            <span class="eyebrow">{% trans "Solar System Quiz" %} / 04</span>
+            <h3>{% trans "Solar System Quiz" %}</h3>
+            <p>{% trans "Five random questions from each difficulty. Explanations turn every answer into a learning moment." %}</p>
+          </div>
+        </div>
+        <div class="quiz-layout">
+          <div class="glass quiz-stage">
+            <div id="quizSetup">
+              <span class="module-label">{% trans "DIFFICULTY" %}</span>
+              <div class="segmented" id="quizDifficulties"></div>
+              <p class="module-note" id="quizChooseHint">{% trans "Choose a difficulty to begin." %}</p>
+              <button class="btn btn--primary" id="quizStart" type="button">{% trans "Start quiz" %}</button>
+              {% if not user.is_authenticated %}
+                <p class="quiz-signin-note">{% trans "This result is shown on this device only. Sign in to save it and earn XP." %} <a href="{% url 'accounts:login' %}">{% trans "Sign in to save results" %}</a></p>
+              {% endif %}
+            </div>
+            <div id="quizPlay" hidden>
+              <div class="quiz-progress-row">
+                <span class="module-label" id="quizProgress">{% trans "QUESTION" %} 1 / 5</span>
+                <span class="module-label" id="quizTimer">00:00</span>
+              </div>
+              <div class="progress-track"><div class="progress-fill" id="quizProgressFill" style="width:0%"></div></div>
+              <h4 id="quizQuestion"></h4>
+              <div class="quiz-options" id="quizOptions"></div>
+              <div class="quiz-feedback" id="quizFeedback" aria-live="polite" hidden></div>
+              <button class="btn btn--primary" id="quizNext" type="button" hidden>{% trans "Next question" %}</button>
+            </div>
+            <div id="quizResult" hidden aria-live="polite"></div>
+            <div class="empty-state" id="quizError" hidden>
+              <h3>{% trans "We could not save this attempt." %}</h3>
+              <p>{% trans "Your score is shown, but no result or XP was recorded." %}</p>
+              <button class="btn btn--primary" id="quizRetry" type="button">{% trans "Retry saving" %}</button>
+            </div>
+          </div>
+          <aside class="glass quiz-history">
+            <span class="module-label">{% trans "Your saved results" %}</span>
+            <div id="quizHistory" class="quiz-history-list" aria-live="polite">
+              <p class="module-note">{% trans "Loading saved resultsвЂ¦" %}</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="space-panel" id="module-tours" data-module-panel="tours" role="tabpanel" hidden>
+        <div class="module-head">
+          <div>
+            <span class="eyebrow">{% trans "Guided Space Tours" %} / 05</span>
+            <h3>{% trans "Guided Space Tours" %}</h3>
+            <p>{% trans "Travel from the Sun to Neptune with a scientific guide at every stop." %}</p>
+          </div>
+        </div>
+        <div class="tour-layout">
+          <aside class="glass tour-stops">
+            <span class="module-label">{% trans "TOUR STOPS" %}</span>
+            <div class="tour-stop-list" id="tourStops"></div>
+            <p class="module-note">{% trans "The 3D World camera follows each stop automatically." %}</p>
+          </aside>
+          <div class="glass tour-stage">
+            <div class="module-loading" id="tourLoading">{% trans "Preparing the routeвЂ¦" %}</div>
+            <div class="empty-state" id="tourEmpty" hidden>
+              <h3>{% trans "No tour stops are available right now." %}</h3>
+            </div>
+            <div id="tourContent" hidden>
+              <div class="tour-progress-row">
+                <span class="module-label" id="tourStep">{% trans "CURRENT STOP" %} 1 / 9</span>
+                <span class="module-label" id="tourAuto"></span>
+              </div>
+              <div class="progress-track"><div class="progress-fill" id="tourProgressFill" style="width:0%"></div></div>
+              <h4 id="tourTitle"></h4>
+              <div class="tour-section">
+                <span class="module-label">{% trans "SCIENTIFIC EXPLANATION" %}</span>
+                <p id="tourDescription"></p>
+              </div>
+              <div class="tour-fact">
+                <span class="module-label">{% trans "INTERESTING FACT" %}</span>
+                <p id="tourFact"></p>
+              </div>
+              <div class="tour-controls">
+                <button class="world-btn" id="tourPrevious" type="button">{% trans "Previous" %}</button>
+                <button class="world-btn" id="tourPause" type="button" aria-pressed="false">{% trans "Pause" %}</button>
+                <button class="world-btn is-active" id="tourNext" type="button">{% trans "Next stop" %}</button>
+              </div>
+            </div>
+            <div class="tour-complete" id="tourComplete" hidden>
+              <span class="pill pill--mint">{% trans "Tour complete" %}</span>
+              <h4>{% trans "Tour complete" %}</h4>
+              <p>{% trans "You travelled from the Sun to Neptune and revisited the eight planets. The camera is now at the edge of the planetary system." %}</p>
+              <button class="btn btn--primary" id="tourReplay" type="button">{% trans "Restart tour" %}</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</section>
+
+{{ space_content|json_script:"nova-space-content" }}
+{% endblock %}
+
+{% block scripts %}
+<script src="{% static 'js/three-world.js' %}?v=20261118b"></script>
+<script src="{% static 'js/world-modules.js' %}?v=20261206e"></script>
+{% endblock %}

@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block title %}{% trans "Activity log" %} — NOVA{% endblock %}
+
+{% block content %}
+<section class="section section--top-nav">
+  <div class="container container--narrow">
+    <div class="section-head">
+      <span class="eyebrow">{% trans "Your timeline" %}</span>
+      <h1>{% trans "Activity log" %}</h1>
+      <p>{% trans "A record of the meaningful actions you've taken on NOVA." %}</p>
+    </div>
+    <div class="card panel">
+      <div class="activity-list">
+        {% for activity in page %}
+          <div class="activity-item">
+            <span class="activity-dot">✦</span>
+            <div>
+              <strong>{% trans activity.title %}</strong>
+              <span>{{ activity.get_activity_type_display }}{% if activity.description %} · {% trans activity.description %}{% endif %}</span>
+            </div>
+            <time>{{ activity.created_at|date:"M d, H:i" }}</time>
+          </div>
+        {% empty %}
+          <p class="activity-empty">{% trans "No activity recorded yet." %}</p>
+        {% endfor %}
+      </div>
+      {% if page.has_other_pages %}
+        <nav class="pagination" aria-label="{% trans 'Activity pages' %}">
+          {% if page.has_previous %}<a href="?page={{ page.previous_page_number }}" aria-label="{% trans 'Previous page' %}">←</a>{% endif %}
+          <span class="is-active">{{ page.number }} / {{ page.paginator.num_pages }}</span>
+          {% if page.has_next %}<a href="?page={{ page.next_page_number }}" aria-label="{% trans 'Next page' %}">→</a>{% endif %}
+        </nav>
+      {% endif %}
+    </div>
+  </div>
+</section>
+{% endblock %}

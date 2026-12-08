@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block title %}{% trans "Create your account" %} — NOVA{% endblock %}
+
+{% block content %}
+<div class="auth-shell">
+  <div class="auth-panel">
+    <div class="auth-card">
+      {% include "partials/logo.html" with logo_id="register" %}
+      <span class="eyebrow">{% trans "Join NOVA" %}</span>
+      <h1>{% trans "Start building" %}<br><span class="text-gradient">{% trans "what's next." %}</span></h1>
+      <p>{% trans "Create your account to save conversations, publish projects and track your progress." %}</p>
+
+      <form method="post" novalidate>
+        {% csrf_token %}
+        {% if form.non_field_errors %}<div class="nonfield-errors" role="alert">{{ form.non_field_errors }}</div>{% endif %}
+        {% for field in form %}
+          <div class="form-field">
+            {{ field }}
+            <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+            {% if field.help_text %}<span class="form-help">{{ field.help_text }}</span>{% endif %}
+            {% if field.errors %}<div class="form-errors" id="{{ field.id_for_label }}-errors" role="alert">{{ field.errors }}</div>{% endif %}
+          </div>
+        {% endfor %}
+        <button class="btn btn--primary btn--lg btn--block" type="submit">{% trans "Create account" %} <span aria-hidden="true">↗</span></button>
+      </form>
+
+      <div class="auth-switch">{% trans "Already have an account?" %} <a href="{% url 'accounts:login' %}">{% trans "Sign in" %}</a></div>
+    </div>
+  </div>
+  <aside class="auth-art" aria-hidden="true">
+    <div class="ambient-glow ambient-glow--one" style="top:20%;left:30%"></div>
+    <span class="auth-art-index">NOVA / {% trans "MEMBER ACCESS" %}</span>
+    <div class="auth-art-content">
+      <blockquote>{% trans "“The best way to predict the future is to build a place for it.”" %}</blockquote>
+      <cite>{% trans "— NOVA MANIFESTO, 01" %}</cite>
+    </div>
+  </aside>
+</div>
+{% endblock %}

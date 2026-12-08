@@ -1,0 +1,103 @@
+{% extends "english/base.html" %}
+{% load i18n %}
+{% load content_i18n %}
+
+{% block english_title %}{% trans "Placement Result" %}{% endblock %}
+{% block english_heading %}{% trans "Your placement estimate" %}{% endblock %}
+{% block english_lede %}{% trans "A snapshot of your adaptive placement result based on server-checked answers." %}{% endblock %}
+
+{% block english_content %}
+  <nav class="english-breadcrumb" aria-label="{% trans 'Breadcrumb' %}">
+    <a href="{% url 'english:placement' %}">{% trans "Placement" %}</a><span>/</span><span>{% trans "Result" %}</span>
+  </nav>
+
+  <section class="english-card english-level-hero">
+    <div>
+      <span class="english-label">{% trans "Estimated level" %}</span>
+      <h2 class="english-level-badge">{{ estimated_level }}</h2>
+      <p class="english-muted">{% trans "This is an original NOVA estimate, not an official CEFR certificate." %}</p>
+    </div>
+    <strong class="english-big-number">{{ score }}%</strong>
+    <div class="english-progress english-progress--large" role="img" aria-label="{% trans 'Placement score' %}">
+      <span style="width: {{ score }}%"></span>
+    </div>
+  </section>
+
+  <div class="english-overview" style="margin-top: 24px;">
+    <article class="english-card english-stat-tile">
+      <span class="english-label">{% trans "Correct answers" %}</span>
+      <strong class="english-big-number">{{ correct_count }}</strong>
+      <p class="english-muted">{% trans "out of" %} {{ answered_count }}</p>
+    </article>
+    <article class="english-card english-stat-tile">
+      <span class="english-label">{% trans "Score" %}</span>
+      <strong class="english-big-number">{{ score }}</strong>
+      <p class="english-muted">/ {{ session.max_score|default:100 }}</p>
+    </article>
+    <article class="english-card english-stat-tile">
+      <span class="english-label">{% trans "Completed" %}</span>
+      <strong class="english-big-number">{{ session.completed_at|date:"d M" }}</strong>
+      <p class="english-muted">{{ session.completed_at|date:"Y H:i" }}</p>
+    </article>
+    <article class="english-card english-stat-tile">
+      <span class="english-label">{% trans "Session" %}</span>
+      <strong class="english-big-number">#{{ session.id }}</strong>
+      <p class="english-muted">{% trans "adaptive estimate" %}</p>
+    </article>
+  </div>
+
+  <section class="english-section">
+    <div class="english-section__head">
+      <div>
+        <span class="english-label">{% trans "Breakdown" %}</span>
+        <h2>{% trans "Skill scores" %}</h2>
+      </div>
+    </div>
+    <div class="english-card">
+      {% if skill_scores %}
+        <div class="english-course-list">
+          {% for key, values in skill_scores.items %}
+            <div class="english-course-row">
+              <div class="english-course-row__head">
+                <div>
+                  <strong>
+                    {% for skill_key, skill_info in skills.items %}
+                      {% if skill_key == key %}{{ skill_info|content_display:"label" }}{% endif %}
+                    {% endfor %}
+                    {% if not skills %}{{ key|title }}{% endif %}
+                  </strong>
+                  <span>{{ values.correct|default:0 }} / {{ values.total|default:0 }} {% trans "correct" %}</span>
+                </div>
+                <span class="english-percent">{% widthratio values.correct|default:0 values.total|default:0 100 %}%</span>
+              </div>
+              <div class="english-progress"><span style="width: {% widthratio values.correct|default:0 values.total|default:0 100 %}%"></span></div>
+            </div>
+          {% endfor %}
+        </div>
+      {% else %}
+        <p class="english-muted">{% trans "No skill breakdown was recorded for this session." %}</p>
+      {% endif %}
+    </div>
+  </section>
+
+  {% if limitations_uz %}
+    <section class="english-section">
+      <div class="english-section__head">
+        <div>
+          <span class="english-label">{% trans "Limits" %}</span>
+          <h2>{% trans "How to read this result" %}</h2>
+        </div>
+      </div>
+      <div class="english-card english-prose">
+        <ul class="english-checklist">
+          {% for item in limitations_uz|content_list %}<li>{{ item }}</li>{% endfor %}
+        </ul>
+      </div>
+    </section>
+  {% endif %}
+
+  <div class="english-vocab-task__actions" style="margin-top: 24px;">
+    <a class="btn btn--primary" href="{% url 'english:placement' %}">{% trans "Back to placement" %}</a>
+    <a class="btn btn--ghost" href="{% url 'english:dashboard' %}">{% trans "Back to dashboard" %}</a>
+  </div>
+{% endblock %}

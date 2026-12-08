@@ -1,0 +1,169 @@
+{% extends "english/base.html" %}
+{% load i18n %}
+
+{% block english_title %}{% trans "English Dashboard" %}{% endblock %}
+{% block english_heading %}{% trans "Your English learning dashboard" %}{% endblock %}
+{% block english_lede %}{% trans "See exactly where you are, what you finished today and which lesson comes next." %}{% endblock %}
+
+{% block english_content %}
+  <section class="english-overview">
+    <article class="english-card english-level-card">
+      <div class="english-card__top">
+        <span class="english-label">{% trans "Current level" %}</span>
+        <span class="english-level-badge">{{ current_level }}</span>
+      </div>
+      <h2>{{ current_level_info.name_display }}</h2>
+      <p class="english-muted">{{ current_level_info.description_display }}</p>
+      <div class="english-progress" role="img" aria-label="{% trans 'Overall curriculum progress' %}">
+        <span style="width: {% widthratio completed_lessons total_lessons 100 %}%"></span>
+      </div>
+      <p class="english-stat-caption">{{ completed_lessons }} / {{ total_lessons }} {% trans "lessons completed" %}</p>
+      {% if continue_lesson %}
+        <a class="btn btn--primary english-continue" href="{% url 'english:lesson_detail' lesson_id=continue_lesson.id %}">
+          {% trans "Continue Learning" %} <span aria-hidden="true">→</span>
+        </a>
+        <p class="english-next-title">{{ continue_lesson.title_display }}</p>
+      {% else %}
+        <p class="english-success-note">{% trans "Every lesson is complete. Amazing work!" %}</p>
+      {% endif %}
+    </article>
+
+    <article class="english-card english-goal-card">
+      <div class="english-card__top">
+        <span class="english-label">{% trans "Daily goal" %}</span>
+        <span class="english-pill {% if daily.goal_met %}english-pill--mint{% endif %}">
+          {% if daily.goal_met %}{% trans "Complete" %}{% else %}{{ daily.completed }} / {{ daily.goal }}{% endif %}
+        </span>
+      </div>
+      <div class="english-goal-ring" style="--goal: {{ daily.goal_percent }}%">
+        <span>{{ daily.goal_percent }}%</span>
+      </div>
+      <p class="english-muted">{% trans "Finish five focused tasks today to protect your streak." %}</p>
+      <a class="english-text-link" href="{% url 'english:daily' %}">{% trans "Open daily practice" %} →</a>
+    </article>
+
+    <article class="english-card english-streak-card">
+      <div class="english-card__top">
+        <span class="english-label">{% trans "Daily streak" %}</span>
+        <span class="english-streak-icon" aria-hidden="true">◆</span>
+      </div>
+      <strong class="english-big-number">{{ profile.streak }}</strong>
+      <p class="english-muted">{% trans "consecutive study days" %}</p>
+      <p class="english-stat-caption">{% trans "Longest streak" %}: {{ profile.longest_streak }}</p>
+    </article>
+
+    <article class="english-card english-vocab-card">
+      <div class="english-card__top">
+        <span class="english-label">{% trans "Vocabulary progress" %}</span>
+        <span class="english-pill english-pill--blue">{{ vocabulary.total_tracked }}</span>
+      </div>
+      <strong class="english-big-number">{{ vocabulary.counts.learned }}</strong>
+      <p class="english-muted">{% trans "words learned" %} · {{ vocabulary.catalog_total }} {% trans "in catalog" %}</p>
+      <div class="english-split-bar" aria-hidden="true">
+        <span class="is-learned" style="width: {% widthratio vocabulary.counts.learned vocabulary.catalog_total 100 %}%"></span>
+        <span class="is-learning" style="width: {% widthratio vocabulary.counts.learning vocabulary.catalog_total 100 %}%"></span>
+        <span class="is-difficult" style="width: {% widthratio vocabulary.counts.difficult vocabulary.catalog_total 100 %}%"></span>
+      </div>
+      {% if vocabulary.due %}<p class="english-due-note">{{ vocabulary.due }} {% trans "words due for review" %}</p>{% endif %}
+    </article>
+  </section>
+
+  <section class="english-section">
+    <div class="english-section__head">
+      <div>
+        <span class="english-label">{% trans "This week" %}</span>
+        <h2>{% trans "Weekly learning statistics" %}</h2>
+      </div>
+      <a class="english-text-link" href="{% url 'english:daily' %}">{% trans "Daily plan" %} →</a>
+    </div>
+    <div class="english-card">
+      <div class="english-week-chart">
+        {% for day in weekly %}
+          <div class="english-week-day {% if forloop.last %}is-today{% endif %}">
+            <div class="english-week-bar-wrap">
+              <div class="english-week-bar" style="height: {{ day.completed|default:0 }}px"></div>
+            </div>
+            <span class="english-week-label">{{ day.label }}</span>
+            <strong>{{ day.completed }}</strong>
+            <small>{{ day.xp }} XP</small>
+          </div>
+        {% endfor %}
+      </div>
+      <div class="english-week-summary">
+        <span>{% trans "Daily accuracy" %}: <strong>{{ daily.accuracy }}%</strong></span>
+        <span>{% trans "Correct answers today" %}: <strong>{{ daily.correct }}</strong></span>
+        <span>{% trans "Daily XP earned" %}: <strong>{{ daily.xp }}</strong></span>
+      </div>
+    </div>
+  </section>
+
+  <div class="english-two-col">
+    <section class="english-section">
+      <div class="english-section__head">
+        <div>
+          <span class="english-label">{% trans "Courses" %}</span>
+          <h2>{% trans "Course progress" %}</h2>
+        </div>
+        <a class="english-text-link" href="{% url 'english:curriculum' %}">{% trans "Full curriculum" %} →</a>
+      </div>
+      <div class="english-course-list">
+        {% for course in courses %}
+          <a class="english-course-row" href="{% url 'english:course_detail' course_id=course.id %}">
+            <div class="english-course-row__head">
+              <div>
+                <strong>{{ course.title_display }}</strong>
+                <span>{{ course.level }} · {{ course.level_name }}</span>
+              </div>
+              <span class="english-percent">{{ course.percent }}%</span>
+            </div>
+            <div class="english-progress"><span style="width: {{ course.percent }}%"></span></div>
+            <small>{{ course.done }} / {{ course.total }} {% trans "lessons" %}</small>
+          </a>
+        {% endfor %}
+      </div>
+    </section>
+
+    <div class="english-stack">
+      <section class="english-card english-compact-card">
+        <span class="english-label">{% trans "Quiz scores" %}</span>
+        <h3>{% trans "Best recent results" %}</h3>
+        {% if quiz_scores %}
+          <ul class="english-score-list">
+            {% for score in quiz_scores %}
+              <li>
+                <span>{{ score.title|truncatechars:64 }}</span>
+                <strong>{{ score.score }}</strong>
+              </li>
+            {% endfor %}
+          </ul>
+        {% else %}
+          <p class="english-muted">{% trans "No scored exercises yet. Your best results will appear here." %}</p>
+        {% endif %}
+      </section>
+
+      <section class="english-card english-compact-card">
+        <span class="english-label">{% trans "Badges" %}</span>
+        <h3>{% trans "Recent achievements" %}</h3>
+        {% if achievements %}
+          <div class="english-badge-list">
+            {% for award in achievements %}
+              <span class="english-badge-chip">{{ award.achievement.display_name }}</span>
+            {% endfor %}
+          </div>
+        {% else %}
+          <p class="english-muted">{% trans "Complete a lesson to start earning English badges." %}</p>
+        {% endif %}
+      </section>
+
+      <section class="english-card english-compact-card">
+        <span class="english-label">{% trans "Skill coverage" %}</span>
+        <h3>{% trans "Curriculum lessons" %}</h3>
+        <div class="english-skill-cloud">
+          {% for skill, count in skill_counts.lessons.items %}
+            <span>{{ skill }} <strong>{{ count }}</strong></span>
+          {% endfor %}
+        </div>
+      </section>
+    </div>
+  </div>
+{% endblock %}

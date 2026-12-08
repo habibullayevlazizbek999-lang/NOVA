@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block title %}{% trans "Sign in" %} — NOVA{% endblock %}
+
+{% block content %}
+<div class="auth-shell">
+  <div class="auth-panel">
+    <div class="auth-card">
+      {% include "partials/logo.html" with logo_id="login" %}
+      <span class="eyebrow">{% trans "Welcome back" %}</span>
+      <h1>{% trans "Pick up where" %}<br><span class="text-gradient">{% trans "you left off." %}</span></h1>
+      <p>{% trans "Sign in to return to your dashboard, conversations and projects." %}</p>
+
+      <form method="post" novalidate>
+        {% csrf_token %}
+        <input type="hidden" name="next" value="{{ request.GET.next }}">
+        {% if form.non_field_errors %}<div class="nonfield-errors" role="alert">{{ form.non_field_errors }}</div>{% endif %}
+        {% for field in form %}
+          <div class="form-field">
+            {{ field }}
+            <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+            {% if field.errors %}<div class="form-errors" id="{{ field.id_for_label }}-errors" role="alert">{{ field.errors }}</div>{% endif %}
+          </div>
+        {% endfor %}
+        <button class="btn btn--primary btn--lg btn--block" type="submit">{% trans "Sign in" %} <span aria-hidden="true">→</span></button>
+      </form>
+
+      <div class="auth-switch"><a href="{% url 'accounts:password_reset' %}">{% trans "Forgot your password?" %}</a></div>
+      <div class="auth-switch">{% trans "New to NOVA?" %} <a href="{% url 'accounts:register' %}">{% trans "Create an account" %}</a></div>
+    </div>
+  </div>
+  <aside class="auth-art" aria-hidden="true">
+    <span class="auth-art-index">NOVA / {% trans "SECURE SESSION" %}</span>
+    <div class="auth-art-content">
+      <blockquote>{% trans "“Intelligence is not a destination. It's a workspace.”" %}</blockquote>
+      <cite>{% trans "— NOVA MANIFESTO, 02" %}</cite>
+    </div>
+  </aside>
+</div>
+{% endblock %}

@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block title %}{% trans "Settings" %} — NOVA{% endblock %}
+
+{% block content %}
+<section class="section section--top-nav">
+  <div class="container form-page">
+    <div class="card form-card">
+      <span class="eyebrow">{% trans "Account settings" %}</span>
+      <h1>{% trans "Refine your profile" %}</h1>
+      <p>{% trans "This information is visible to other explorers across NOVA." %}</p>
+
+      <form method="post" enctype="multipart/form-data" novalidate>
+        {% csrf_token %}
+        {% if user_form.non_field_errors or profile_form.non_field_errors %}
+          <div class="nonfield-errors" role="alert">{{ user_form.non_field_errors }}{{ profile_form.non_field_errors }}</div>
+        {% endif %}
+        <div class="form-grid">
+          {% for field in user_form %}
+            <div class="form-field">
+              {{ field }}
+              <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+              {% if field.errors %}<div class="form-errors" id="{{ field.id_for_label }}-errors" role="alert">{{ field.errors }}</div>{% endif %}
+            </div>
+          {% endfor %}
+          <div class="form-field form-field--full">
+            {{ profile_form.headline }}
+            <label for="{{ profile_form.headline.id_for_label }}">{% trans "Headline" %}</label>
+            {% if profile_form.headline.errors %}<div class="form-errors" role="alert">{{ profile_form.headline.errors }}</div>{% endif %}
+          </div>
+          <div class="form-field form-field--full">
+            {{ profile_form.bio }}
+            <label for="{{ profile_form.bio.id_for_label }}">{% trans "About you" %}</label>
+            {% if profile_form.bio.errors %}<div class="form-errors" role="alert">{{ profile_form.bio.errors }}</div>{% endif %}
+          </div>
+          <div class="form-field">
+            {{ profile_form.location }}
+            <label for="{{ profile_form.location.id_for_label }}">{% trans "Location" %}</label>
+            {% if profile_form.location.errors %}<div class="form-errors" role="alert">{{ profile_form.location.errors }}</div>{% endif %}
+          </div>
+          <div class="form-field">
+            {{ profile_form.website }}
+            <label for="{{ profile_form.website.id_for_label }}">{% trans "Website" %}</label>
+            {% if profile_form.website.errors %}<div class="form-errors" role="alert">{{ profile_form.website.errors }}</div>{% endif %}
+          </div>
+          <div class="form-field form-field--full">
+            <label for="{{ profile_form.avatar.id_for_label }}" class="muted" style="position:static;padding:0;background:none;font-size:.8rem;text-transform:none;letter-spacing:0">{% trans "Avatar" %}</label>
+            <div style="margin-top:8px">{{ profile_form.avatar }}</div>
+            {% if profile_form.avatar.errors %}<div class="form-errors" role="alert">{{ profile_form.avatar.errors }}</div>{% endif %}
+          </div>
+        </div>
+        <div class="form-actions">
+          <button class="btn btn--primary btn--lg" type="submit">{% trans "Save changes" %} <span aria-hidden="true">↗</span></button>
+          <a class="btn btn--ghost btn--lg" href="{% url 'accounts:profile' username=request.user.username %}">{% trans "Cancel" %}</a>
+          <a class="btn btn--subtle btn--lg" href="{% url 'accounts:password_change' %}">{% trans "Change password" %}</a>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+{% endblock %}

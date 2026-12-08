@@ -1,0 +1,80 @@
+{% extends "english/base.html" %}
+{% load i18n %}
+{% load content_i18n %}
+
+{% block english_title %}{{ section.title_display }}{% endblock %}
+{% block english_heading %}{{ section.title_display }}{% endblock %}
+{% block english_lede %}{{ section.description_display }}{% endblock %}
+
+{% block english_content %}
+  <nav class="english-breadcrumb" aria-label="{% trans 'Breadcrumb' %}">
+    <a href="{% if area == 'ielts' %}{% url 'english:ielts' %}{% else %}{% url 'english:cefr' %}{% endif %}">
+      {% if area == 'ielts' %}IELTS{% else %}CEFR{% endif %}
+    </a>
+    <span>/</span><span>{{ section.title_display }}</span>
+  </nav>
+
+  <div class="english-exam-items">
+    {% for item in items %}
+      <section class="english-card english-exam-item">
+        {% if item.kind == 'exercise' %}
+          {% if item.view %}{% include "english/partials/exercise.html" with exercise=item.view number=forloop.counter %}{% endif %}
+
+        {% elif item.kind == 'passage' %}
+          <span class="english-label">{% trans "Reading passage" %}</span>
+          <h2>{{ item.data.title_display }}</h2>
+          <p class="english-source-body">{{ item.data.text|content_text }}</p>
+          <small>{{ item.data.word_count }} {% trans "words" %}</small>
+          <ul class="english-checklist">
+            {% for question in item.data.questions %}<li>{{ question.prompt|content_text }}</li>{% endfor %}
+          </ul>
+
+        {% elif item.kind == 'script' %}
+          <span class="english-label">{% trans "Listening script" %}</span>
+          <h2>{{ item.data.title_display }}</h2>
+          {% with tts_id=forloop.counter|stringformat:"s" %}
+            {{ item.data.tts_text|json_script:tts_id }}
+          {% endwith %}
+          <button class="english-audio-btn" type="button" data-tts-target="{{ forloop.counter }}"><span aria-hidden="true">▶</span> {% trans "Play audio" %}</button>
+          <details class="english-details"><summary>{% trans "Show transcript" %}</summary><p>{{ item.data.transcript|content_text }}</p></details>
+
+        {% elif item.kind == 'writing_prompt' or item.kind == 'speaking_prompt' %}
+          <span class="english-label">{% if item.kind == 'writing_prompt' %}{% trans "Writing task" %}{% else %}{% trans "Speaking task" %}{% endif %}</span>
+          <h2>{{ item.data.prompt|content_text }}</h2>
+          <p class="english-exercise__uz">{{ item.data|content_display:"prompt" }}</p>
+          <details class="english-details" open>
+            <summary>{% trans "Model answer and checklist" %}</summary>
+            <p><strong>{% trans "Model answer" %}:</strong> {{ item.data.model_answer|content_text }}</p>
+            <p><strong>{% trans "Uzbek guidance" as guidance_label %}{{ guidance_label|content_text }}:</strong> {{ item.data|content_display:"guidance" }}</p>
+            <ul class="english-checklist">{% for point in item.data.checklist|content_list %}<li>{{ point }}</li>{% endfor %}</ul>
+          </details>
+
+        {% elif item.kind == 'task' %}
+          <span class="english-label">{% trans "Practice task" %}</span>
+          <h2>{% if current_language == 'uz' %}{{ item|content_display:"prompt" }}{% else %}{{ item.prompt|content_text }}{% endif %}</h2>
+          <details class="english-details">
+            <summary>{% trans "Model answer and checklist" %}</summary>
+            <p><strong>{% trans "Model answer" %}:</strong> {{ item.model_answer|content_text }}</p>
+            <ul class="english-checklist">{% for point in item.checklist|content_list %}<li>{{ point }}</li>{% endfor %}</ul>
+          </details>
+
+        {% elif item.kind == 'lesson' %}
+          <span class="english-label">{% trans "Lesson" %}</span>
+          <h2>{{ item.data.title_display }}</h2>
+          <p class="english-muted">{{ item.data.skill_display }} · {{ item.data.level }}</p>
+          <a class="btn btn--ghost btn--sm" href="{% url 'english:lesson_detail' lesson_id=item.data.id %}">{% trans "Open lesson" %} →</a>
+
+        {% elif item.kind == 'mock_test' %}
+          <span class="english-label">{% trans "Mock test" %}</span>
+          <h2>{{ item.data.title_display }}</h2>
+          <a class="btn btn--ghost btn--sm" href="{% url 'english:mock_test_detail' mock_id=item.data.id %}">{% trans "Open test" %} →</a>
+        {% endif %}
+      </section>
+    {% endfor %}
+  </div>
+
+  <section class="english-card english-note-card">
+    <h3>{% trans "Honest assessment" %}</h3>
+    <p>{% trans "Objective answers are validated by NOVA's server. Writing and speaking tasks show a model answer and checklist for your own review; there is no automated AI scoring." %}</p>
+  </section>
+{% endblock %}

@@ -1,0 +1,100 @@
+{% extends "english/base.html" %}
+{% load i18n %}
+{% load content_i18n %}
+
+{% block english_title %}{% trans "English Vocabulary" %}{% endblock %}
+{% block english_heading %}{% trans "Vocabulary trainer" %}{% endblock %}
+{% block english_lede %}{% trans "Learn words by category, hear their pronunciation in the browser, review them with spaced repetition and track learned, learning and difficult states." %}{% endblock %}
+
+{% block english_content %}
+  <section class="english-vocab-summary">
+    <div class="english-card english-stat-tile"><span class="english-label">{% trans "Tracked words" %}</span><strong class="english-big-number">{{ summary.total_tracked }}</strong><p class="english-muted">{% trans "of" %} {{ summary.catalog_total }} {% trans "catalog words" %}</p></div>
+    <div class="english-card english-stat-tile"><span class="english-label">{% trans "Learned" %}</span><strong class="english-big-number">{{ summary.counts.learned }}</strong></div>
+    <div class="english-card english-stat-tile"><span class="english-label">{% trans "Learning" %}</span><strong class="english-big-number">{{ summary.counts.learning }}</strong></div>
+    <div class="english-card english-stat-tile"><span class="english-label">{% trans "Difficult" %}</span><strong class="english-big-number">{{ summary.counts.difficult }}</strong></div>
+    <div class="english-card english-stat-tile"><span class="english-label">{% trans "Due today" %}</span><strong class="english-big-number">{{ summary.due }}</strong></div>
+    {% if summary.accuracy is not None %}<div class="english-card english-stat-tile"><span class="english-label">{% trans "Review accuracy" %}</span><strong class="english-big-number">{{ summary.accuracy }}%</strong></div>{% endif %}
+  </section>
+
+  <section class="english-card english-flashcard-area" data-flashcard-deck>
+    <div class="english-card__top">
+      <div>
+        <span class="english-label">{% trans "Flashcards" %}</span>
+        <h2>{% trans "Active recall practice" %}</h2>
+      </div>
+      <span class="english-pill">{{ words|length }} {% trans "cards" %}</span>
+    </div>
+    <p class="english-muted">{% trans "Tap a card to reveal the translation. Then mark how well you remembered it." %}</p>
+    <div class="english-flashcard" data-flashcard tabindex="0" role="button" aria-label="{% trans 'Flip card' %}">
+      <div class="english-flashcard__inner">
+        <div class="english-flashcard__face is-front">
+          <strong data-flashcard-word>{{ words.0.word|default:"—" }}</strong>
+          <span data-flashcard-pronunciation>{{ words.0.pronunciation|default:"" }}</span>
+        </div>
+        <div class="english-flashcard__face is-back">
+          <strong data-flashcard-translation>{{ words.0|vocab_gloss|default:"—" }}</strong>
+          <span>{{ words.0.example|default:"" }}</span>
+        </div>
+      </div>
+    </div>
+    <div class="english-flashcard__controls">
+      <button class="english-link-button" type="button" data-flip-card>{% trans "Flip card" %}</button>
+      <button class="english-link-button" type="button" data-prev-card>← {% trans "Previous" %}</button>
+      <button class="english-link-button" type="button" data-next-card>{% trans "Next" %} →</button>
+      <button class="english-audio-btn" type="button" data-speak-word data-text="{{ words.0.word|default:'' }}"><span aria-hidden="true">▶</span> {% trans "Pronounce" %}</button>
+    </div>
+  </section>
+
+  <section class="english-section">
+    <div class="english-section__head">
+      <div>
+        <span class="english-label">{% trans "Categories" %}</span>
+        <h2>{% trans "Browse word collections" %}</h2>
+      </div>
+      <a class="english-text-link" href="{% url 'english:daily' %}">{% trans "Today's vocabulary quiz" %} →</a>
+    </div>
+    <div class="english-category-grid">
+      <a class="english-category-chip {% if not selected_category %}is-active{% endif %}" href="{% url 'english:vocabulary' %}">
+        <strong>{% trans "All words" %}</strong><span>{{ summary.catalog_total }}</span>
+      </a>
+      {% for category in categories %}
+        <a class="english-category-chip {% if selected_category.id == category.id %}is-active{% endif %}" href="{% url 'english:vocabulary' %}?category={{ category.id }}">
+          <strong>{{ category.title_display }}</strong><span>{{ category.word_count }}</span>
+        </a>
+      {% endfor %}
+    </div>
+    {% if selected_category %}<p class="english-muted english-filter-note">{{ selected_category.description_display }}</p>{% endif %}
+  </section>
+
+  <section class="english-word-grid">
+    {% for word in words %}
+      <article class="english-card english-word-card" data-word-card data-word-id="{{ word.id }}" data-word="{{ word.word }}" data-pronunciation="{{ word.pronunciation }}" data-translation="{{ word|vocab_gloss }}" data-example="{{ word.example }}">
+        <div class="english-word-card__head">
+          <div>
+            <span class="english-label">{{ word.level }} · {{ word.part_of_speech }}</span>
+            <h3>{{ word.word }}</h3>
+            <span class="english-pronunciation">{{ word.pronunciation }}</span>
+          </div>
+          <button class="english-audio-btn" type="button" data-speak-word data-text="{{ word.word }}" aria-label="{% trans 'Pronounce' %} {{ word.word }}">▶</button>
+        </div>
+        <p class="english-word-translation">{{ word|vocab_gloss }}</p>
+        <p class="english-word-example">{{ word.example }}</p>
+        <p class="english-muted">{{ word|vocab_example }}</p>
+        <div class="english-word-card__status">
+          <span class="english-status-label {% if word.state %}{{ word.state.status }}{% else %}not-started{% endif %}">{{ word.status_display }}</span>
+          {% if word.state and word.state.due_date %}<small>{% trans "Due" %}: {{ word.state.due_date }}</small>{% endif %}
+        </div>
+        <div class="english-word-actions">
+          {% for choice in status_choices %}
+            <button class="english-status-btn {% if word.state and word.state.status == choice.value %}is-active{% endif %}" type="button" data-vocab-status data-word-id="{{ word.id }}" data-status="{{ choice.value }}">{{ choice.label }}</button>
+          {% endfor %}
+        </div>
+        <div class="english-word-review">
+          <button class="english-link-button" type="button" data-vocab-review data-word-id="{{ word.id }}" data-correct="true">✓ {% trans "Remembered" %}</button>
+          <button class="english-link-button" type="button" data-vocab-review data-word-id="{{ word.id }}" data-correct="false">↻ {% trans "Review again" %}</button>
+        </div>
+        <p class="english-feedback" data-feedback aria-live="polite"></p>
+      </article>
+    {% endfor %}
+  </section>
+{% endblock %}
