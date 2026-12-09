@@ -165,15 +165,65 @@ last cached copy is served with `stale: true`, otherwise an empty fallback with
 
 ## Database & production notes
 
-- SQLite is used when `DATABASE_URL` is empty. Set a PostgreSQL URL in `.env`
-  and install `psycopg2-binary` to switch with no code changes.
+- SQLite is used when `DATABASE_URL` is empty. Set a PostgreSQL `DATABASE_URL`
+  in the environment to switch with no code changes (`psycopg[binary]` is included
+  in `requirements.txt`).
 - In production set `DEBUG=False`, a strong `SECRET_KEY`, correct
-  `ALLOWED_HOSTS`, and terminate HTTPS (HSTS/secure cookies are enabled
-  automatically when `DEBUG=False`). Run `python manage.py collectstatic`.
-- Generate covers/avatars through Django media storage; use object storage in
-  production by adjusting `STORAGES`.
+  `ALLOWED_HOSTS`, and `CSRF_TRUSTED_ORIGINS`. Terminate HTTPS (HSTS/secure cookies
+  and SSL redirect are enabled automatically when `DEBUG=False`).
+- Static files are served with WhiteNoise (`whitenoise.middleware.WhiteNoiseMiddleware`
+  + `CompressedStaticFilesStorage`). Run `python manage.py collectstatic --noinput`
+  during build/deploy.
+- Media uploads currently use local filesystem storage (`MEDIA_ROOT`/`MEDIA_URL`).
+  For Render or other ephemeral filesystems, use persistent object storage and
+  adjust `STORAGES["default"]` before relying on user uploads in production.
 - Three.js and GSAP are vendored in `static/vendor/` so the experience does not
-  depend on a CDN at runtime. Fonts load from Google Fonts with system fallbacks.
+  depend on a CDN at runtime.
+
+### Render deployment (recommended)
+
+This repository includes a `render.yaml` blueprint and is configured for a
+Gunicorn + WhiteNoise + PostgreSQL setup.
+
+**Render service settings**
+- Runtime: Python 3.11+
+- Build command:
+  ```bash
+  pip install -r requirements.txt && python manage.py collectstatic --noinput
+  ```
+- Start command:
+  ```bash
+  gunicorn config.wsgi:application --bind 0.0.0.0:$PORT
+  ```
+
+**Separate migration step (controlled; do not run in Build)**
+- Exact command:
+  ```bash
+  python manage.py migrate --noinput
+  ```
+- When to run: after the build/deploy environment has the correct production env vars
+  (especially `DATABASE_URL` and `SECRET_KEY`) and before/at first release traffic.
+  Run it manually as a controlled one-off step (Render Shell/one-off job) for the
+  same release. Do not run migrations automatically inside the Build Command.
+
+**Required environment variables (Render Dashboard / Blueprint)**
+- `SECRET_KEY` = strong random value (Render can generate)
+- `DEBUG` = `False`
+- `ALLOWED_HOSTS` = your Render host (example: `your-service.onrender.com`)
+- `CSRF_TRUSTED_ORIGINS` = full HTTPS origin (example: `https://your-service.onrender.com`)
+- `DATABASE_URL` = Render PostgreSQL connection string
+
+**Optional environment variables**
+- `AI_API_KEY`, `AI_BASE_URL`, `AI_MODEL`, `AI_MAX_TOKENS`, `AI_TIMEOUT` (AI Studio)
+- `SITE_URL` = `https://your-domain` (canonical URLs/sitemap/robots)
+
+**Notes**
+- Do not commit `.env` or real secrets.
+- Do not run `seed_demo` on public/production deployments.
+- Media uploads use the current local filesystem storage backend (`MEDIA_ROOT`/`media`).
+  Render's ephemeral filesystem does not guarantee persistent media files across
+  deploys/restarts; use persistent object storage before relying on production uploads.
+- After deploy and migration, verify `/health` and main pages before announcing.
 
 ### Production deployment checklist
 
@@ -181,12 +231,12 @@ last cached copy is served with `stale: true`, otherwise an empty fallback with
   manager/environment. Never commit `.env`.
 - Do not use local demo credentials in production. If demo data was ever seeded
   on a public environment, remove those demo accounts before going live.
-- Set `DEBUG=False`, the real `ALLOWED_HOSTS`, and `SITE_URL=https://your-domain`
-  (canonical origin for canonical links, hreflang, `robots.txt`, and the sitemap).
-  The reverse proxy must forward `X-Forwarded-Proto: https`; HSTS, secure cookies,
+- Set `DEBUG=False`, the real `ALLOWED_HOSTS`, `CSRF_TRUSTED_ORIGINS`, and
+  `SITE_URL=https://your-domain` (canonical origin for canonical links, hreflang,
+  `robots.txt`, and the sitemap).
+- The reverse proxy must forward `X-Forwarded-Proto: https`; HSTS, secure cookies,
   and SSL redirect are enabled automatically when `DEBUG=False`.
-- Run `python manage.py migrate` and `python manage.py collectstatic`, then serve
-  with a WSGI server (for example Gunicorn) behind TLS.
+- Run `collectstatic` during build. Run migrations as a separate controlled step (`python manage.py migrate --noinput`) before serving new release traffic. Serve with Gunicorn.
 - Use a shared cache backend for multi-worker rate limiting; Django's default
   local-memory cache is suitable for development only.
 - Operational endpoints are language-neutral: `GET /health` (or `/health/`) is an
