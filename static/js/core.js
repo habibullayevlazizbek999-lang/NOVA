@@ -270,6 +270,28 @@
     });
   }
 
+  function initPasswordToggles() {
+    document.querySelectorAll('.form-field input[type="password"]').forEach((input) => {
+      const field = input.closest('.form-field');
+      if (!field || field.querySelector('.password-toggle')) return;
+      input.classList.add('has-password-toggle');
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'password-toggle';
+      btn.setAttribute('aria-label', 'Show password');
+      btn.setAttribute('aria-pressed', 'false');
+      btn.innerHTML = '<svg class="password-toggle-icon password-toggle-icon--show" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.8"/></svg><svg class="password-toggle-icon password-toggle-icon--hide" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 3l18 18"/><path d="M10.58 6.15A11.5 11.5 0 0 1 12 6c6.5 0 10 6 10 6a15.66 15.66 0 0 1-3.87 4.13M9.13 9.13A2.8 2.8 0 0 0 12 14.8c.73 0 1.4-.28 1.9-.74M6.61 6.61C3.62 8.19 2 12 2 12s3.5 6 10 6a11.4 11.4 0 0 0 5.39-1.39"/></svg>';
+      btn.addEventListener('click', () => {
+        const show = input.type === 'password';
+        input.type = show ? 'text' : 'password';
+        btn.setAttribute('aria-pressed', show ? 'true' : 'false');
+        btn.setAttribute('aria-label', show ? 'Hide password' : 'Show password');
+        field.classList.toggle('is-password-visible', show);
+      });
+      field.appendChild(btn);
+    });
+  }
+
   // Public helper used by other page scripts.
   window.NOVA = {
     toast(message, kind = "info") {
@@ -310,5 +332,6 @@
     initCounters();
     initHeroMotion();
     initSmoothAnchors();
+    initPasswordToggles();
   });
 })();

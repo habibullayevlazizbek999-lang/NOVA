@@ -456,6 +456,30 @@ select.form-control option { background: #0b1328; }
 .form-input-special[type="file"] { width: 100%; padding: 12px; border: 1px dashed var(--line-strong); border-radius: 11px; color: var(--muted); font-size: 0.82rem; background: rgba(8, 14, 29, 0.5); }
 
 .form-field { position: relative; margin-bottom: 20px; }
+.form-control.has-password-toggle { padding-right: 46px; }
+.password-toggle {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--dim);
+  cursor: pointer;
+  z-index: 2;
+  transition: color 0.2s ease, background 0.2s ease;
+}
+.password-toggle:hover { color: var(--text); background: rgba(141, 169, 240, 0.08); }
+.password-toggle:focus-visible { outline: 2px solid rgba(109, 140, 255, 0.7); outline-offset: 2px; }
+.password-toggle-icon { display: block; }
+.password-toggle-icon--hide { display: none; }
+.form-field.is-password-visible .password-toggle-icon--show { display: none; }
+.form-field.is-password-visible .password-toggle-icon--hide { display: block; }
 .form-field > label {
   position: absolute;
   top: 14px; left: 15px;
