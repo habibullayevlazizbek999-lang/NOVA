@@ -50,6 +50,13 @@ def register(request):
             )
             evaluate_achievements(user)
             messages.success(request, gettext("Welcome to NOVA. Your account is ready."))
+            next_url = request.POST.get("next") or request.GET.get("next")
+            if next_url and url_has_allowed_host_and_scheme(
+                next_url,
+                allowed_hosts={request.get_host()},
+                require_https=request.is_secure(),
+            ):
+                return redirect(next_url)
             return redirect("dashboard:index")
     else:
         form = RegistrationForm()

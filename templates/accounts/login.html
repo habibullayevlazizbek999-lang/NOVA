@@ -26,7 +26,7 @@
       </form>
 
       <div class="auth-switch"><a href="{% url 'accounts:password_reset' %}">{% trans "Forgot your password?" %}</a></div>
-      <div class="auth-switch">{% trans "New to NOVA?" %} <a href="{% url 'accounts:register' %}">{% trans "Create an account" %}</a></div>
+      <div class="auth-switch">{% trans "New to NOVA?" %} <a href="{% url 'accounts:register' %}{% if request.GET.next %}?next={{ request.GET.next|urlencode }}{% endif %}">{% trans "Create an account" %}</a></div>
     </div>
   </div>
   <aside class="auth-art" aria-hidden="true">

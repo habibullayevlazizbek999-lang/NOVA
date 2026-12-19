@@ -87,12 +87,12 @@
 
   const qualityProfiles = {
     high: {
-      cap: isSmall ? 1.25 : 1.75, stars: isSmall ? 2600 : 5200,
+      cap: isSmall ? 1.5 : 2, stars: isSmall ? 2600 : 5200,
       dust: isSmall ? 700 : 1500, asteroids: isSmall ? 360 : 1100,
       bloom: true, shadows: true, shadowSize: 2048
     },
     balanced: {
-      cap: isSmall ? 1.1 : 1.4, stars: isSmall ? 1600 : 3200,
+      cap: isSmall ? 1.25 : 1.6, stars: isSmall ? 1600 : 3200,
       dust: isSmall ? 450 : 900, asteroids: isSmall ? 200 : 620,
       bloom: true, shadows: true, shadowSize: 1024
     },
@@ -1452,14 +1452,14 @@
 
     qualityProfiles.high = {
       ...qualityProfiles.high,
-      cap: isSmall ? 1.25 : 1.75,
+      cap: isSmall ? 1.5 : 2,
       stars: Math.min(instanceLimits.stars, isSmall ? 2600 : 5200),
       dust: Math.min(instanceLimits.dust, isSmall ? 700 : 1500),
       asteroids: Math.min(instanceLimits.asteroids, isSmall ? 360 : 1100),
     };
     qualityProfiles.balanced = {
       ...qualityProfiles.balanced,
-      cap: isSmall ? 1.1 : 1.4,
+      cap: isSmall ? 1.25 : 1.6,
       stars: Math.min(instanceLimits.stars, isSmall ? 1600 : 3200),
       dust: Math.min(instanceLimits.dust, isSmall ? 450 : 900),
       asteroids: Math.min(instanceLimits.asteroids, isSmall ? 200 : 620),

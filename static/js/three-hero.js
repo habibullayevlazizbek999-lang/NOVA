@@ -1275,8 +1275,9 @@
     const compositionScale = slim ? MOBILE_COMPOSITION_SCALE
       : mode === "tablet" ? TABLET_COMPOSITION_SCALE
       : DESKTOP_COMPOSITION_SCALE;
-    const dprCap = slim ? 1 : mode === "tablet" ? 1.25 : 1.5;
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, dprCap));
+    const dpr = window.devicePixelRatio || 1;
+    const dprCap = slim ? Math.min(dpr, 1.75) : mode === "tablet" ? Math.min(dpr, 1.75) : Math.min(dpr, 2);
+    renderer.setPixelRatio(dprCap);
     camera.aspect = width / height;
     camera.updateProjectionMatrix();
     renderer.setSize(width, height, false);

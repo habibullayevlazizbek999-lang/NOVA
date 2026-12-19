@@ -31,8 +31,15 @@ img, svg, canvas, video, table { max-width: 100%; }
   .nav-actions .language-switcher:not(.language-switcher--mobile),
   .nav-actions .nav-user,
   .nav-actions .logout-form,
-  .nav-signin,
   .nav-actions .btn--sm { display: none; }
+  .nav-signin {
+    display: inline-flex;
+    align-items: center;
+    min-height: 38px;
+    padding: 0 10px;
+    font-size: 0.82rem;
+    white-space: nowrap;
+  }
 
   .nav-toggle { width: 44px; height: 44px; flex: 0 0 44px; }
   .nav-actions .icon-button,
@@ -626,4 +633,33 @@ img, svg, canvas, video, table { max-width: 100%; }
 /* --- Reduced motion ------------------------------------------------------- */
 @media (prefers-reduced-motion: reduce) {
   .world-info { transition: none; }
+}
+
+/* --- Mobile bottom navigation ------------------------------------------- */
+.mobile-bottom-nav { display: none; }
+@media (max-width: 900px) {
+  .mobile-bottom-nav {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 120;
+    display: grid; grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 4px; padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+    background: rgba(7, 12, 24, 0.92);
+    border-top: 1px solid rgba(141, 169, 240, 0.12);
+    backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  }
+  .mobile-bottom-nav__item {
+    min-height: 52px; min-width: 0;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
+    padding: 8px 4px; border-radius: 12px;
+    color: var(--dim); text-decoration: none;
+    font-size: 0.62rem; font-weight: 500; line-height: 1.1; text-align: center;
+  }
+  .mobile-bottom-nav__item svg { width: 20px; height: 20px; flex: 0 0 auto; }
+  .mobile-bottom-nav__item.is-active { color: var(--cyan); background: rgba(89, 213, 255, 0.08); }
+  body { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
+  .toast-stack { bottom: calc(84px + env(safe-area-inset-bottom)) !important; left: 12px; right: 12px; }
+  .back-to-top { bottom: calc(92px + env(safe-area-inset-bottom)); }
+}
+html[data-theme="light"] .mobile-bottom-nav {
+  background: rgba(248, 250, 255, 0.96);
+  border-top-color: rgba(24, 36, 64, 0.1);
 }
